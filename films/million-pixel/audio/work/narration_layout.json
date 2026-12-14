@@ -1,0 +1,974 @@
+{
+  "voice": "am_michael",
+  "sr": 48000,
+  "lines": [
+    {
+      "line": 0,
+      "text": "Two thousand and five. A broke student sells one blank webpage for a million dollars.",
+      "offset": 0.12,
+      "dur": 4.862,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Two",
+          "phon": "Two",
+          "start": 0.0383,
+          "end": 0.2633
+        },
+        {
+          "w": "thousand",
+          "phon": "thousand",
+          "start": 0.2633,
+          "end": 0.6383
+        },
+        {
+          "w": "and",
+          "phon": "and",
+          "start": 0.6383,
+          "end": 0.7883
+        },
+        {
+          "w": "five.",
+          "phon": "five.",
+          "start": 0.7883,
+          "end": 1.6883
+        },
+        {
+          "w": "A",
+          "phon": "A",
+          "start": 1.6883,
+          "end": 1.7283
+        },
+        {
+          "w": "broke",
+          "phon": "broke",
+          "start": 1.6883,
+          "end": 2.0133
+        },
+        {
+          "w": "student",
+          "phon": "student",
+          "start": 2.0133,
+          "end": 2.3633
+        },
+        {
+          "w": "sells",
+          "phon": "sells",
+          "start": 2.3633,
+          "end": 2.6883
+        },
+        {
+          "w": "one",
+          "phon": "one",
+          "start": 2.6883,
+          "end": 2.9383
+        },
+        {
+          "w": "blank",
+          "phon": "blank",
+          "start": 2.9383,
+          "end": 3.2383
+        },
+        {
+          "w": "webpage",
+          "phon": "webpage",
+          "start": 3.2383,
+          "end": 3.7883
+        },
+        {
+          "w": "for",
+          "phon": "for",
+          "start": 3.7883,
+          "end": 4.0133
+        },
+        {
+          "w": "a",
+          "phon": "a",
+          "start": 4.0133,
+          "end": 4.0533
+        },
+        {
+          "w": "million",
+          "phon": "million",
+          "start": 4.0133,
+          "end": 4.3633
+        },
+        {
+          "w": "dollars.",
+          "phon": "dollars.",
+          "start": 4.3633,
+          "end": 4.862
+        }
+      ]
+    },
+    {
+      "line": 1,
+      "text": "Alex Tew needs cash for university in England.",
+      "offset": 5.122,
+      "dur": 2.517,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Alex",
+          "phon": "\u02c8\u00e6l\u026aks",
+          "start": 0.031,
+          "end": 0.331
+        },
+        {
+          "w": "Tew",
+          "phon": "t\u02c8u\u02d0",
+          "start": 0.406,
+          "end": 0.756
+        },
+        {
+          "w": "needs",
+          "phon": "n\u02c8i\u02d0dz",
+          "start": 0.806,
+          "end": 1.006
+        },
+        {
+          "w": "cash",
+          "phon": "k\u02c8\u00e6\u0283",
+          "start": 1.056,
+          "end": 1.306
+        },
+        {
+          "w": "for",
+          "phon": "f\u0254\u02d0\u0279",
+          "start": 1.356,
+          "end": 1.456
+        },
+        {
+          "w": "university",
+          "phon": "j\u02ccu\u02d0n\u026av\u02c8\u025c\u02d0s\u1d7b\u027ei",
+          "start": 1.506,
+          "end": 2.081
+        },
+        {
+          "w": "in",
+          "phon": "\u026an",
+          "start": 2.131,
+          "end": 2.181
+        },
+        {
+          "w": "England.",
+          "phon": "\u02c8\u026a\u014b\u0261l\u0259nd",
+          "start": 2.231,
+          "end": 2.517
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "text": "No product. No investors. Just a blank screen.",
+      "offset": 7.779,
+      "dur": 2.657,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "No",
+          "phon": "n\u02c8o\u028a",
+          "start": 0.0333,
+          "end": 0.2083
+        },
+        {
+          "w": "product.",
+          "phon": "p\u0279\u02c8\u0251\u02d0d\u028ckt",
+          "start": 0.2583,
+          "end": 0.6583
+        },
+        {
+          "w": "No",
+          "phon": "n\u02c8o\u028a",
+          "start": 0.8083,
+          "end": 0.9833
+        },
+        {
+          "w": "investors.",
+          "phon": "\u026anv\u02c8\u025bst\u025az",
+          "start": 1.0333,
+          "end": 1.5833
+        },
+        {
+          "w": "Just",
+          "phon": "d\u0292\u02c8\u028cst",
+          "start": 1.7033,
+          "end": 1.8783
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.9033,
+          "end": 1.9283
+        },
+        {
+          "w": "blank",
+          "phon": "bl\u02c8\u00e6\u014bk",
+          "start": 1.9783,
+          "end": 2.2283
+        },
+        {
+          "w": "screen.",
+          "phon": "sk\u0279\u02c8i\u02d0n",
+          "start": 2.2783,
+          "end": 2.657
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "text": "He draws a grid. One thousand by one thousand pixels.",
+      "offset": 10.576,
+      "dur": 3.197,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "He",
+          "phon": "hi\u02d0",
+          "start": 0.0083,
+          "end": 0.0833
+        },
+        {
+          "w": "draws",
+          "phon": "d\u0279\u02c8\u0254\u02d0z",
+          "start": 0.1333,
+          "end": 0.4083
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.4333,
+          "end": 0.4833
+        },
+        {
+          "w": "grid.",
+          "phon": "\u0261\u0279\u02c8\u026ad",
+          "start": 0.5333,
+          "end": 1.1083
+        },
+        {
+          "w": "One",
+          "phon": "w\u02c8\u028cn",
+          "start": 1.2833,
+          "end": 1.4833
+        },
+        {
+          "w": "thousand",
+          "phon": "\u03b8\u02c8a\u028az\u0259nd",
+          "start": 1.5333,
+          "end": 1.8833
+        },
+        {
+          "w": "by",
+          "phon": "ba\u026a",
+          "start": 1.9083,
+          "end": 2.0583
+        },
+        {
+          "w": "one",
+          "phon": "w\u02c8\u028cn",
+          "start": 2.1083,
+          "end": 2.2833
+        },
+        {
+          "w": "thousand",
+          "phon": "\u03b8\u02c8a\u028az\u0259nd",
+          "start": 2.3333,
+          "end": 2.6833
+        },
+        {
+          "w": "pixels.",
+          "phon": "p\u02c8\u026aks\u0259lz",
+          "start": 2.7333,
+          "end": 3.197
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "text": "One dollar a pixel, in ten-by-ten blocks.",
+      "offset": 14.023,
+      "dur": 2.407,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "One",
+          "phon": "w\u02c8\u028cn",
+          "start": 0.042,
+          "end": 0.242
+        },
+        {
+          "w": "dollar",
+          "phon": "d\u02c8\u0251\u02d0l\u025a\u0279",
+          "start": 0.292,
+          "end": 0.517
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.542,
+          "end": 0.567
+        },
+        {
+          "w": "pixel,",
+          "phon": "p\u02c8\u026aks\u0259l",
+          "start": 0.617,
+          "end": 1.117
+        },
+        {
+          "w": "in",
+          "phon": "\u026an",
+          "start": 1.242,
+          "end": 1.342
+        },
+        {
+          "w": "ten-by-ten",
+          "phon": "t\u02c8\u025bnba\u026at\u02c8\u025bn",
+          "start": 1.392,
+          "end": 1.942
+        },
+        {
+          "w": "blocks.",
+          "phon": "bl\u02c8\u0251\u02d0ks",
+          "start": 1.992,
+          "end": 2.407
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "text": "His friends and family buy the first squares.",
+      "offset": 16.55,
+      "dur": 2.117,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "His",
+          "phon": "h\u026az",
+          "start": 0.0083,
+          "end": 0.1583
+        },
+        {
+          "w": "friends",
+          "phon": "f\u0279\u02c8\u025bndz",
+          "start": 0.2083,
+          "end": 0.5083
+        },
+        {
+          "w": "and",
+          "phon": "\u00e6nd",
+          "start": 0.5333,
+          "end": 0.6083
+        },
+        {
+          "w": "family",
+          "phon": "f\u02c8\u00e6m\u026ali",
+          "start": 0.6833,
+          "end": 1.0833
+        },
+        {
+          "w": "buy",
+          "phon": "b\u02c8a\u026a",
+          "start": 1.1333,
+          "end": 1.2583
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 1.2833,
+          "end": 1.3333
+        },
+        {
+          "w": "first",
+          "phon": "f\u02c8\u025c\u02d0st",
+          "start": 1.3833,
+          "end": 1.6083
+        },
+        {
+          "w": "squares.",
+          "phon": "skw\u02c8\u025b\u0279z",
+          "start": 1.6583,
+          "end": 2.117
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "text": "Click. One tiny square lights up.",
+      "offset": 18.807,
+      "dur": 1.752,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Click.",
+          "phon": "kl\u02c8\u026ak",
+          "start": 0.0383,
+          "end": 0.3383
+        },
+        {
+          "w": "One",
+          "phon": "w\u02c8\u028cn",
+          "start": 0.4733,
+          "end": 0.6483
+        },
+        {
+          "w": "tiny",
+          "phon": "t\u02c8a\u026ani",
+          "start": 0.6983,
+          "end": 0.9733
+        },
+        {
+          "w": "square",
+          "phon": "skw\u02c8\u025b\u0279",
+          "start": 1.0233,
+          "end": 1.2983
+        },
+        {
+          "w": "lights",
+          "phon": "l\u02c8a\u026ats",
+          "start": 1.3483,
+          "end": 1.5983
+        },
+        {
+          "w": "up.",
+          "phon": "\u02c8\u028cp",
+          "start": 1.6483,
+          "end": 1.752
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "text": "Then blogs link to the grid.",
+      "offset": 20.679,
+      "dur": 1.347,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 0.0183,
+          "end": 0.1933
+        },
+        {
+          "w": "blogs",
+          "phon": "bl\u02c8\u0251\u02d0\u0261z",
+          "start": 0.2683,
+          "end": 0.6433
+        },
+        {
+          "w": "link",
+          "phon": "l\u02c8\u026a\u014bk",
+          "start": 0.6933,
+          "end": 0.8433
+        },
+        {
+          "w": "to",
+          "phon": "t\u0259",
+          "start": 0.8933,
+          "end": 0.9433
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 0.9683,
+          "end": 1.0183
+        },
+        {
+          "w": "grid.",
+          "phon": "\u0261\u0279\u02c8\u026ad",
+          "start": 1.0683,
+          "end": 1.347
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "text": "Click. Ten more squares.",
+      "offset": 22.166,
+      "dur": 1.197,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Click.",
+          "phon": "kl\u02c8\u026ak",
+          "start": 0.041,
+          "end": 0.241
+        },
+        {
+          "w": "Ten",
+          "phon": "t\u02c8\u025bn",
+          "start": 0.336,
+          "end": 0.511
+        },
+        {
+          "w": "more",
+          "phon": "m\u02c8\u0254\u02d0\u0279",
+          "start": 0.536,
+          "end": 0.661
+        },
+        {
+          "w": "squares.",
+          "phon": "skw\u02c8\u025b\u0279z",
+          "start": 0.711,
+          "end": 1.197
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "text": "Then newspapers print the page.",
+      "offset": 23.483,
+      "dur": 1.487,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 0.0347,
+          "end": 0.1347
+        },
+        {
+          "w": "newspapers",
+          "phon": "n\u02c8u\u02d0zpe\u026ap\u025az",
+          "start": 0.1847,
+          "end": 0.7347
+        },
+        {
+          "w": "print",
+          "phon": "p\u0279\u02c8\u026ant",
+          "start": 0.7847,
+          "end": 0.9597
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 0.9847,
+          "end": 1.0347
+        },
+        {
+          "w": "page.",
+          "phon": "p\u02c8e\u026ad\u0292",
+          "start": 1.0847,
+          "end": 1.487
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "text": "Then television crews call.",
+      "offset": 25.09,
+      "dur": 1.442,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 0.0383,
+          "end": 0.2383
+        },
+        {
+          "w": "television",
+          "phon": "t\u02c8\u025bl\u1d7bv\u02cc\u026a\u0292\u0259n",
+          "start": 0.2883,
+          "end": 0.7883
+        },
+        {
+          "w": "crews",
+          "phon": "k\u0279\u02c8u\u02d0z",
+          "start": 0.8383,
+          "end": 1.1133
+        },
+        {
+          "w": "call.",
+          "phon": "k\u02c8\u0254\u02d0l",
+          "start": 1.1633,
+          "end": 1.442
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "text": "Click. The grid fills wall to wall.",
+      "offset": 26.712,
+      "dur": 1.797,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Click.",
+          "phon": "kl\u02c8\u026ak",
+          "start": 0.0397,
+          "end": 0.3147
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 0.3947,
+          "end": 0.4447
+        },
+        {
+          "w": "grid",
+          "phon": "\u0261\u0279\u02c8\u026ad",
+          "start": 0.4947,
+          "end": 0.7197
+        },
+        {
+          "w": "fills",
+          "phon": "f\u02c8\u026alz",
+          "start": 0.7947,
+          "end": 1.0197
+        },
+        {
+          "w": "wall",
+          "phon": "w\u02c8\u0254\u02d0l",
+          "start": 1.0947,
+          "end": 1.3197
+        },
+        {
+          "w": "to",
+          "phon": "t\u0259",
+          "start": 1.3697,
+          "end": 1.4447
+        },
+        {
+          "w": "wall.",
+          "phon": "w\u02c8\u0254\u02d0l",
+          "start": 1.4947,
+          "end": 1.797
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "text": "In four months, almost every pixel is gone.",
+      "offset": 28.649,
+      "dur": 2.447,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "In",
+          "phon": "\u026an",
+          "start": 0.0333,
+          "end": 0.1333
+        },
+        {
+          "w": "four",
+          "phon": "f\u02c8\u0254\u02d0\u0279",
+          "start": 0.2083,
+          "end": 0.3833
+        },
+        {
+          "w": "months,",
+          "phon": "m\u02c8\u028cn\u03b8s",
+          "start": 0.4333,
+          "end": 0.8333
+        },
+        {
+          "w": "almost",
+          "phon": "\u02c8\u0254\u02d0lmo\u028ast",
+          "start": 0.9583,
+          "end": 1.3333
+        },
+        {
+          "w": "every",
+          "phon": "\u02c8\u025bv\u0279i",
+          "start": 1.3833,
+          "end": 1.6333
+        },
+        {
+          "w": "pixel",
+          "phon": "p\u02c8\u026aks\u0259l",
+          "start": 1.6833,
+          "end": 1.9833
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 2.0083,
+          "end": 2.1083
+        },
+        {
+          "w": "gone.",
+          "phon": "\u0261\u02c8\u0254n",
+          "start": 2.1583,
+          "end": 2.447
+        }
+      ]
+    },
+    {
+      "line": 13,
+      "text": "The final thousand sell on eBay for thirty-eight thousand one hundred dollars.",
+      "offset": 31.236,
+      "dur": 4.182,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "The",
+          "phon": "The",
+          "start": 0.0283,
+          "end": 0.1783
+        },
+        {
+          "w": "final",
+          "phon": "final",
+          "start": 0.1783,
+          "end": 0.6033
+        },
+        {
+          "w": "thousand",
+          "phon": "thousand",
+          "start": 0.6033,
+          "end": 1.0533
+        },
+        {
+          "w": "sell",
+          "phon": "sell",
+          "start": 1.0533,
+          "end": 1.3283
+        },
+        {
+          "w": "on",
+          "phon": "on",
+          "start": 1.3283,
+          "end": 1.5033
+        },
+        {
+          "w": "eBay",
+          "phon": "eBay",
+          "start": 1.5033,
+          "end": 2.2783
+        },
+        {
+          "w": "for",
+          "phon": "for",
+          "start": 2.2783,
+          "end": 2.4783
+        },
+        {
+          "w": "thirty-eight",
+          "phon": "thirty-eight",
+          "start": 2.4783,
+          "end": 2.9783
+        },
+        {
+          "w": "thousand",
+          "phon": "thousand",
+          "start": 2.9783,
+          "end": 3.3033
+        },
+        {
+          "w": "one",
+          "phon": "one",
+          "start": 3.3033,
+          "end": 3.4283
+        },
+        {
+          "w": "hundred",
+          "phon": "hundred",
+          "start": 3.4283,
+          "end": 3.7033
+        },
+        {
+          "w": "dollars.",
+          "phon": "dollars.",
+          "start": 3.7033,
+          "end": 4.182
+        }
+      ]
+    },
+    {
+      "line": 14,
+      "text": "Total: one million thirty-seven thousand one hundred dollars.",
+      "offset": 35.718,
+      "dur": 3.272,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Total:",
+          "phon": "t\u02c8o\u028a\u027e\u0259l",
+          "start": 0.0433,
+          "end": 0.4683
+        },
+        {
+          "w": "one",
+          "phon": "w\u02c8\u028cn",
+          "start": 0.5683,
+          "end": 0.8433
+        },
+        {
+          "w": "million",
+          "phon": "m\u02c8\u026ali\u0259n",
+          "start": 0.9183,
+          "end": 1.2183
+        },
+        {
+          "w": "thirty-seven",
+          "phon": "\u03b8\u02c8\u025c\u02d0\u027eis\u02c8\u025bv\u0259n",
+          "start": 1.2933,
+          "end": 1.8433
+        },
+        {
+          "w": "thousand",
+          "phon": "\u03b8\u02c8a\u028az\u0259nd",
+          "start": 1.8933,
+          "end": 2.2433
+        },
+        {
+          "w": "one",
+          "phon": "w\u02c8\u028cn",
+          "start": 2.2933,
+          "end": 2.4183
+        },
+        {
+          "w": "hundred",
+          "phon": "h\u02c8\u028cnd\u0279\u026ad",
+          "start": 2.4683,
+          "end": 2.7433
+        },
+        {
+          "w": "dollars.",
+          "phon": "d\u02c8\u0251\u02d0l\u025az",
+          "start": 2.7933,
+          "end": 3.272
+        }
+      ]
+    },
+    {
+      "line": 15,
+      "text": "And he never really sold ad space.",
+      "offset": 39.19,
+      "dur": 1.812,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "And",
+          "phon": "\u00e6nd",
+          "start": 0.0247,
+          "end": 0.0997
+        },
+        {
+          "w": "he",
+          "phon": "hi\u02d0",
+          "start": 0.1247,
+          "end": 0.1997
+        },
+        {
+          "w": "never",
+          "phon": "n\u02c8\u025bv\u025a",
+          "start": 0.2497,
+          "end": 0.4747
+        },
+        {
+          "w": "really",
+          "phon": "\u0279\u02c8i\u0259li",
+          "start": 0.5247,
+          "end": 0.7497
+        },
+        {
+          "w": "sold",
+          "phon": "s\u02c8o\u028ald",
+          "start": 0.8247,
+          "end": 1.1247
+        },
+        {
+          "w": "ad",
+          "phon": "\u02c8\u00e6d",
+          "start": 1.1997,
+          "end": 1.3997
+        },
+        {
+          "w": "space.",
+          "phon": "sp\u02c8e\u026as",
+          "start": 1.4497,
+          "end": 1.812
+        }
+      ]
+    },
+    {
+      "line": 16,
+      "text": "He sold a stunt nobody could ignore.",
+      "offset": 41.202,
+      "dur": 1.842,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "He",
+          "phon": "hi\u02d0",
+          "start": 0.0147,
+          "end": 0.0897
+        },
+        {
+          "w": "sold",
+          "phon": "s\u02c8o\u028ald",
+          "start": 0.1397,
+          "end": 0.3897
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.4147,
+          "end": 0.4397
+        },
+        {
+          "w": "stunt",
+          "phon": "st\u02c8\u028cnt",
+          "start": 0.5147,
+          "end": 0.8147
+        },
+        {
+          "w": "nobody",
+          "phon": "n\u02c8o\u028ab\u0251\u02d0di",
+          "start": 0.8647,
+          "end": 1.2397
+        },
+        {
+          "w": "could",
+          "phon": "k\u028ad",
+          "start": 1.2897,
+          "end": 1.3897
+        },
+        {
+          "w": "ignore.",
+          "phon": "\u026a\u0261n\u02c8\u0254\u02d0\u0279",
+          "start": 1.4147,
+          "end": 1.842
+        }
+      ]
+    }
+  ],
+  "speech_end": 43.044
+}

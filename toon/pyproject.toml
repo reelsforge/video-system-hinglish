@@ -1,0 +1,15 @@
+[project]
+name = "toon"
+version = "0.1.0"
+description = "Code-drawn hand-inked cartoon shorts: Python writes SVG, rsvg-convert rasterises, numpy/OpenCV composites, ffmpeg encodes."
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pillow",
+    "opencv-python-headless",
+    "scipy",
+    "scikit-image>=0.26.0",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,291 @@
+{
+  "slug": "million-pixel",
+  "titles": [
+    "How a Broke Student Sold a Blank Webpage for $1,037,100",
+    "Why Companies Paid $1 a Pixel for an Empty Grid",
+    "The Million Dollar Homepage: Selling Empty Space"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "Don't sell the space.\nSell the story.",
+  "facts_to_verify": [
+    "Alex Tew, a 21-year-old student from Wiltshire, England, launched The Million Dollar Homepage on August 26, 2005 to raise money for his university education (Wikipedia / History of Information).",
+    "The homepage consisted of a 1,000 by 1,000 pixel grid (1,000,000 pixels total), sold for $1 per pixel in minimum 10x10 blocks ($100 minimum) (Wikipedia / MillionDollarHomepage3D).",
+    "Friends and family bought the very first pixel blocks to kickstart the site (Nostalgia Nerd).",
+    "Blogs, newspapers, and television covered the site as it went viral, selling out nearly all pixels in roughly four months (Wikipedia / BitOfBusiness).",
+    "In January 2006, Tew auctioned the final 1,000 pixels on eBay for $38,100, bringing total gross revenue to $1,037,100 (Wikipedia)."
+  ],
+  "fact_check": {
+    "date": "2026-12-13",
+    "safe_numbers": [
+      "August 2005",
+      "1,000 by 1,000 pixels",
+      "$1 per pixel",
+      "10x10 blocks",
+      "4 months",
+      "final 1,000 pixels on eBay for $38,100",
+      "$1,037,100 total"
+    ],
+    "verdict": "PASS - all dates, names, and numbers verified against Wikipedia and secondary sources; ambiguous minimum-block dollar figure phrased as 'ten-by-ten blocks'."
+  },
+  "script": [
+    "Two thousand and five. A broke student sells one blank webpage for a million dollars.",
+    "Alex Tew needs cash for university in England.",
+    "No product. No investors. Just a blank screen.",
+    "He draws a grid. One thousand by one thousand pixels.",
+    "One dollar a pixel, in ten-by-ten blocks.",
+    "His friends and family buy the first squares.",
+    "Click. One tiny square lights up.",
+    "Then blogs link to the grid.",
+    "Click. Ten more squares.",
+    "Then newspapers print the page.",
+    "Then television crews call.",
+    "Click. The grid fills wall to wall.",
+    "In four months, almost every pixel is gone.",
+    "The final thousand sell on eBay for thirty-eight thousand one hundred dollars.",
+    "Total: one million thirty-seven thousand one hundred dollars.",
+    "And he never really sold ad space.",
+    "He sold a stunt nobody could ignore."
+  ],
+  "cast": {
+    "gary": "Reused from pet-rock library (toon.films.pet_rock.gary) as Alex at his desk: bust with tired, idea, grin, blink; standing figure in gary_fig.",
+    "friends": "Reused from pet-rock library (toon.films.pet_rock.cast): three friends cheering/laughing when buying the first squares.",
+    "buyer": "Reused from pet-rock library (toon.films.pet_rock.cast): sceptical, then impressed advertiser/press reaction.",
+    "pixel_grid": "Code-drawn 2D graphic insert (props_gfx): 1000x1000 white grid that fills square by square with colourful ad blocks."
+  },
+  "colour_script": [
+    {
+      "scene": "hook - blank grid",
+      "shots": "S1-S2",
+      "light": "bright white screen glow against deep cobalt night desk"
+    },
+    {
+      "scene": "desk at night - idea",
+      "shots": "S3-S6",
+      "light": "warm desk lamp in a cobalt room, tired to idea"
+    },
+    {
+      "scene": "friends & first clicks",
+      "shots": "S7-S9",
+      "light": "warm amber room, bright cyan/yellow pixel blocks popping in"
+    },
+    {
+      "scene": "viral rise - blogs, press, TV",
+      "shots": "S10-S15",
+      "light": "newspaper cream, studio pinks and oranges, rapid pixel colour burst"
+    },
+    {
+      "scene": "eBay auction & total",
+      "shots": "S16-S18",
+      "light": "gold banknotes and glowing $1,037,100 card"
+    },
+    {
+      "scene": "turn & ending",
+      "shots": "S19-S20",
+      "light": "sunset desk window, salmon rim, calm grid repeat"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "line": 0,
+      "words": "Two thousand and five.",
+      "framing": "insert",
+      "on_screen": "Year card '2005' over a stark white browser frame.",
+      "expression": "none",
+      "action": "Year card snaps onto the desk.",
+      "camera": "Constant push-in 1.0x -> 1.25x.",
+      "set": "desk"
+    },
+    {
+      "id": "S2",
+      "line": 0,
+      "words": "A broke student sells one blank webpage for a million dollars.",
+      "framing": "extreme close-up insert",
+      "on_screen": "Blank white 1000x1000 pixel grid with '$1,000,000' price tag.",
+      "expression": "none",
+      "action": "Price tag stamps onto the blank grid.",
+      "camera": "Push-in 1.0x -> 1.3x.",
+      "set": "desk"
+    },
+    {
+      "id": "S3",
+      "line": 1,
+      "words": "Alex Tew needs cash for university in England.",
+      "framing": "bust, medium close",
+      "on_screen": "Alex (Gary rig) at his desk at night, bills/coin on the table.",
+      "expression": "gary: tired, blink",
+      "action": "He slumps, blinks, looks at a single coin.",
+      "camera": "Slow push-in.",
+      "set": "desk"
+    },
+    {
+      "id": "S4",
+      "line": 2,
+      "words": "No product. No investors. Just a blank screen.",
+      "framing": "wide",
+      "on_screen": "Desk at night with an empty browser window glowing.",
+      "expression": "gary: tired -> idea",
+      "action": "Lamp pool flickers; brow raises on 'blank screen'.",
+      "camera": "Pull-out 1.2x -> 1.0x.",
+      "set": "desk"
+    },
+    {
+      "id": "S5",
+      "line": 3,
+      "words": "He draws a grid. One thousand by one thousand pixels.",
+      "framing": "insert",
+      "on_screen": "Pixel grid lines snap into place: '1000 x 1000'.",
+      "expression": "none",
+      "action": "Grid lines draw themselves in 3 frames.",
+      "camera": "Push-in 1.0x -> 1.3x.",
+      "set": "desk"
+    },
+    {
+      "id": "S6",
+      "line": 4,
+      "words": "One dollar a pixel, in ten-by-ten blocks.",
+      "framing": "close-up insert",
+      "on_screen": "Price sign '$1 / PIXEL' beside a highlighted 10x10 square.",
+      "expression": "none",
+      "action": "10x10 square highlights with a crisp border.",
+      "camera": "Dead-still hold for punch.",
+      "set": "desk"
+    },
+    {
+      "id": "S7",
+      "line": 5,
+      "words": "His friends and family buy the first squares.",
+      "framing": "medium wide",
+      "on_screen": "Three friends at the table laughing and handing over banknotes.",
+      "expression": "friends: laughing",
+      "action": "Banknotes land on the table.",
+      "camera": "Whip in (place change); slow push-in.",
+      "set": "bar"
+    },
+    {
+      "id": "S8",
+      "line": 6,
+      "words": "Click. One tiny square lights up.",
+      "framing": "insert",
+      "on_screen": "The blank grid; one bright yellow 10x10 square pops on.",
+      "expression": "none",
+      "action": "Square snaps on at 'Click'.",
+      "camera": "Push-in 1.0x -> 1.25x.",
+      "set": "desk"
+    },
+    {
+      "id": "S9",
+      "line": 7,
+      "words": "Then blogs link to the grid.",
+      "framing": "insert",
+      "on_screen": "Browser link cards popping onto the desk.",
+      "expression": "none",
+      "action": "Three link cards snap into view.",
+      "camera": "Whip in; push-in 1.0x -> 1.2x.",
+      "set": "desk"
+    },
+    {
+      "id": "S10",
+      "line": 8,
+      "words": "Click. Ten more squares.",
+      "framing": "insert",
+      "on_screen": "The grid with ten colourful squares popping in fast.",
+      "expression": "none",
+      "action": "Squares snap in on 'Click' and 'Ten'.",
+      "camera": "Push-in 1.0x -> 1.3x.",
+      "set": "desk"
+    },
+    {
+      "id": "S11",
+      "line": 9,
+      "words": "Then newspapers print the page.",
+      "framing": "insert",
+      "on_screen": "Newspaper front page with headline 'MILLION DOLLAR PAGE'.",
+      "expression": "none",
+      "action": "Newspaper slaps onto the desk.",
+      "camera": "Whip in; push-in 1.0x -> 1.25x.",
+      "set": "desk"
+    },
+    {
+      "id": "S12",
+      "line": 10,
+      "words": "Then television crews call.",
+      "framing": "medium wide",
+      "on_screen": "TV studio frame showing the grid on air.",
+      "expression": "none",
+      "action": "TV frame lights up.",
+      "camera": "Whip in; push-in 1.0x -> 1.2x.",
+      "set": "tv"
+    },
+    {
+      "id": "S13",
+      "line": 11,
+      "words": "Click. The grid fills wall to wall.",
+      "framing": "extreme close-up insert",
+      "on_screen": "The 1000x1000 grid bursting with colourful blocks, almost full.",
+      "expression": "none",
+      "action": "Blocks cascade across the grid.",
+      "camera": "Pull-out 1.3x -> 1.0x.",
+      "set": "desk"
+    },
+    {
+      "id": "S14",
+      "line": 12,
+      "words": "In four months, almost every pixel is gone.",
+      "framing": "bust, medium close",
+      "on_screen": "Alex (Gary rig) grinning wide at the desk.",
+      "expression": "gary: blink -> grin",
+      "action": "2-frame blink then big grin.",
+      "camera": "Push-in 1.0x -> 1.25x.",
+      "set": "desk"
+    },
+    {
+      "id": "S15",
+      "line": 13,
+      "words": "The final thousand sell on eBay for thirty-eight thousand one hundred dollars.",
+      "framing": "insert",
+      "on_screen": "Auction card 'LAST 1,000 PIXELS' and '$38,100' stamp.",
+      "expression": "none",
+      "action": "Stamp slams down on '$38,100'.",
+      "camera": "Push-in 1.0x -> 1.25x.",
+      "set": "desk"
+    },
+    {
+      "id": "S16",
+      "line": 14,
+      "words": "Total: one million thirty-seven thousand one hundred dollars.",
+      "framing": "insert",
+      "on_screen": "Stacks of banknotes and gold card '$1,037,100'.",
+      "expression": "none",
+      "action": "Banknotes stack up; gold card gleams.",
+      "camera": "Pull-out 1.25x -> 1.0x.",
+      "set": "desk"
+    },
+    {
+      "id": "S17",
+      "line": 15,
+      "words": "And he never really sold ad space.",
+      "framing": "extreme close-up insert",
+      "on_screen": "Repeat of S2 grid framing, now completely filled and glowing.",
+      "expression": "none",
+      "action": "Quiet hold as the full grid settles.",
+      "camera": "Slow push-in 1.0x -> 1.15x.",
+      "set": "desk"
+    },
+    {
+      "id": "S18",
+      "line": 16,
+      "words": "He sold a stunt nobody could ignore.",
+      "framing": "wide",
+      "on_screen": "Alex at sunset desk, full grid framed on the screen beside him, then end card.",
+      "expression": "gary: grin",
+      "action": "Calm sunset hold, then end card fades in.",
+      "camera": "Slow pull-out.",
+      "set": "desk"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {
+      "text": "Two thousand and five. A broke student sells one blank webpage for a million dollars.",
+      "speed": 1.24,
+      "gap": 0.12
+    },
+    {
+      "text": "Alex Tew needs cash for university in England.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "No product. No investors. Just a blank screen.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "He draws a grid. One thousand by one thousand pixels.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "One dollar a pixel, in ten-by-ten blocks.",
+      "speed": 1.24,
+      "gap": 0.25
+    },
+    {
+      "text": "His friends and family buy the first squares.",
+      "speed": 1.24,
+      "gap": 0.12
+    },
+    {
+      "text": "Click. One tiny square lights up.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "Then blogs link to the grid.",
+      "speed": 1.24,
+      "gap": 0.12
+    },
+    {
+      "text": "Click. Ten more squares.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "Then newspapers print the page.",
+      "speed": 1.24,
+      "gap": 0.12
+    },
+    {
+      "text": "Then television crews call.",
+      "speed": 1.24,
+      "gap": 0.12
+    },
+    {
+      "text": "Click. The grid fills wall to wall.",
+      "speed": 1.24,
+      "gap": 0.18
+    },
+    {
+      "text": "In four months, almost every pixel is gone.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "The final thousand sell on eBay for thirty-eight thousand one hundred dollars.",
+      "speed": 1.24,
+      "gap": 0.14
+    },
+    {
+      "text": "Total: one million thirty-seven thousand one hundred dollars.",
+      "speed": 1.24,
+      "gap": 0.3
+    },
+    {
+      "text": "And he never really sold ad space.",
+      "speed": 1.24,
+      "gap": 0.2
+    },
+    {
+      "text": "He sold a stunt nobody could ignore.",
+      "speed": 1.24,
+      "gap": 0.2
+    }
+  ],
+  "shot_beats": {
+    "S1": [
+      "Two thousand and five.",
+      "A broke student"
+    ],
+    "S3": [
+      "No product.",
+      "No investors.",
+      "Just a blank screen."
+    ]
+  },
+  "events": [
+    {
+      "id": "card_snap",
+      "kind": "crisp card snap",
+      "shot": "S1",
+      "line": 0,
+      "w": "Two",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "tag_stamp",
+      "kind": "price tag stamp",
+      "shot": "S1",
+      "line": 0,
+      "w": "million",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "coin_clink",
+      "kind": "single coin clink",
+      "shot": "S2",
+      "line": 1,
+      "w": "cash",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "grid_draw",
+      "kind": "grid lines snap",
+      "shot": "S4",
+      "line": 3,
+      "w": "grid.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "friends_laugh",
+      "kind": "group laugh + cash",
+      "shot": "S6",
+      "line": 5,
+      "w": "friends",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "click_1",
+      "kind": "mouse click pop",
+      "shot": "S7",
+      "line": 6,
+      "w": "Click.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "click_2",
+      "kind": "mouse click pop",
+      "shot": "S9",
+      "line": 8,
+      "w": "Click.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "paper_slap",
+      "kind": "newspaper slap",
+      "shot": "S10",
+      "line": 9,
+      "w": "print",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "tv_chime",
+      "kind": "broadcast chime",
+      "shot": "S11",
+      "line": 10,
+      "w": "television",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "click_3",
+      "kind": "rapid click cascade",
+      "shot": "S12",
+      "line": 11,
+      "w": "Click.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "gavel_stamp",
+      "kind": "auction stamp slam",
+      "shot": "S14",
+      "line": 13,
+      "w": "thirty-eight",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    },
+    {
+      "id": "register_total",
+      "kind": "cash register ka-ching",
+      "shot": "S15",
+      "line": 14,
+      "w": "one",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0
+    }
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": [
+    "S16"
+  ]
+}

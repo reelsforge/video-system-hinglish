@@ -1,0 +1,33 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {
+      "text": "This is a rock.",
+      "speed": 1.24,
+      "gap": 0.1
+    },
+    {
+      "text": "It does nothing.",
+      "speed": 1.24,
+      "gap": 0.15
+    }
+  ],
+  "shot_beats": {},
+  "events": [],
+  "_events_example": {
+    "id": "rock_clunk",
+    "kind": "rock lands",
+    "shot": "S2",
+    "line": 1,
+    "w": "nothing.",
+    "edge": "start",
+    "offset": 0.0,
+    "nth": 0,
+    "note": "copy into events[] to get EV['rock_clunk']"
+  },
+  "scratch_bed": "lounge",
+  "bed_silent_shots": []
+}

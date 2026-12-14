@@ -1,0 +1,30 @@
+{
+  "source": "fake-for-stage-demo",
+  "duration": 9.5,
+  "words": [
+    {"i": 0, "w": "He", "start": 0.15, "end": 0.35, "line": 0},
+    {"i": 1, "w": "waits", "start": 0.35, "end": 0.75, "line": 0},
+    {"i": 2, "w": "at", "start": 0.75, "end": 0.9, "line": 0},
+    {"i": 3, "w": "the", "start": 0.9, "end": 1.05, "line": 0},
+    {"i": 4, "w": "edge", "start": 1.05, "end": 1.45, "line": 0},
+    {"i": 5, "w": "of", "start": 1.45, "end": 1.6, "line": 0},
+    {"i": 6, "w": "the", "start": 1.6, "end": 1.75, "line": 0},
+    {"i": 7, "w": "world.", "start": 1.75, "end": 2.35, "line": 0},
+    {"i": 8, "w": "Down", "start": 2.7, "end": 3.0, "line": 1},
+    {"i": 9, "w": "on", "start": 3.0, "end": 3.15, "line": 1},
+    {"i": 10, "w": "the", "start": 3.15, "end": 3.3, "line": 1},
+    {"i": 11, "w": "boards,", "start": 3.3, "end": 3.8, "line": 1},
+    {"i": 12, "w": "the", "start": 3.9, "end": 4.05, "line": 1},
+    {"i": 13, "w": "rope", "start": 4.05, "end": 4.4, "line": 1},
+    {"i": 14, "w": "holds.", "start": 4.4, "end": 4.85, "line": 1},
+    {"i": 15, "w": "Experts", "start": 4.95, "end": 5.45, "line": 2},
+    {"i": 16, "w": "swore", "start": 5.45, "end": 5.8, "line": 2},
+    {"i": 17, "w": "it", "start": 5.8, "end": 5.9, "line": 2},
+    {"i": 18, "w": "would", "start": 5.9, "end": 6.1, "line": 2},
+    {"i": 19, "w": "fall.", "start": 6.1, "end": 6.6, "line": 2},
+    {"i": 20, "w": "Then", "start": 6.95, "end": 7.25, "line": 3},
+    {"i": 21, "w": "the", "start": 7.25, "end": 7.4, "line": 3},
+    {"i": 22, "w": "ground", "start": 7.4, "end": 7.8, "line": 3},
+    {"i": 23, "w": "shakes!", "start": 7.8, "end": 8.6, "line": 3}
+  ]
+}

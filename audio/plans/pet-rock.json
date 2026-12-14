@@ -1,0 +1,420 @@
+{
+  "voice": "am_michael",
+  "tailSeconds": 3.0,
+  "sentence_pause": 0.08,
+  "clause_pause": 0.03,
+  "segments": [
+    {
+      "text": "Christmas, 1975. Americans are paying four dollars for a rock. A million times.",
+      "speed": 1.24,
+      "gap": 0.1,
+      "say": "Christmas, nineteen seventy-five. Americans are paying four dollars for a rock. A million times.",
+      "say_groups": {
+        "1975.": 2
+      },
+      "holds": [
+        {
+          "before": 10,
+          "gap": 0.06,
+          "search": [
+            -0.35,
+            -0.05
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Eight months earlier, Gary is a broke ad writer in a California bar.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "His friends are complaining about their pets. The walking. The feeding. The mess.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "Gary says his pet is perfect. It's a rock.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "Everyone laughs. Gary goes home and starts writing.",
+      "speed": 1.24,
+      "gap": 0.4
+    },
+    {
+      "text": "He buys smooth beach stones from Mexico. One cent each.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "A rock is worth nothing. So he builds everything around it.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "A carry box with air holes. A bed of wood shavings.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "And a complete training manual.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "Sit. It sits. Stay. It stays.",
+      "speed": 1.0,
+      "gap": 0.15,
+      "parts": [
+        {
+          "say": "Sit!",
+          "gap_after": 0.24
+        },
+        {
+          "say": "It sits.",
+          "gap_after": 0.06
+        },
+        {
+          "say": "Stay!",
+          "gap_after": 0.24
+        },
+        {
+          "say": "It stays."
+        }
+      ]
+    },
+    {
+      "text": "Play dead. Your rock is a natural.",
+      "speed": 1.24,
+      "gap": 0.15,
+      "holds": [
+        {
+          "before": 2,
+          "gap": 0.22
+        }
+      ]
+    },
+    {
+      "text": "Roll over? It may need a little help.",
+      "speed": 1.24,
+      "gap": 0.15,
+      "holds": [
+        {
+          "before": 2,
+          "gap": 0.15
+        }
+      ]
+    },
+    {
+      "text": "Then a luxury department store orders hundreds.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "Then the newspapers call. Then television.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "One cent of rock. Four dollars at the till.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "By the new year, more than a million are sold.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "Gary is a millionaire.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "And he never really sold a rock.",
+      "speed": 1.24,
+      "gap": 0.5
+    },
+    {
+      "text": "He sold the box. The joke. The story.",
+      "speed": 1.24,
+      "gap": 0.15
+    },
+    {
+      "text": "People don't buy the product. They buy how it makes them feel.",
+      "speed": 0.85,
+      "gap": 0.15,
+      "semitones": -0.5,
+      "parts": [
+        {
+          "say": "People don't buy the product.",
+          "gap_after": 0.26
+        },
+        {
+          "say": "They buy how it makes them feel."
+        }
+      ]
+    }
+  ],
+  "shot_beats": {
+    "S7": [
+      "The walking.",
+      "The feeding.",
+      "The mess."
+    ],
+    "S28": [
+      "He sold the box.",
+      "The joke.",
+      "The story."
+    ]
+  },
+  "scratch_bed": "lounge",
+  "events": [
+    {
+      "id": "paper_rip",
+      "kind": "wrapping paper rip",
+      "shot": "S1",
+      "line": 0,
+      "w": "Christmas,",
+      "edge": "start",
+      "offset": 0.05,
+      "nth": 0,
+      "note": "paper tears as the shot opens"
+    },
+    {
+      "id": "box_pop_glint",
+      "kind": "box flaps pop + glint",
+      "shot": "S2",
+      "line": 0,
+      "w": "Americans",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "register_1",
+      "kind": "cash register ka-ching",
+      "shot": "S3",
+      "line": 0,
+      "w": "A",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": "lands on \"A million times.\""
+    },
+    {
+      "id": "rock_clunk",
+      "kind": "clunk of the rock on the bar, then 0.5 s of nothing",
+      "shot": "S9",
+      "line": 3,
+      "w": "rock.",
+      "edge": "end",
+      "offset": 0.0,
+      "nth": 0,
+      "duration": 0.5,
+      "note": "hold all sound for 0.5 s after the clunk"
+    },
+    {
+      "id": "group_laugh",
+      "kind": "group laugh",
+      "shot": "S10",
+      "line": 4,
+      "w": "laughs.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "typewriter",
+      "kind": "typewriter clatter",
+      "shot": "S11",
+      "line": 4,
+      "w": "writing.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "duration": 1.4,
+      "note": ""
+    },
+    {
+      "id": "surf",
+      "kind": "surf",
+      "shot": "S12",
+      "line": 5,
+      "w": "He",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "stones_pour",
+      "kind": "stones pouring",
+      "shot": "S12",
+      "line": 5,
+      "w": "stones",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "stamp_manual",
+      "kind": "small stamp",
+      "shot": "S17",
+      "line": 8,
+      "w": "manual.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": "small, lighter than the order stamps"
+    },
+    {
+      "id": "tick_sits",
+      "kind": "tick",
+      "shot": "S18",
+      "line": 9,
+      "w": "sits.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "tick_stays",
+      "kind": "tick",
+      "shot": "S18",
+      "line": 9,
+      "w": "stays.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "bell_natural",
+      "kind": "tiny bell",
+      "shot": "S19",
+      "line": 10,
+      "w": "natural.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "roll",
+      "kind": "rock roll",
+      "shot": "S20",
+      "line": 11,
+      "w": "Roll",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "roll_stop",
+      "kind": "roll stops",
+      "shot": "S20",
+      "line": 11,
+      "w": "over?",
+      "edge": "end",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "stamp_hundreds",
+      "kind": "stamp",
+      "shot": "S21",
+      "line": 12,
+      "w": "hundreds.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "newspaper_slam",
+      "kind": "newspaper slam",
+      "shot": "S22",
+      "line": 13,
+      "w": "newspapers",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "phone",
+      "kind": "phone ring",
+      "shot": "S22",
+      "line": 13,
+      "w": "call.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "applause",
+      "kind": "studio applause",
+      "shot": "S23",
+      "line": 13,
+      "w": "television.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "register_2",
+      "kind": "cash register ka-ching",
+      "shot": "S24",
+      "line": 14,
+      "w": "till.",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "counter_runup",
+      "kind": "counter run-up",
+      "shot": "S25",
+      "line": 15,
+      "w": "By",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": "ticks accelerate from here to the stamp"
+    },
+    {
+      "id": "stamp_million",
+      "kind": "stamp",
+      "shot": "S25",
+      "line": 15,
+      "w": "million",
+      "edge": "start",
+      "offset": 0.0,
+      "nth": 0,
+      "note": ""
+    },
+    {
+      "id": "final_chime",
+      "kind": "soft chime on the final pat",
+      "shot": "S30",
+      "line": 19,
+      "w": "feel.",
+      "edge": "end",
+      "offset": -0.1,
+      "nth": 0,
+      "note": ""
+    }
+  ]
+}

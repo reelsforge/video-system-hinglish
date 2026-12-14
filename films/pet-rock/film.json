@@ -1,0 +1,434 @@
+{
+  "slug": "pet-rock",
+  "titles": [
+    "He Sold Rocks for $4 and Became a Millionaire",
+    "Why a Million People Paid $4 for a Rock",
+    "How a Broke Ad Writer Sold a Million Rocks"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.5,
+  "tailSeconds": 3.0,
+  "end_card": "Your product is the rock. Your brand is the box.",
+  "facts_to_verify": [
+    "Gary Dahl, an advertising copywriter in Los Gatos, California, had the idea in a bar in April 1975 while friends complained about their pets.",
+    "The stones were smooth beach stones from Rosarito, Mexico, costing about one cent each.",
+    "Each Pet Rock came in a cardboard carry box with air holes, on a bed of straw or wood shavings, with a 32-page manual, The Care and Training of Your Pet Rock.",
+    "The manual included commands such as sit, stay, play dead and roll over.",
+    "The retail price was $3.95.",
+    "An early large order was 500 units from a department store (recalled as Neiman Marcus).",
+    "Newspapers and television covered it (recalled: Newsweek, The Tonight Show).",
+    "More than a million were sold within a few months around Christmas 1975 (commonly given as about 1.5 million in total).",
+    "Dahl became a millionaire from it. He died in 2015.",
+    "Dahl joked that freelance copywriter was another word for broke."
+  ],
+  "script": [
+    "Christmas, 1975. Americans are paying four dollars for a rock. A million times.",
+    "Eight months earlier, Gary is a broke ad writer in a California bar.",
+    "His friends are complaining about their pets. The walking. The feeding. The mess.",
+    "Gary says his pet is perfect. It's a rock.",
+    "Everyone laughs. Gary goes home and starts writing.",
+    "He buys smooth beach stones from Mexico. One cent each.",
+    "A rock is worth nothing. So he builds everything around it.",
+    "A carry box with air holes. A bed of wood shavings.",
+    "And a complete training manual.",
+    "Sit. It sits. Stay. It stays.",
+    "Play dead. Your rock is a natural.",
+    "Roll over? It may need a little help.",
+    "Then a luxury department store orders hundreds.",
+    "Then the newspapers call. Then television.",
+    "One cent of rock. Four dollars at the till.",
+    "By the new year, more than a million are sold.",
+    "Gary is a millionaire.",
+    "And he never really sold a rock.",
+    "He sold the box. The joke. The story.",
+    "People don't buy the product. They buy how it makes them feel."
+  ],
+  "cast": {
+    "gary": "The lead. An original caricature of a 1970s ad man, about 35: a long face with a big friendly nose, shaggy brown hair over his ears, long sideburns, a thick drooping moustache and no beard, heavy-lidded amused eyes, a wide-collared mustard shirt and a brown corduroy jacket. Lanky. Expressions: tired, the idea (smug, one brow up), grin, blink.",
+    "friends": "Three bar friends as one group: a round man with a comb-over, a tall woman with big glasses and a bob, a small man with a flat cap. Complaining, then laughing.",
+    "buyer": "A department-store buyer: sharp suit, pencil moustache, sceptical, then impressed.",
+    "child": "A child in pyjamas hugging the box on Christmas morning.",
+    "rock": "The star prop: a plain smooth grey beach stone, palm-sized. Never given a face. Its comedy is that it does nothing."
+  },
+  "colour_script": [
+    {
+      "scene": "Christmas morning",
+      "shots": "S1-S2, S29",
+      "light": "warm tree lights, cobalt window with snow, gold glints"
+    },
+    {
+      "scene": "store",
+      "shots": "S3, S21, S24",
+      "light": "bright cream and red, hard daylight from windows"
+    },
+    {
+      "scene": "bar, April 1975",
+      "shots": "S4-S10",
+      "light": "amber lamps, brown wood, teal shadows, one shaft of smoke-lit light"
+    },
+    {
+      "scene": "desk at night",
+      "shots": "S11, S13-S20, S27-S28",
+      "light": "one warm desk lamp in a cobalt room; the rock always in the lamp pool"
+    },
+    {
+      "scene": "beach",
+      "shots": "S12",
+      "light": "hot pale sand, turquoise sea, hard noon shadows"
+    },
+    {
+      "scene": "media and money",
+      "shots": "S22-S23, S25-S26",
+      "light": "studio pinks and oranges, then gold"
+    },
+    {
+      "scene": "ending",
+      "shots": "S30",
+      "light": "sunset through a window, salmon rim on Gary, long violet shadows"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "line": 0,
+      "words": "Christmas, 1975.",
+      "framing": "extreme close-up insert",
+      "on_screen": "A child's hands tearing wrapping paper off a small cardboard box under a Christmas tree. Code text 1975.",
+      "expression": "none",
+      "action": "Paper rips away in two snaps; ribbon flies.",
+      "camera": "Fast push-in, foreground baubles blurred.",
+      "set": "xmas_room"
+    },
+    {
+      "id": "S2",
+      "line": 0,
+      "words": "Americans are paying four dollars for a rock.",
+      "framing": "extreme close-up",
+      "on_screen": "The box flaps open: a plain grey rock on straw. The child's wide eyes reflected above it.",
+      "expression": "child: shock, then delight",
+      "action": "Flaps pop open; a glint on the rock.",
+      "camera": "One-frame punch-in on the rock.",
+      "set": "xmas_room"
+    },
+    {
+      "id": "S3",
+      "line": 0,
+      "words": "A million times.",
+      "framing": "wide",
+      "on_screen": "A department store counter with a long queue of shoppers, each holding the same little box. Code price sign $3.95; a code counter races toward 1,000,000.",
+      "expression": "eager shoppers",
+      "action": "The queue shuffles; a cash register drawer shoots open.",
+      "camera": "Blur-whip in; truck along the queue.",
+      "set": "store"
+    },
+    {
+      "id": "S4",
+      "line": 1,
+      "words": "Eight months earlier,",
+      "framing": "wide",
+      "on_screen": "A wood-panelled California bar, amber lamps, smoke. Code text APRIL 1975.",
+      "expression": "none",
+      "action": "Rewind streaks land on the bar; a ceiling fan turns.",
+      "camera": "Zoom-through from the register; slow drift.",
+      "set": "bar"
+    },
+    {
+      "id": "S5",
+      "line": 1,
+      "words": "Gary is a broke ad writer in a California bar.",
+      "framing": "medium close-up",
+      "on_screen": "Gary at the bar with one beer, a pocket turned inside out.",
+      "expression": "tired, amused",
+      "action": "He counts three coins on the bar; one rolls away.",
+      "camera": "Push-in 1.3x with a slight orbit.",
+      "set": "bar"
+    },
+    {
+      "id": "S6",
+      "line": 2,
+      "words": "His friends are complaining about their pets.",
+      "framing": "medium, group",
+      "on_screen": "Three friends at the table, all talking at once.",
+      "expression": "exasperated",
+      "action": "Hands wave; one slaps his forehead.",
+      "camera": "Truck across the three faces.",
+      "set": "bar"
+    },
+    {
+      "id": "S7",
+      "line": 2,
+      "words": "The walking. The feeding. The mess.",
+      "framing": "three quick inserts",
+      "on_screen": "A dog dragging its leash. A cat glaring at an empty bowl. A chewed slipper in a puddle.",
+      "expression": "none",
+      "action": "One beat each, snapped on the words.",
+      "camera": "Punch-in on each.",
+      "set": "bar"
+    },
+    {
+      "id": "S8",
+      "line": 3,
+      "words": "Gary says his pet is perfect.",
+      "framing": "close-up, frontal",
+      "on_screen": "Gary, the lamp behind his head as a halo.",
+      "expression": "the idea: smug, one brow up, finger raised",
+      "action": "A blink, then the brow goes up.",
+      "camera": "Slow push.",
+      "set": "bar"
+    },
+    {
+      "id": "S9",
+      "line": 3,
+      "words": "It's a rock.",
+      "framing": "insert",
+      "on_screen": "His hand sets a plain grey rock on the bar. It sits there.",
+      "expression": "none",
+      "action": "Clunk. Nothing else happens.",
+      "camera": "One-frame punch-in; hold dead still for the joke.",
+      "set": "bar"
+    },
+    {
+      "id": "S10",
+      "line": 4,
+      "words": "Everyone laughs.",
+      "framing": "medium, group",
+      "on_screen": "The three friends roaring with laughter.",
+      "expression": "laughing",
+      "action": "Heads back, the table shakes, a glass tips.",
+      "camera": "Whip in; shake with the laugh.",
+      "set": "bar"
+    },
+    {
+      "id": "S11",
+      "line": 4,
+      "words": "Gary goes home and starts writing.",
+      "framing": "medium wide",
+      "on_screen": "Gary at a desk at night, typewriter, one lamp; the rock sits beside the typewriter in the pool of light.",
+      "expression": "focused, small grin",
+      "action": "Keys hammer; crumpled pages pile up.",
+      "camera": "Push-in toward the rock.",
+      "set": "desk"
+    },
+    {
+      "id": "S12",
+      "line": 5,
+      "words": "He buys smooth beach stones from Mexico. One cent each.",
+      "framing": "wide, then insert",
+      "on_screen": "A hot Mexican beach covered in smooth grey stones; sacks being filled. Then one stone in a palm with a code tag 1 cent.",
+      "expression": "none",
+      "action": "Stones pour into a sack; one is held up to the sun.",
+      "camera": "Blur-whip in; push to the stone in the palm.",
+      "set": "beach"
+    },
+    {
+      "id": "S13",
+      "line": 6,
+      "words": "A rock is worth nothing.",
+      "framing": "extreme close-up",
+      "on_screen": "The rock alone in the lamp pool.",
+      "expression": "none",
+      "action": "Dust drifts. The rock does nothing.",
+      "camera": "Slow push; shallow focus.",
+      "set": "desk"
+    },
+    {
+      "id": "S14",
+      "line": 6,
+      "words": "So he builds everything around it.",
+      "framing": "insert, top-down",
+      "on_screen": "Gary's hands folding a flat cardboard sheet into a carry box around the rock.",
+      "expression": "none",
+      "action": "Fold, fold, tab in.",
+      "camera": "Top-down, slight rotation.",
+      "set": "desk"
+    },
+    {
+      "id": "S15",
+      "line": 7,
+      "words": "A carry box with air holes.",
+      "framing": "insert",
+      "on_screen": "The finished carry box with a handle and round air holes.",
+      "expression": "none",
+      "action": "A pencil pokes the last hole; the box is turned to the lens.",
+      "camera": "Orbit a quarter turn.",
+      "set": "desk"
+    },
+    {
+      "id": "S16",
+      "line": 7,
+      "words": "A bed of wood shavings.",
+      "framing": "extreme close-up",
+      "on_screen": "The rock lowered into a nest of fine wood shavings inside the box.",
+      "expression": "none",
+      "action": "Shavings settle; one curl springs up.",
+      "camera": "Focus pull from the box rim to the rock.",
+      "set": "desk"
+    },
+    {
+      "id": "S17",
+      "line": 8,
+      "words": "And a complete training manual.",
+      "framing": "insert",
+      "on_screen": "A small booklet; code title THE CARE AND TRAINING OF YOUR PET ROCK. Pages riffle under a thumb.",
+      "expression": "none",
+      "action": "Pages flip under a thumb.",
+      "camera": "Push-in; the title stamps on.",
+      "set": "desk"
+    },
+    {
+      "id": "S18",
+      "line": 9,
+      "words": "Sit. It sits. Stay. It stays.",
+      "framing": "medium insert",
+      "on_screen": "The rock on a small rug. Code command cards SIT and STAY pop beside it; a tick appears after each.",
+      "expression": "none",
+      "action": "The rock does not move at all. Ticks land on the words.",
+      "camera": "Locked off; tiny punch on each tick.",
+      "set": "desk"
+    },
+    {
+      "id": "S19",
+      "line": 10,
+      "words": "Play dead. Your rock is a natural.",
+      "framing": "close-up",
+      "on_screen": "The same rock, a tiny flower laid on it. Gary's face behind, deadpan proud.",
+      "expression": "Gary: proud",
+      "action": "A gold star sticker is pressed onto the rug beside the rock.",
+      "camera": "Slow push; focus from the rock to Gary.",
+      "set": "desk"
+    },
+    {
+      "id": "S20",
+      "line": 11,
+      "words": "Roll over? It may need a little help.",
+      "framing": "insert",
+      "on_screen": "A finger nudges the rock; it rolls over once and stops.",
+      "expression": "none",
+      "action": "Nudge, roll, stop.",
+      "camera": "Follow the roll.",
+      "set": "desk"
+    },
+    {
+      "id": "S21",
+      "line": 12,
+      "words": "Then a luxury department store orders hundreds.",
+      "framing": "close-up, then insert",
+      "on_screen": "The store buyer holding the box at arm's length. Then his stamp hits an order form: code stamp ORDERED.",
+      "expression": "sceptical, then impressed",
+      "action": "He reads the manual, snorts, stamps.",
+      "camera": "Push on his face; punch-in on the stamp.",
+      "set": "store"
+    },
+    {
+      "id": "S22",
+      "line": 13,
+      "words": "Then the newspapers call.",
+      "framing": "insert",
+      "on_screen": "A spinning newspaper lands; code headline PET ROCK MANIA.",
+      "expression": "none",
+      "action": "Spin, slam, a phone rings off the hook beside it.",
+      "camera": "Zoom-whip in.",
+      "set": "desk"
+    },
+    {
+      "id": "S23",
+      "line": 13,
+      "words": "Then television.",
+      "framing": "medium",
+      "on_screen": "A talk-show set seen inside a TV frame: Gary on the couch with the box on his knee.",
+      "expression": "Gary grin",
+      "action": "He lifts the rock out by its leash; studio lights flare.",
+      "camera": "Pull out through the TV screen.",
+      "set": "tv"
+    },
+    {
+      "id": "S24",
+      "line": 14,
+      "words": "One cent of rock. Four dollars at the till.",
+      "framing": "insert, split",
+      "on_screen": "Left: the rock with a code tag 1 cent. Right: a cash register ringing up code $3.95.",
+      "expression": "none",
+      "action": "The tag flips; the drawer shoots out.",
+      "camera": "Whip from the rock to the till.",
+      "set": "store"
+    },
+    {
+      "id": "S25",
+      "line": 15,
+      "words": "By the new year, more than a million are sold.",
+      "framing": "wide",
+      "on_screen": "A warehouse of stacked carry boxes rolling down a line. A code counter runs up to 1,000,000.",
+      "expression": "none",
+      "action": "Boxes stream past; the counter races and stamps.",
+      "camera": "Truck with the boxes; punch on the stamp.",
+      "set": "store"
+    },
+    {
+      "id": "S26",
+      "line": 16,
+      "words": "Gary is a millionaire.",
+      "framing": "close-up, frontal",
+      "on_screen": "Gary.",
+      "expression": "blink, then the grin",
+      "action": "Bank notes flutter down past him.",
+      "camera": "Punch-in on the grin.",
+      "set": "desk"
+    },
+    {
+      "id": "S27",
+      "line": 17,
+      "words": "And he never really sold a rock.",
+      "framing": "extreme close-up",
+      "on_screen": "The rock alone in the lamp pool, exactly as in S13.",
+      "expression": "none",
+      "action": "Nothing. Dust drifts.",
+      "camera": "Slow push.",
+      "set": "desk"
+    },
+    {
+      "id": "S28",
+      "line": 18,
+      "words": "He sold the box. The joke. The story.",
+      "framing": "three quick inserts",
+      "on_screen": "The carry box. The manual. A laughing face holding both.",
+      "expression": "laughing friend",
+      "action": "One beat each, snapped on the words.",
+      "camera": "Punch-in on each.",
+      "set": "desk"
+    },
+    {
+      "id": "S29",
+      "line": 19,
+      "words": "People don't buy the product.",
+      "framing": "close-up",
+      "on_screen": "The child hugging the box on Christmas morning, tree lights behind as soft discs.",
+      "expression": "pure joy",
+      "action": "A squeeze; the rock is patted.",
+      "camera": "Slow push.",
+      "set": "xmas_room"
+    },
+    {
+      "id": "S30",
+      "line": 19,
+      "words": "They buy how it makes them feel.",
+      "framing": "wide, held",
+      "on_screen": "Gary by a window at sunset, the rock on the sill; he pats it once. Then the code end card.",
+      "expression": "content",
+      "action": "One pat. The rock does nothing.",
+      "camera": "Slow pull-out, held to the end.",
+      "set": "desk"
+    }
+  ],
+  "fact_check": {
+    "date": "2026-12-10",
+    "verdict": "Core story confirmed (NYT and AP obituaries, Strong Museum, encyclopedia entry, scan of the 1975 manual). Changed: line 1 (a million rocks, not a million buyers), line 8 (bedding was excelsior / wood shavings), line 9 (page count disputed: 32, 36 or 21), line 13 (order of 500 or 1,000; 'first' unsourced).",
+    "safe_numbers": [
+      "one cent each",
+      "$3.95",
+      "more than one million sold by Christmas 1975",
+      "about 1.5 million in total"
+    ]
+  }
+}

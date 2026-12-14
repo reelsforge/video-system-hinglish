@@ -1,0 +1,137 @@
+{
+ "voice": "am_michael",
+ "tailSeconds": 3.0,
+ "sentence_pause": 0.08,
+ "clause_pause": 0.03,
+ "segments": [
+  {
+   "text": "A shadow bigger than the raft slides under Thor's feet.",
+   "speed": 1.24,
+   "gap": 0.1
+  },
+  {
+   "text": "He is a thousand miles out to sea. On nine logs. Tied with rope.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Rewind. Peru, 1947. Thor has a theory.",
+   "speed": 1.32,
+   "gap": 0.15,
+   "say": "Rewind. Peru, nineteen forty-seven. Thor has a theory.",
+   "say_groups": {
+    "1947.": 2
+   },
+   "sentence_pause": 0.03,
+   "clause_pause": 0.0
+  },
+  {
+   "text": "Ancient sailors could cross the Pacific on rafts. Four thousand miles.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Every expert laughs at him.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Balsa drinks water, they say. In two weeks it sinks. The ropes will snap.",
+   "speed": 1.24,
+   "gap": 0.4
+  },
+  {
+   "text": "So Thor builds the raft anyway. No nails. No engine.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Five friends climb on. And one parrot.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Day one. A tugboat lets go. There is no way back.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "The logs soak up water. Inch by inch, the raft sinks lower.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Thor cuts a piece off. It sinks like a stone.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "But only the outside is wet. The sap inside keeps the sea out.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "The ropes do not snap. The soft wood swallows them, and keeps them safe.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Sharks circle. The men pull them aboard by the tail.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Dinner flies onto the deck by itself.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Then comes the storm. One wave takes the parrot.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Days later, the sea takes a man too.",
+   "speed": 1.24,
+   "gap": 0.7
+  },
+  {
+   "text": "His friend dives in with a rope. Both come back.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "The giant shadow? A whale shark. It circles the raft. Then it is gone.",
+   "speed": 1.24,
+   "gap": 0.5
+  },
+  {
+   "text": "Day one hundred and one. A reef. The raft slams into it.",
+   "speed": 1.24,
+   "gap": 0.15,
+   "kokoro_trim": false
+  },
+  {
+   "text": "Six men crawl ashore in Polynesia. Every one alive.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "Thor was wrong about history. Scientists say the islanders came from Asia.",
+   "speed": 1.24,
+   "gap": 0.15
+  },
+  {
+   "text": "But he was right about the raft.",
+   "speed": 0.82,
+   "gap": 0.6,
+   "semitones": -0.5,
+   "word_gains": {
+    "right": 2.0,
+    "about": -1.5,
+    "the": -2.0,
+    "raft": -2.5
+   }
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+name: Render Video System
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Pipeline stage to run'
+        required: true
+        default: 'check'
+        type: choice
+        options:
+          - check
+          - scratch-audio
+          - full-audio
+          - preview
+          - render
+          - still
+          - produce
+      film_slug:
+        description: 'Film folder slug (e.g. pet-rock, smoke-test, or new film slug)'
+        required: true
+        default: 'smoke-test'
+        type: string
+      frames:
+        description: 'Frame range for preview mode (e.g. 0:300)'
+        required: false
+        default: '0:120'
+        type: string
+      still_frame:
+        description: 'Frame number for still mode'
+        required: false
+        default: '60'
+        type: string
+      workers:
+        description: 'Number of render workers'
+        required: false
+        default: '4'
+        type: string
+
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin ffmpeg fontconfig fonts-dejavu-core \
+            fonts-liberation fonts-urw-base35 fonts-mplus fonts-roboto-slab \
+            fonts-courier-prime fonts-league-spartan fonts-gfs-didot curl ca-certificates
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Cache bundle tarball
+        id: cache-bundle
+        uses: actions/cache@v4
+        with:
+          path: ~/bundle-cache
+          key: video-system-bundle-v1
+
+      - name: Download bundle if not cached
+        if: steps.cache-bundle.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/bundle-cache
+          FILE_ID="1t35uokLY1yG2vCo0R2RbSYR_7Oz9Jiyx"
+          OUT="$HOME/bundle-cache/video-system-bundle-with-caches.tar.gz"
+          curl -L -c /tmp/cookies.txt "https://drive.google.com/uc?export=download&id=${FILE_ID}" -o /tmp/interstitial.html
+          CONFIRM=$(grep -oE 'confirm=[^&"]+' /tmp/interstitial.html | head -n1 | cut -d= -f2 || true)
+          UUID=$(grep -oE 'uuid=[^&"]+' /tmp/interstitial.html | head -n1 | cut -d= -f2 || true)
+          if [ -n "$UUID" ]; then
+            curl -L -b /tmp/cookies.txt "https://drive.usercontent.google.com/download?id=${FILE_ID}&export=download&confirm=${CONFIRM:-t}&uuid=${UUID}" -o "$OUT"
+          else
+            curl -L -b /tmp/cookies.txt "https://drive.usercontent.google.com/download?id=${FILE_ID}&export=download&confirm=t" -o "$OUT"
+          fi
+          ls -lh "$OUT"
+
+      - name: Unpack bundle to ~/work and overlay repo
+        run: |
+          mkdir -p ~/work
+          tar -xzf ~/bundle-cache/video-system-bundle-with-caches.tar.gz -C ~/work
+          rsync -a --exclude='.git' --exclude='.github' "$GITHUB_WORKSPACE/" ~/work/video-system/
+          cd ~/work/video-system/toon && uv sync --frozen
+
+      - name: Run check_setup.py
+        if: inputs.mode == 'check'
+        run: |
+          cd ~/work/video-system
+          python3 tools/check_setup.py
+
+      - name: Build scratch audio and timings
+        if: inputs.mode == 'scratch-audio'
+        run: |
+          cd ~/work/video-system/audio
+          bash ./build.sh "../films/${{ inputs.film_slug }}" --scratch
+
+      - name: Build final audio mix
+        if: inputs.mode == 'full-audio'
+        run: |
+          cd ~/work/video-system/audio
+          bash ./build.sh "../films/${{ inputs.film_slug }}"
+
+      - name: Render still frame
+        if: inputs.mode == 'still'
+        run: |
+          MODULE="${{ inputs.film_slug }}"
+          MODULE="${MODULE//-/_}"
+          mkdir -p "$HOME/work/video-system/films/${{ inputs.film_slug }}/out"
+          cd ~/work/video-system/toon
+          PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
+            --still "${{ inputs.still_frame }}" \
+            -o "$HOME/work/video-system/films/${{ inputs.film_slug }}/out/still_${{ inputs.still_frame }}.png"
+
+      - name: Render preview range
+        if: inputs.mode == 'preview'
+        run: |
+          MODULE="${{ inputs.film_slug }}"
+          MODULE="${MODULE//-/_}"
+          cd ~/work/video-system/toon
+          PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
+            --frames "${{ inputs.frames }}" --preview --workers "${{ inputs.workers }}"
+
+      - name: Render full film
+        if: inputs.mode == 'render'
+        run: |
+          MODULE="${{ inputs.film_slug }}"
+          MODULE="${MODULE//-/_}"
+          cd ~/work/video-system/toon
+          PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
+            --workers "${{ inputs.workers }}"
+
+      - name: Produce full film (final audio + render + contact sheet + instagram copy)
+        if: inputs.mode == 'produce'
+        run: |
+          MODULE="${{ inputs.film_slug }}"
+          MODULE="${MODULE//-/_}"
+          cd ~/work/video-system/audio
+          bash ./build.sh "../films/${{ inputs.film_slug }}"
+          cd ~/work/video-system/toon
+          PYTHONPATH=. uv run python -m toon.stage.render "toon.films.${MODULE}.film" \
+            --workers "${{ inputs.workers }}"
+          OUT="$HOME/work/video-system/films/${{ inputs.film_slug }}/out"
+          mkdir -p "$OUT/review"
+          ffmpeg -y -i "$OUT/${MODULE}.mp4" -vf "fps=18/46,scale=360:640,tile=6x3" -frames:v 1 "$OUT/review/contact.png"
+          ffmpeg -y -i "$OUT/${MODULE}.mp4" -c:v libx264 -crf 20 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$OUT/${MODULE}_instagram.mp4"
+          gh release view "render-${{ inputs.film_slug }}" --repo "${{ github.repository }}" >/dev/null 2>&1 || \
+            gh release create "render-${{ inputs.film_slug }}" --repo "${{ github.repository }}" --title "${{ inputs.film_slug }} render" --notes "Rendered outputs"
+          gh release upload "render-${{ inputs.film_slug }}" "$OUT/${MODULE}_instagram.mp4" "$OUT/review/contact.png" --repo "${{ github.repository }}" --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Upload outputs as artifact
+        if: always() && inputs.mode != 'check'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.film_slug }}-${{ inputs.mode }}-${{ github.run_number }}
+          path: |
+            ~/work/video-system/films/${{ inputs.film_slug }}/out/
+            ~/work/video-system/films/${{ inputs.film_slug }}/timings.json
+            ~/work/video-system/films/${{ inputs.film_slug }}/audio/
+          if-no-files-found: ignore

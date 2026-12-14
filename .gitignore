@@ -1,0 +1,23 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+toon/.cache/
+toon/.venv/
+
+# Large binary models & caches (fetched from bundle in GitHub Actions)
+audio/models/
+films/*/fit/
+films/*/out/
+films/*/audio/*.wav
+films/*/audio/*.mp3
+*.tar.gz
+*.mp4
+*.mov
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+films/*/gh-artifact/

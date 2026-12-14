@@ -1,0 +1,110 @@
+{
+ "voice": "am_michael",
+ "segments": [
+  {
+   "text": "He is a thousand miles out to sea, on a raft of nine logs.",
+   "speed": 1.16,
+   "gap": 0.1
+  },
+  {
+   "text": "Experts swore it would sink.",
+   "speed": 1.14,
+   "gap": 0.2
+  },
+  {
+   "text": "He grins.",
+   "speed": 1.2,
+   "gap": 0.2,
+   "tight_tail": true
+  },
+  {
+   "text": "Then a shadow as big as the raft slides beneath his feet.",
+   "speed": 1.04,
+   "gap": 0.4,
+   "semitones": -1.0,
+   "split_before": "beneath",
+   "split_gap": 0.09,
+   "emphasis_from": "beneath",
+   "emphasis_db": 3.0
+  }
+ ],
+ "events": [
+  {
+   "id": "rumble_pullout",
+   "kind": "zoom rumble",
+   "clause": "C1",
+   "word": 5,
+   "note": "low rumble peaking mid pull-out (on 'out')"
+  },
+  {
+   "id": "whoosh_C2",
+   "kind": "whoosh (blur-whip down)",
+   "clause": "C2",
+   "shot": "C2",
+   "note": "centred on the C2 shot start"
+  },
+  {
+   "id": "surge_C2",
+   "kind": "water surge",
+   "clause": "C2",
+   "word": 12,
+   "note": "water surges up between the logs (on 'nine')"
+  },
+  {
+   "id": "creak_C2",
+   "kind": "rope creak",
+   "clause": "C2",
+   "word": 13,
+   "note": "rope creaks tight (on 'logs')"
+  },
+  {
+   "id": "whoosh_C3",
+   "kind": "whoosh (zoom-whip in)",
+   "clause": "C3",
+   "shot": "C3",
+   "note": "centred on the C3 shot start"
+  },
+  {
+   "id": "grin_pop_chime",
+   "kind": "pop + glint chime",
+   "clause": "C4",
+   "word": 20,
+   "note": "grin snaps, gold tooth glints (start of 'grins')"
+  },
+  {
+   "id": "whoosh_C5",
+   "kind": "whoosh (blur-whip)",
+   "clause": "C5",
+   "shot": "C5",
+   "note": "centred on the C5 shot start"
+  },
+  {
+   "id": "gulls_scatter",
+   "kind": "gulls scatter",
+   "clause": "C5",
+   "word": 25,
+   "note": "gulls burst away (on 'big')"
+  },
+  {
+   "id": "sub_swell_shadow",
+   "kind": "deep sub swell",
+   "clause": "C5",
+   "word": 28,
+   "note": "peak as the shadow passes under the raft (on 'raft')"
+  },
+  {
+   "id": "whoosh_C6",
+   "kind": "whoosh (zoom-whip up)",
+   "clause": "C6",
+   "shot": "C6",
+   "note": "centred on the C6 shot start"
+  },
+  {
+   "id": "shock_hit_sting",
+   "kind": "hit + orchestral sting",
+   "clause": "C6",
+   "word": 29,
+   "note": "head snaps back (start of 'slides')"
+  }
+ ]
+}

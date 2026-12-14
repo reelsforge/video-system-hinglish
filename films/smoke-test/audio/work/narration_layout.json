@@ -1,0 +1,71 @@
+{
+  "voice": "am_michael",
+  "sr": 48000,
+  "lines": [
+    {
+      "line": 0,
+      "text": "This is a rock.",
+      "offset": 0.1,
+      "dur": 0.892,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "This",
+          "phon": "\u00f0\u026as",
+          "start": 0.0347,
+          "end": 0.2097
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 0.2597,
+          "end": 0.3597
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.4097,
+          "end": 0.4597
+        },
+        {
+          "w": "rock.",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 0.5347,
+          "end": 0.892
+        }
+      ]
+    },
+    {
+      "line": 1,
+      "text": "It does nothing.",
+      "offset": 1.142,
+      "dur": 0.802,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "It",
+          "phon": "\u026at",
+          "start": 0.0497,
+          "end": 0.1247
+        },
+        {
+          "w": "does",
+          "phon": "d\u02c8\u028cz",
+          "start": 0.1497,
+          "end": 0.3247
+        },
+        {
+          "w": "nothing.",
+          "phon": "n\u02c8\u028c\u03b8\u026a\u014b",
+          "start": 0.3997,
+          "end": 0.802
+        }
+      ]
+    }
+  ],
+  "speech_end": 1.944
+}

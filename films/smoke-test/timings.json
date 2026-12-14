@@ -1,0 +1,17 @@
+{
+  "source": "narration-v1",
+  "duration": 4.9167,
+  "words": [
+    {"i": 0, "w": "This", "start": 0.11, "end": 0.31, "line": 0},
+    {"i": 1, "w": "is", "start": 0.31, "end": 0.46, "line": 0},
+    {"i": 2, "w": "a", "start": 0.46, "end": 0.573, "line": 0},
+    {"i": 3, "w": "rock.", "start": 0.573, "end": 0.967, "line": 0},
+    {"i": 4, "w": "It", "start": 1.152, "end": 1.239, "line": 1},
+    {"i": 5, "w": "does", "start": 1.239, "end": 1.464, "line": 1},
+    {"i": 6, "w": "nothing.", "start": 1.464, "end": 1.907, "line": 1}
+  ],
+  "shots": [
+    {"id": "S1", "line": 0, "firstWord": 0, "start": 0.0, "startFrame": 0},
+    {"id": "S2", "line": 1, "firstWord": 4, "start": 1.152, "startFrame": 28}
+  ]
+}

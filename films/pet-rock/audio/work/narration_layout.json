@@ -1,0 +1,1289 @@
+{
+  "voice": "am_michael",
+  "sr": 48000,
+  "lines": [
+    {
+      "line": 0,
+      "text": "Christmas, 1975. Americans are paying four dollars for a rock. A million times.",
+      "offset": 0.1,
+      "dur": 5.577,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Christmas,",
+          "phon": "Christmas,",
+          "start": 0.0133,
+          "end": 0.5133
+        },
+        {
+          "w": "1975.",
+          "phon": "nineteenseventy-five.",
+          "start": 0.5133,
+          "end": 2.0433
+        },
+        {
+          "w": "Americans",
+          "phon": "Americans",
+          "start": 2.0433,
+          "end": 2.5433
+        },
+        {
+          "w": "are",
+          "phon": "are",
+          "start": 2.5433,
+          "end": 2.6683
+        },
+        {
+          "w": "paying",
+          "phon": "paying",
+          "start": 2.6683,
+          "end": 3.0433
+        },
+        {
+          "w": "four",
+          "phon": "four",
+          "start": 3.0433,
+          "end": 3.2933
+        },
+        {
+          "w": "dollars",
+          "phon": "dollars",
+          "start": 3.2933,
+          "end": 3.6933
+        },
+        {
+          "w": "for",
+          "phon": "for",
+          "start": 3.6933,
+          "end": 3.8933
+        },
+        {
+          "w": "a",
+          "phon": "a",
+          "start": 3.8933,
+          "end": 3.9333
+        },
+        {
+          "w": "rock.",
+          "phon": "rock.",
+          "start": 3.8933,
+          "end": 4.3633
+        },
+        {
+          "w": "A",
+          "phon": "A",
+          "start": 4.7033,
+          "end": 4.7433
+        },
+        {
+          "w": "million",
+          "phon": "million",
+          "start": 4.7033,
+          "end": 5.0783
+        },
+        {
+          "w": "times.",
+          "phon": "times.",
+          "start": 5.0783,
+          "end": 5.577
+        }
+      ]
+    },
+    {
+      "line": 1,
+      "text": "Eight months earlier, Gary is a broke ad writer in a California bar.",
+      "offset": 5.827,
+      "dur": 3.757,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Eight",
+          "phon": "\u02c8e\u026at",
+          "start": 0.007,
+          "end": 0.207
+        },
+        {
+          "w": "months",
+          "phon": "m\u02c8\u028cn\u03b8s",
+          "start": 0.257,
+          "end": 0.507
+        },
+        {
+          "w": "earlier,",
+          "phon": "\u02c8\u025c\u02d0l\u026a\u025a",
+          "start": 0.557,
+          "end": 1.082
+        },
+        {
+          "w": "Gary",
+          "phon": "\u0261\u02c8\u00e6\u0279i",
+          "start": 1.257,
+          "end": 1.532
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 1.582,
+          "end": 1.657
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.682,
+          "end": 1.707
+        },
+        {
+          "w": "broke",
+          "phon": "b\u0279\u02c8o\u028ak",
+          "start": 1.757,
+          "end": 2.032
+        },
+        {
+          "w": "ad",
+          "phon": "\u02c8\u00e6d",
+          "start": 2.107,
+          "end": 2.307
+        },
+        {
+          "w": "writer",
+          "phon": "\u0279\u02c8a\u026a\u027e\u025a\u0279",
+          "start": 2.357,
+          "end": 2.682
+        },
+        {
+          "w": "in",
+          "phon": "\u026an",
+          "start": 2.707,
+          "end": 2.757
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 2.782,
+          "end": 2.807
+        },
+        {
+          "w": "California",
+          "phon": "k\u02cc\u00e6l\u026af\u02c8\u0254\u02d0\u0279ni\u0259",
+          "start": 2.857,
+          "end": 3.482
+        },
+        {
+          "w": "bar.",
+          "phon": "b\u02c8\u0251\u02d0\u0279",
+          "start": 3.532,
+          "end": 3.757
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "text": "His friends are complaining about their pets. The walking. The feeding. The mess.",
+      "offset": 9.734,
+      "dur": 3.997,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "His",
+          "phon": "h\u026az",
+          "start": 0.0083,
+          "end": 0.1583
+        },
+        {
+          "w": "friends",
+          "phon": "f\u0279\u02c8\u025bndz",
+          "start": 0.2083,
+          "end": 0.4583
+        },
+        {
+          "w": "are",
+          "phon": "\u0251\u02d0\u0279",
+          "start": 0.4833,
+          "end": 0.5583
+        },
+        {
+          "w": "complaining",
+          "phon": "k\u0259mpl\u02c8e\u026an\u026a\u014b",
+          "start": 0.6083,
+          "end": 1.0833
+        },
+        {
+          "w": "about",
+          "phon": "\u0250b\u02cca\u028at",
+          "start": 1.1083,
+          "end": 1.2833
+        },
+        {
+          "w": "their",
+          "phon": "\u00f0\u025b\u0279",
+          "start": 1.3083,
+          "end": 1.4333
+        },
+        {
+          "w": "pets.",
+          "phon": "p\u02c8\u025bts",
+          "start": 1.4833,
+          "end": 2.0833
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 2.2083,
+          "end": 2.2833
+        },
+        {
+          "w": "walking.",
+          "phon": "w\u02c8\u0254\u02d0k\u026a\u014b",
+          "start": 2.3333,
+          "end": 2.8333
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 2.9333,
+          "end": 3.0083
+        },
+        {
+          "w": "feeding.",
+          "phon": "f\u02c8i\u02d0d\u026a\u014b",
+          "start": 3.0833,
+          "end": 3.4833
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 3.5333,
+          "end": 3.5833
+        },
+        {
+          "w": "mess.",
+          "phon": "m\u02c8\u025bs",
+          "start": 3.6333,
+          "end": 3.997
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "text": "Gary says his pet is perfect. It's a rock.",
+      "offset": 13.881,
+      "dur": 2.282,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Gary",
+          "phon": "\u0261\u02c8\u00e6\u0279i",
+          "start": 0.0333,
+          "end": 0.2833
+        },
+        {
+          "w": "says",
+          "phon": "s\u02c8\u025bz",
+          "start": 0.3333,
+          "end": 0.5083
+        },
+        {
+          "w": "his",
+          "phon": "h\u026az",
+          "start": 0.5333,
+          "end": 0.6583
+        },
+        {
+          "w": "pet",
+          "phon": "p\u02c8\u025bt",
+          "start": 0.7083,
+          "end": 0.8583
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 0.8833,
+          "end": 0.9833
+        },
+        {
+          "w": "perfect.",
+          "phon": "p\u02c8\u025c\u02d0f\u025bkt",
+          "start": 1.0333,
+          "end": 1.5583
+        },
+        {
+          "w": "It's",
+          "phon": "\u026ats",
+          "start": 1.6833,
+          "end": 1.8083
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.8333,
+          "end": 1.8833
+        },
+        {
+          "w": "rock.",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 1.9333,
+          "end": 2.282
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "text": "Everyone laughs. Gary goes home and starts writing.",
+      "offset": 16.563,
+      "dur": 2.777,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Everyone",
+          "phon": "\u02c8\u025bv\u0279\u026aw\u02cc\u028cn",
+          "start": 0.0233,
+          "end": 0.4233
+        },
+        {
+          "w": "laughs.",
+          "phon": "l\u02c8\u00e6fs",
+          "start": 0.4733,
+          "end": 1.0233
+        },
+        {
+          "w": "Gary",
+          "phon": "\u0261\u02c8\u00e6\u0279i",
+          "start": 1.1983,
+          "end": 1.4483
+        },
+        {
+          "w": "goes",
+          "phon": "\u0261o\u028az",
+          "start": 1.4983,
+          "end": 1.6983
+        },
+        {
+          "w": "home",
+          "phon": "h\u02c8o\u028am",
+          "start": 1.7483,
+          "end": 1.9483
+        },
+        {
+          "w": "and",
+          "phon": "\u00e6nd",
+          "start": 1.9733,
+          "end": 2.0483
+        },
+        {
+          "w": "starts",
+          "phon": "st\u02c8\u0251\u02d0\u0279ts",
+          "start": 2.0983,
+          "end": 2.3983
+        },
+        {
+          "w": "writing.",
+          "phon": "\u0279\u02c8a\u026a\u027e\u026a\u014b",
+          "start": 2.4483,
+          "end": 2.777
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "text": "He buys smooth beach stones from Mexico. One cent each.",
+      "offset": 19.49,
+      "dur": 3.212,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "He",
+          "phon": "hi\u02d0",
+          "start": 0.0147,
+          "end": 0.0897
+        },
+        {
+          "w": "buys",
+          "phon": "b\u02c8a\u026az",
+          "start": 0.1397,
+          "end": 0.3897
+        },
+        {
+          "w": "smooth",
+          "phon": "sm\u02c8u\u02d0\u00f0",
+          "start": 0.4647,
+          "end": 0.7647
+        },
+        {
+          "w": "beach",
+          "phon": "b\u02c8i\u02d0t\u0283",
+          "start": 0.8147,
+          "end": 1.0147
+        },
+        {
+          "w": "stones",
+          "phon": "st\u02c8o\u028anz",
+          "start": 1.0647,
+          "end": 1.3897
+        },
+        {
+          "w": "from",
+          "phon": "f\u0279\u028cm",
+          "start": 1.4147,
+          "end": 1.5147
+        },
+        {
+          "w": "Mexico.",
+          "phon": "m\u02c8\u025bks\u026ak\u02cco\u028a",
+          "start": 1.5647,
+          "end": 2.2647
+        },
+        {
+          "w": "One",
+          "phon": "w\u02c8\u028cn",
+          "start": 2.3897,
+          "end": 2.5647
+        },
+        {
+          "w": "cent",
+          "phon": "s\u02c8\u025bnt",
+          "start": 2.6397,
+          "end": 2.8897
+        },
+        {
+          "w": "each.",
+          "phon": "\u02c8i\u02d0t\u0283",
+          "start": 2.9397,
+          "end": 3.212
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "text": "A rock is worth nothing. So he builds everything around it.",
+      "offset": 22.852,
+      "dur": 2.927,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "A",
+          "phon": "\u0250",
+          "start": 0.0397,
+          "end": 0.0897
+        },
+        {
+          "w": "rock",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 0.1647,
+          "end": 0.4647
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 0.5147,
+          "end": 0.6147
+        },
+        {
+          "w": "worth",
+          "phon": "w\u02c8\u025c\u02d0\u03b8",
+          "start": 0.6647,
+          "end": 0.8647
+        },
+        {
+          "w": "nothing.",
+          "phon": "n\u02c8\u028c\u03b8\u026a\u014b",
+          "start": 0.9147,
+          "end": 1.3897
+        },
+        {
+          "w": "So",
+          "phon": "s\u02cco\u028a",
+          "start": 1.5147,
+          "end": 1.6147
+        },
+        {
+          "w": "he",
+          "phon": "hi\u02d0",
+          "start": 1.6397,
+          "end": 1.7147
+        },
+        {
+          "w": "builds",
+          "phon": "b\u02c8\u026aldz",
+          "start": 1.7647,
+          "end": 2.0397
+        },
+        {
+          "w": "everything",
+          "phon": "\u02c8\u025bv\u0279\u026a\u03b8\u02cc\u026a\u014b",
+          "start": 2.1147,
+          "end": 2.5147
+        },
+        {
+          "w": "around",
+          "phon": "\u025a\u0279\u02c8a\u028and",
+          "start": 2.5647,
+          "end": 2.8647
+        },
+        {
+          "w": "it.",
+          "phon": "\u026at",
+          "start": 2.9147,
+          "end": 2.927
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "text": "A carry box with air holes. A bed of wood shavings.",
+      "offset": 25.929,
+      "dur": 2.927,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "A",
+          "phon": "\u0250",
+          "start": 0.0333,
+          "end": 0.0833
+        },
+        {
+          "w": "carry",
+          "phon": "k\u02c8\u00e6\u0279i",
+          "start": 0.1333,
+          "end": 0.4083
+        },
+        {
+          "w": "box",
+          "phon": "b\u02c8\u0251\u02d0ks",
+          "start": 0.4583,
+          "end": 0.7833
+        },
+        {
+          "w": "with",
+          "phon": "w\u026a\u00f0",
+          "start": 0.8083,
+          "end": 0.9333
+        },
+        {
+          "w": "air",
+          "phon": "\u02c8\u025b\u0279",
+          "start": 0.9833,
+          "end": 1.1333
+        },
+        {
+          "w": "holes.",
+          "phon": "h\u02c8o\u028alz",
+          "start": 1.1833,
+          "end": 1.6833
+        },
+        {
+          "w": "A",
+          "phon": "\u0250",
+          "start": 1.8083,
+          "end": 1.8583
+        },
+        {
+          "w": "bed",
+          "phon": "b\u02c8\u025bd",
+          "start": 1.9083,
+          "end": 2.0333
+        },
+        {
+          "w": "of",
+          "phon": "\u028cv",
+          "start": 2.0583,
+          "end": 2.1333
+        },
+        {
+          "w": "wood",
+          "phon": "w\u02c8\u028ad",
+          "start": 2.1833,
+          "end": 2.3583
+        },
+        {
+          "w": "shavings.",
+          "phon": "\u0283\u02c8e\u026av\u026a\u014bz",
+          "start": 2.4333,
+          "end": 2.927
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "text": "And a complete training manual.",
+      "offset": 29.006,
+      "dur": 1.452,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "And",
+          "phon": "\u00e6nd",
+          "start": 0.0223,
+          "end": 0.0973
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.1223,
+          "end": 0.1473
+        },
+        {
+          "w": "complete",
+          "phon": "k\u0259mpl\u02c8i\u02d0t",
+          "start": 0.1973,
+          "end": 0.5973
+        },
+        {
+          "w": "training",
+          "phon": "t\u0279\u02c8e\u026an\u026a\u014b",
+          "start": 0.6473,
+          "end": 0.9973
+        },
+        {
+          "w": "manual.",
+          "phon": "m\u02c8\u00e6nju\u02d0\u0259l",
+          "start": 1.0473,
+          "end": 1.452
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "text": "Sit. It sits. Stay. It stays.",
+      "offset": 30.608,
+      "dur": 3.225,
+      "speed": 1.0,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Sit.",
+          "phon": "s\u02c8\u026at",
+          "start": 0.004,
+          "end": 0.5103
+        },
+        {
+          "w": "It",
+          "phon": "\u026at",
+          "start": 0.811,
+          "end": 0.911
+        },
+        {
+          "w": "sits.",
+          "phon": "s\u02c8\u026ats",
+          "start": 0.986,
+          "end": 1.541
+        },
+        {
+          "w": "Stay.",
+          "phon": "st\u02c8e\u026a",
+          "start": 1.613,
+          "end": 2.223
+        },
+        {
+          "w": "It",
+          "phon": "\u026at",
+          "start": 2.475,
+          "end": 2.575
+        },
+        {
+          "w": "stays.",
+          "phon": "st\u02c8e\u026az",
+          "start": 2.625,
+          "end": 3.225
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "text": "Play dead. Your rock is a natural.",
+      "offset": 33.983,
+      "dur": 2.032,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Play",
+          "phon": "pl\u02c8e\u026a",
+          "start": 0.0297,
+          "end": 0.2547
+        },
+        {
+          "w": "dead.",
+          "phon": "d\u02c8\u025bd",
+          "start": 0.3047,
+          "end": 0.6047
+        },
+        {
+          "w": "Your",
+          "phon": "j\u028a\u0279",
+          "start": 0.9247,
+          "end": 1.0497
+        },
+        {
+          "w": "rock",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 1.0997,
+          "end": 1.3747
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 1.3997,
+          "end": 1.4747
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.4997,
+          "end": 1.5247
+        },
+        {
+          "w": "natural.",
+          "phon": "n\u02c8\u00e6t\u0283\u025a\u0279\u0259l",
+          "start": 1.5747,
+          "end": 2.032
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "text": "Roll over? It may need a little help.",
+      "offset": 36.165,
+      "dur": 2.012,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Roll",
+          "phon": "\u0279\u02c8o\u028al",
+          "start": 0.052,
+          "end": 0.302
+        },
+        {
+          "w": "over?",
+          "phon": "\u02c8o\u028av\u025a",
+          "start": 0.352,
+          "end": 0.777
+        },
+        {
+          "w": "It",
+          "phon": "\u026at",
+          "start": 1.052,
+          "end": 1.102
+        },
+        {
+          "w": "may",
+          "phon": "m\u02c8e\u026a",
+          "start": 1.127,
+          "end": 1.227
+        },
+        {
+          "w": "need",
+          "phon": "n\u02c8i\u02d0d",
+          "start": 1.277,
+          "end": 1.452
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.477,
+          "end": 1.502
+        },
+        {
+          "w": "little",
+          "phon": "l\u02c8\u026a\u027e\u0259l",
+          "start": 1.527,
+          "end": 1.677
+        },
+        {
+          "w": "help.",
+          "phon": "h\u02c8\u025blp",
+          "start": 1.727,
+          "end": 2.012
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "text": "Then a luxury department store orders hundreds.",
+      "offset": 38.327,
+      "dur": 2.502,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 0.017,
+          "end": 0.192
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.242,
+          "end": 0.292
+        },
+        {
+          "w": "luxury",
+          "phon": "l\u02c8\u028ck\u0283\u025a\u0279i",
+          "start": 0.367,
+          "end": 0.742
+        },
+        {
+          "w": "department",
+          "phon": "d\u1d7bp\u02c8\u0251\u02d0\u0279tm\u0259nt",
+          "start": 0.767,
+          "end": 1.192
+        },
+        {
+          "w": "store",
+          "phon": "st\u02c8\u0254\u02d0\u0279",
+          "start": 1.242,
+          "end": 1.617
+        },
+        {
+          "w": "orders",
+          "phon": "\u02c8\u0254\u02d0\u0279d\u025az",
+          "start": 1.692,
+          "end": 1.967
+        },
+        {
+          "w": "hundreds.",
+          "phon": "h\u02c8\u028cnd\u0279\u026adz",
+          "start": 2.017,
+          "end": 2.502
+        }
+      ]
+    },
+    {
+      "line": 13,
+      "text": "Then the newspapers call. Then television.",
+      "offset": 40.979,
+      "dur": 2.142,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 0.032,
+          "end": 0.132
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 0.157,
+          "end": 0.207
+        },
+        {
+          "w": "newspapers",
+          "phon": "n\u02c8u\u02d0zpe\u026ap\u025az",
+          "start": 0.257,
+          "end": 0.757
+        },
+        {
+          "w": "call.",
+          "phon": "k\u02c8\u0254\u02d0l",
+          "start": 0.807,
+          "end": 1.232
+        },
+        {
+          "w": "Then",
+          "phon": "\u00f0\u02c8\u025bn",
+          "start": 1.357,
+          "end": 1.532
+        },
+        {
+          "w": "television.",
+          "phon": "t\u02c8\u025bl\u1d7bv\u02cc\u026a\u0292\u0259n",
+          "start": 1.582,
+          "end": 2.142
+        }
+      ]
+    },
+    {
+      "line": 14,
+      "text": "One cent of rock. Four dollars at the till.",
+      "offset": 43.271,
+      "dur": 2.197,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "One",
+          "phon": "w\u02c8\u028cn",
+          "start": 0.042,
+          "end": 0.242
+        },
+        {
+          "w": "cent",
+          "phon": "s\u02c8\u025bnt",
+          "start": 0.292,
+          "end": 0.442
+        },
+        {
+          "w": "of",
+          "phon": "\u028cv",
+          "start": 0.467,
+          "end": 0.542
+        },
+        {
+          "w": "rock.",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 0.592,
+          "end": 1.017
+        },
+        {
+          "w": "Four",
+          "phon": "f\u02c8\u0254\u02d0\u0279",
+          "start": 1.167,
+          "end": 1.392
+        },
+        {
+          "w": "dollars",
+          "phon": "d\u02c8\u0251\u02d0l\u025az",
+          "start": 1.442,
+          "end": 1.742
+        },
+        {
+          "w": "at",
+          "phon": "\u00e6t",
+          "start": 1.792,
+          "end": 1.842
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 1.867,
+          "end": 1.917
+        },
+        {
+          "w": "till.",
+          "phon": "t\u02c8\u026al",
+          "start": 1.967,
+          "end": 2.197
+        }
+      ]
+    },
+    {
+      "line": 15,
+      "text": "By the new year, more than a million are sold.",
+      "offset": 45.618,
+      "dur": 2.132,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "By",
+          "phon": "By",
+          "start": 0.017,
+          "end": 0.167
+        },
+        {
+          "w": "the",
+          "phon": "the",
+          "start": 0.167,
+          "end": 0.267
+        },
+        {
+          "w": "new",
+          "phon": "new",
+          "start": 0.267,
+          "end": 0.467
+        },
+        {
+          "w": "year,",
+          "phon": "year,",
+          "start": 0.467,
+          "end": 0.967
+        },
+        {
+          "w": "more",
+          "phon": "more",
+          "start": 0.967,
+          "end": 1.142
+        },
+        {
+          "w": "than",
+          "phon": "than",
+          "start": 1.142,
+          "end": 1.367
+        },
+        {
+          "w": "a",
+          "phon": "a",
+          "start": 1.367,
+          "end": 1.407
+        },
+        {
+          "w": "million",
+          "phon": "million",
+          "start": 1.367,
+          "end": 1.642
+        },
+        {
+          "w": "are",
+          "phon": "are",
+          "start": 1.642,
+          "end": 1.792
+        },
+        {
+          "w": "sold.",
+          "phon": "sold.",
+          "start": 1.792,
+          "end": 2.132
+        }
+      ]
+    },
+    {
+      "line": 16,
+      "text": "Gary is a millionaire.",
+      "offset": 47.9,
+      "dur": 1.027,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Gary",
+          "phon": "\u0261\u02c8\u00e6\u0279i",
+          "start": 0.037,
+          "end": 0.337
+        },
+        {
+          "w": "is",
+          "phon": "\u026az",
+          "start": 0.387,
+          "end": 0.462
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 0.487,
+          "end": 0.512
+        },
+        {
+          "w": "millionaire.",
+          "phon": "m\u02cc\u026ali\u0259n\u02c8\u025b\u0279",
+          "start": 0.562,
+          "end": 1.027
+        }
+      ]
+    },
+    {
+      "line": 17,
+      "text": "And he never really sold a rock.",
+      "offset": 49.427,
+      "dur": 1.622,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "And",
+          "phon": "\u00e6nd",
+          "start": 0.026,
+          "end": 0.101
+        },
+        {
+          "w": "he",
+          "phon": "hi\u02d0",
+          "start": 0.126,
+          "end": 0.201
+        },
+        {
+          "w": "never",
+          "phon": "n\u02c8\u025bv\u025a",
+          "start": 0.251,
+          "end": 0.476
+        },
+        {
+          "w": "really",
+          "phon": "\u0279\u02c8i\u0259li",
+          "start": 0.551,
+          "end": 0.801
+        },
+        {
+          "w": "sold",
+          "phon": "s\u02c8o\u028ald",
+          "start": 0.876,
+          "end": 1.151
+        },
+        {
+          "w": "a",
+          "phon": "\u0250",
+          "start": 1.176,
+          "end": 1.226
+        },
+        {
+          "w": "rock.",
+          "phon": "\u0279\u02c8\u0251\u02d0k",
+          "start": 1.276,
+          "end": 1.622
+        }
+      ]
+    },
+    {
+      "line": 18,
+      "text": "He sold the box. The joke. The story.",
+      "offset": 51.199,
+      "dur": 2.207,
+      "speed": 1.24,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "He",
+          "phon": "hi\u02d0",
+          "start": 0.0197,
+          "end": 0.0947
+        },
+        {
+          "w": "sold",
+          "phon": "s\u02c8o\u028ald",
+          "start": 0.1447,
+          "end": 0.3947
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 0.4197,
+          "end": 0.4697
+        },
+        {
+          "w": "box.",
+          "phon": "b\u02c8\u0251\u02d0ks",
+          "start": 0.5197,
+          "end": 0.9947
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 1.1197,
+          "end": 1.1947
+        },
+        {
+          "w": "joke.",
+          "phon": "d\u0292\u02c8o\u028ak",
+          "start": 1.2447,
+          "end": 1.5947
+        },
+        {
+          "w": "The",
+          "phon": "\u00f0\u0259",
+          "start": 1.6947,
+          "end": 1.7447
+        },
+        {
+          "w": "story.",
+          "phon": "st\u02c8\u0254\u02d0\u0279i",
+          "start": 1.7947,
+          "end": 2.207
+        }
+      ]
+    },
+    {
+      "line": 19,
+      "text": "People don't buy the product. They buy how it makes them feel.",
+      "offset": 53.556,
+      "dur": 4.26,
+      "speed": 0.85,
+      "rate": 0.9715319411536059,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "People",
+          "phon": "p\u02c8i\u02d0p\u0259l",
+          "start": 0.0124,
+          "end": 0.3469
+        },
+        {
+          "w": "don't",
+          "phon": "d\u02c8o\u028ant",
+          "start": 0.4241,
+          "end": 0.7329
+        },
+        {
+          "w": "buy",
+          "phon": "b\u02c8a\u026a",
+          "start": 0.8101,
+          "end": 1.0931
+        },
+        {
+          "w": "the",
+          "phon": "\u00f0\u0259",
+          "start": 1.1446,
+          "end": 1.196
+        },
+        {
+          "w": "product.",
+          "phon": "p\u0279\u02c8\u0251\u02d0d\u028ckt",
+          "start": 1.2475,
+          "end": 1.9474
+        },
+        {
+          "w": "They",
+          "phon": "\u00f0e\u026a",
+          "start": 2.2274,
+          "end": 2.3818
+        },
+        {
+          "w": "buy",
+          "phon": "b\u02c8a\u026a",
+          "start": 2.4333,
+          "end": 2.7421
+        },
+        {
+          "w": "how",
+          "phon": "h\u02cca\u028a",
+          "start": 2.8193,
+          "end": 3.0509
+        },
+        {
+          "w": "it",
+          "phon": "\u026at",
+          "start": 3.0766,
+          "end": 3.128
+        },
+        {
+          "w": "makes",
+          "phon": "m\u02cce\u026aks",
+          "start": 3.1795,
+          "end": 3.4111
+        },
+        {
+          "w": "them",
+          "phon": "\u00f0\u02cc\u025bm",
+          "start": 3.4626,
+          "end": 3.617
+        },
+        {
+          "w": "feel.",
+          "phon": "f\u02c8i\u02d0l",
+          "start": 3.7456,
+          "end": 4.26
+        }
+      ]
+    }
+  ],
+  "speech_end": 57.816
+}

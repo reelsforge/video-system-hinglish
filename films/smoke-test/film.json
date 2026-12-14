@@ -1,0 +1,57 @@
+{
+  "slug": "smoke-test",
+  "titles": [
+    "Smoke Test"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.5,
+  "tailSeconds": 3.0,
+  "end_card": "",
+  "facts_to_verify": [],
+  "script": [
+    "This is a rock.",
+    "It does nothing."
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "line": 0,
+      "words": "This is a rock.",
+      "framing": "bust, medium close",
+      "on_screen": "Gary at the bar, tired.",
+      "expression": "gary: tired, one blink",
+      "action": "He breathes; a blink.",
+      "camera": "Slow push-in with a small orbit.",
+      "set": "bar"
+    },
+    {
+      "id": "S2",
+      "line": 1,
+      "words": "It does nothing.",
+      "framing": "extreme close-up",
+      "on_screen": "The rock alone in the desk lamp pool.",
+      "expression": "none",
+      "action": "Nothing. It is a rock.",
+      "camera": "Constant-rate push-in.",
+      "set": "desk"
+    }
+  ],
+  "cast": {
+    "gary": "From the pet-rock library (toon.films.pet_rock.gary): bust expressions tired, blink, idea, grin; figure poses in gary_fig.",
+    "rock": "The pet rock prop (toon.films.pet_rock.props.rock)."
+  },
+  "colour_script": [
+    {
+      "scene": "bar / desk",
+      "shots": "S1-S2",
+      "light": "as pet-rock S5 and S13"
+    }
+  ],
+  "fact_check": {
+    "date": "",
+    "verdict": "",
+    "safe_numbers": []
+  }
+}
