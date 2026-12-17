@@ -1,0 +1,1000 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "sr": 48000,
+  "lines": [
+    {
+      "line": 0,
+      "text": "1969. Ek aadmi cycle par detergent bech raha hai, sirf teen rupaye kilo.",
+      "offset": 0.1,
+      "dur": 6.107,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "1969.",
+          "phon": "nineteensixtynine.",
+          "start": 0.0,
+          "end": 1.124
+        },
+        {
+          "w": "Ek",
+          "phon": "Ek",
+          "start": 1.8368,
+          "end": 2.0168
+        },
+        {
+          "w": "aadmi",
+          "phon": "aadmi",
+          "start": 2.091,
+          "end": 2.4405
+        },
+        {
+          "w": "cycle",
+          "phon": "cycle",
+          "start": 2.4405,
+          "end": 2.8325
+        },
+        {
+          "w": "par",
+          "phon": "par",
+          "start": 2.8325,
+          "end": 3.0868
+        },
+        {
+          "w": "detergent",
+          "phon": "detergent",
+          "start": 3.0868,
+          "end": 3.5952
+        },
+        {
+          "w": "bech",
+          "phon": "bech",
+          "start": 3.6164,
+          "end": 3.913
+        },
+        {
+          "w": "raha",
+          "phon": "raha",
+          "start": 3.913,
+          "end": 4.1778
+        },
+        {
+          "w": "hai,",
+          "phon": "hai,",
+          "start": 4.2778,
+          "end": 4.4897
+        },
+        {
+          "w": "sirf",
+          "phon": "sirf",
+          "start": 4.7122,
+          "end": 5.0512
+        },
+        {
+          "w": "teen",
+          "phon": "teen",
+          "start": 5.0617,
+          "end": 5.3372
+        },
+        {
+          "w": "rupaye",
+          "phon": "rupaye",
+          "start": 5.3372,
+          "end": 5.6444
+        },
+        {
+          "w": "kilo.",
+          "phon": "kilo.",
+          "start": 5.6655,
+          "end": 6.0045
+        }
+      ]
+    },
+    {
+      "line": 1,
+      "text": "Na koi factory. Na koi investor. Yeh hain Karsanbhai Patel.",
+      "offset": 6.347,
+      "dur": 3.682,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Na",
+          "phon": "Na",
+          "start": 0.0,
+          "end": 0.1326
+        },
+        {
+          "w": "koi",
+          "phon": "koi",
+          "start": 0.1326,
+          "end": 0.3869
+        },
+        {
+          "w": "factory.",
+          "phon": "factory.",
+          "start": 0.3975,
+          "end": 0.853
+        },
+        {
+          "w": "Na",
+          "phon": "Na",
+          "start": 1.074,
+          "end": 1.2153
+        },
+        {
+          "w": "koi",
+          "phon": "koi",
+          "start": 1.2153,
+          "end": 1.4907
+        },
+        {
+          "w": "investor.",
+          "phon": "investor.",
+          "start": 1.5436,
+          "end": 2.0839
+        },
+        {
+          "w": "Yeh",
+          "phon": "Yeh",
+          "start": 2.291,
+          "end": 2.4266
+        },
+        {
+          "w": "hain",
+          "phon": "hain",
+          "start": 2.4266,
+          "end": 2.5855
+        },
+        {
+          "w": "Karsanbhai",
+          "phon": "Karsanbhai",
+          "start": 2.5855,
+          "end": 3.1787
+        },
+        {
+          "w": "Patel.",
+          "phon": "Patel.",
+          "start": 3.1788,
+          "end": 3.6448
+        }
+      ]
+    },
+    {
+      "line": 2,
+      "text": "Us time market mein Surf aata tha terah rupaye kilo.",
+      "offset": 10.169,
+      "dur": 2.967,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Us",
+          "phon": "Us",
+          "start": 0.0,
+          "end": 0.1439
+        },
+        {
+          "w": "time",
+          "phon": "time",
+          "start": 0.1439,
+          "end": 0.4193
+        },
+        {
+          "w": "market",
+          "phon": "market",
+          "start": 0.4193,
+          "end": 0.8218
+        },
+        {
+          "w": "mein",
+          "phon": "mein",
+          "start": 0.8324,
+          "end": 1.0125
+        },
+        {
+          "w": "Surf",
+          "phon": "Surf",
+          "start": 1.0125,
+          "end": 1.3515
+        },
+        {
+          "w": "aata",
+          "phon": "aata",
+          "start": 1.415,
+          "end": 1.701
+        },
+        {
+          "w": "tha",
+          "phon": "tha",
+          "start": 1.7328,
+          "end": 1.9129
+        },
+        {
+          "w": "terah",
+          "phon": "terah",
+          "start": 1.9129,
+          "end": 2.2201
+        },
+        {
+          "w": "rupaye",
+          "phon": "rupaye",
+          "start": 2.2201,
+          "end": 2.5273
+        },
+        {
+          "w": "kilo.",
+          "phon": "kilo.",
+          "start": 2.5379,
+          "end": 2.8769
+        }
+      ]
+    },
+    {
+      "line": 3,
+      "text": "Aam ghar ke liye ek luxury.",
+      "offset": 13.256,
+      "dur": 1.737,
+      "speed": 1.12,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Aam",
+          "phon": "Aam",
+          "start": 0.0,
+          "end": 0.1514
+        },
+        {
+          "w": "ghar",
+          "phon": "ghar",
+          "start": 0.196,
+          "end": 0.408
+        },
+        {
+          "w": "ke",
+          "phon": "ke",
+          "start": 0.4081,
+          "end": 0.5978
+        },
+        {
+          "w": "liye",
+          "phon": "liye",
+          "start": 0.6425,
+          "end": 0.8322
+        },
+        {
+          "w": "ek",
+          "phon": "ek",
+          "start": 0.9103,
+          "end": 1.1112
+        },
+        {
+          "w": "luxury.",
+          "phon": "luxury.",
+          "start": 1.1224,
+          "end": 1.6469
+        }
+      ]
+    },
+    {
+      "line": 4,
+      "text": "So Karsanbhai raat ko apni chhoti si lab mein formula banate hain.",
+      "offset": 15.213,
+      "dur": 3.472,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "So",
+          "phon": "So",
+          "start": 0.0,
+          "end": 0.1295
+        },
+        {
+          "w": "Karsanbhai",
+          "phon": "Karsanbhai",
+          "start": 0.1506,
+          "end": 0.7438
+        },
+        {
+          "w": "raat",
+          "phon": "raat",
+          "start": 0.7439,
+          "end": 1.0193
+        },
+        {
+          "w": "ko",
+          "phon": "ko",
+          "start": 1.0193,
+          "end": 1.1888
+        },
+        {
+          "w": "apni",
+          "phon": "apni",
+          "start": 1.1888,
+          "end": 1.5066
+        },
+        {
+          "w": "chhoti",
+          "phon": "chhoti",
+          "start": 1.5172,
+          "end": 1.8244
+        },
+        {
+          "w": "si",
+          "phon": "si",
+          "start": 1.8244,
+          "end": 1.9939
+        },
+        {
+          "w": "lab",
+          "phon": "lab",
+          "start": 2.0363,
+          "end": 2.2799
+        },
+        {
+          "w": "mein",
+          "phon": "mein",
+          "start": 2.2799,
+          "end": 2.4388
+        },
+        {
+          "w": "formula",
+          "phon": "formula",
+          "start": 2.4388,
+          "end": 2.8413
+        },
+        {
+          "w": "banate",
+          "phon": "banate",
+          "start": 2.8625,
+          "end": 3.2015
+        },
+        {
+          "w": "hain.",
+          "phon": "hain.",
+          "start": 3.2015,
+          "end": 3.4558
+        }
+      ]
+    },
+    {
+      "line": 5,
+      "text": "Din mein government job. Raat mein backyard ki balti.",
+      "offset": 18.825,
+      "dur": 3.587,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Din",
+          "phon": "Din",
+          "start": 0.0,
+          "end": 0.1707
+        },
+        {
+          "w": "mein",
+          "phon": "mein",
+          "start": 0.1918,
+          "end": 0.3401
+        },
+        {
+          "w": "government",
+          "phon": "government",
+          "start": 0.3401,
+          "end": 0.8062
+        },
+        {
+          "w": "job.",
+          "phon": "job.",
+          "start": 0.838,
+          "end": 1.1982
+        },
+        {
+          "w": "Raat",
+          "phon": "Raat",
+          "start": 1.9321,
+          "end": 2.2287
+        },
+        {
+          "w": "mein",
+          "phon": "mein",
+          "start": 2.2287,
+          "end": 2.3982
+        },
+        {
+          "w": "backyard",
+          "phon": "backyard",
+          "start": 2.3982,
+          "end": 2.9384
+        },
+        {
+          "w": "ki",
+          "phon": "ki",
+          "start": 2.949,
+          "end": 3.0867
+        },
+        {
+          "w": "balti.",
+          "phon": "balti.",
+          "start": 3.0973,
+          "end": 3.4893
+        }
+      ]
+    },
+    {
+      "line": 6,
+      "text": "Apni beti Nirupama ke naam par brand rakhte hain, Nirma.",
+      "offset": 22.572,
+      "dur": 3.287,
+      "speed": 1.16,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Apni",
+          "phon": "Apni",
+          "start": 0.0,
+          "end": 0.2452
+        },
+        {
+          "w": "beti",
+          "phon": "beti",
+          "start": 0.256,
+          "end": 0.5577
+        },
+        {
+          "w": "Nirupama",
+          "phon": "Nirupama",
+          "start": 0.5578,
+          "end": 1.0858
+        },
+        {
+          "w": "ke",
+          "phon": "ke",
+          "start": 1.0858,
+          "end": 1.2259
+        },
+        {
+          "w": "naam",
+          "phon": "naam",
+          "start": 1.2367,
+          "end": 1.506
+        },
+        {
+          "w": "par",
+          "phon": "par",
+          "start": 1.506,
+          "end": 1.7755
+        },
+        {
+          "w": "brand",
+          "phon": "brand",
+          "start": 1.7755,
+          "end": 2.0987
+        },
+        {
+          "w": "rakhte",
+          "phon": "rakhte",
+          "start": 2.0987,
+          "end": 2.4651
+        },
+        {
+          "w": "hain,",
+          "phon": "hain,",
+          "start": 2.4651,
+          "end": 2.6698
+        },
+        {
+          "w": "Nirma.",
+          "phon": "Nirma.",
+          "start": 2.7992,
+          "end": 3.2087
+        }
+      ]
+    },
+    {
+      "line": 7,
+      "text": "Cycle. Yellow packet. Teen rupaye.",
+      "offset": 26.039,
+      "dur": 2.206,
+      "speed": 1.12,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Cycle.",
+          "phon": "Cycle.",
+          "start": 0.0,
+          "end": 0.4154
+        },
+        {
+          "w": "Yellow",
+          "phon": "Yellow",
+          "start": 0.592,
+          "end": 0.8265
+        },
+        {
+          "w": "packet.",
+          "phon": "packet.",
+          "start": 0.8377,
+          "end": 1.2952
+        },
+        {
+          "w": "Teen",
+          "phon": "Teen",
+          "start": 1.549,
+          "end": 1.7212
+        },
+        {
+          "w": "rupaye.",
+          "phon": "rupaye.",
+          "start": 1.7323,
+          "end": 2.1341
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "text": "Har darwaze par ek hi vaada. Pasand nahi toh paisa wapas.",
+      "offset": 28.405,
+      "dur": 3.997,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Har",
+          "phon": "Har",
+          "start": 0.0,
+          "end": 0.1056
+        },
+        {
+          "w": "darwaze",
+          "phon": "darwaze",
+          "start": 0.1056,
+          "end": 0.5823
+        },
+        {
+          "w": "par",
+          "phon": "par",
+          "start": 0.5823,
+          "end": 0.7836
+        },
+        {
+          "w": "ek",
+          "phon": "ek",
+          "start": 0.8578,
+          "end": 1.0484
+        },
+        {
+          "w": "hi",
+          "phon": "hi",
+          "start": 1.0485,
+          "end": 1.1967
+        },
+        {
+          "w": "vaada.",
+          "phon": "vaada.",
+          "start": 1.2073,
+          "end": 1.5463
+        },
+        {
+          "w": "Pasand",
+          "phon": "Pasand",
+          "start": 2.2908,
+          "end": 2.6404
+        },
+        {
+          "w": "nahi",
+          "phon": "nahi",
+          "start": 2.6616,
+          "end": 2.9264
+        },
+        {
+          "w": "toh",
+          "phon": "toh",
+          "start": 2.9264,
+          "end": 3.0959
+        },
+        {
+          "w": "paisa",
+          "phon": "paisa",
+          "start": 3.0959,
+          "end": 3.4667
+        },
+        {
+          "w": "wapas.",
+          "phon": "wapas.",
+          "start": 3.4667,
+          "end": 3.901
+        }
+      ]
+    },
+    {
+      "line": 9,
+      "text": "Log pehle haste hain. Phir try karte hain.",
+      "offset": 32.562,
+      "dur": 3.117,
+      "speed": 1.16,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Log",
+          "phon": "Log",
+          "start": 0.0,
+          "end": 0.2502
+        },
+        {
+          "w": "pehle",
+          "phon": "pehle",
+          "start": 0.261,
+          "end": 0.6274
+        },
+        {
+          "w": "haste",
+          "phon": "haste",
+          "start": 0.6274,
+          "end": 0.8752
+        },
+        {
+          "w": "hain.",
+          "phon": "hain.",
+          "start": 0.8753,
+          "end": 1.177
+        },
+        {
+          "w": "Phir",
+          "phon": "Phir",
+          "start": 1.9675,
+          "end": 2.1722
+        },
+        {
+          "w": "try",
+          "phon": "try",
+          "start": 2.1938,
+          "end": 2.474
+        },
+        {
+          "w": "karte",
+          "phon": "karte",
+          "start": 2.474,
+          "end": 2.8296
+        },
+        {
+          "w": "hain.",
+          "phon": "hain.",
+          "start": 2.8296,
+          "end": 3.0559
+        }
+      ]
+    },
+    {
+      "line": 10,
+      "text": "Cycle. Yellow packet. Teen rupaye.",
+      "offset": 35.859,
+      "dur": 2.117,
+      "speed": 1.16,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Cycle.",
+          "phon": "Cycle.",
+          "start": 0.0,
+          "end": 0.4047
+        },
+        {
+          "w": "Yellow",
+          "phon": "Yellow",
+          "start": 0.574,
+          "end": 0.8027
+        },
+        {
+          "w": "packet.",
+          "phon": "packet.",
+          "start": 0.8135,
+          "end": 1.2553
+        },
+        {
+          "w": "Teen",
+          "phon": "Teen",
+          "start": 1.486,
+          "end": 1.6482
+        },
+        {
+          "w": "rupaye.",
+          "phon": "rupaye.",
+          "start": 1.659,
+          "end": 2.0469
+        }
+      ]
+    },
+    {
+      "line": 11,
+      "text": "Pehle mohalle ki dukaan. Phir TV jingle. Phir poora desh.",
+      "offset": 38.136,
+      "dur": 4.622,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Pehle",
+          "phon": "Pehle",
+          "start": 0.0,
+          "end": 0.1998
+        },
+        {
+          "w": "mohalle",
+          "phon": "mohalle",
+          "start": 0.2104,
+          "end": 0.6235
+        },
+        {
+          "w": "ki",
+          "phon": "ki",
+          "start": 0.6235,
+          "end": 0.7506
+        },
+        {
+          "w": "dukaan.",
+          "phon": "dukaan.",
+          "start": 0.7506,
+          "end": 1.1743
+        },
+        {
+          "w": "Phir",
+          "phon": "Phir",
+          "start": 1.9083,
+          "end": 2.1413
+        },
+        {
+          "w": "TV",
+          "phon": "TV",
+          "start": 2.1519,
+          "end": 2.4909
+        },
+        {
+          "w": "jingle.",
+          "phon": "jingle.",
+          "start": 2.4909,
+          "end": 2.9358
+        },
+        {
+          "w": "Phir",
+          "phon": "Phir",
+          "start": 3.6455,
+          "end": 3.8574
+        },
+        {
+          "w": "poora",
+          "phon": "poora",
+          "start": 3.8786,
+          "end": 4.1964
+        },
+        {
+          "w": "desh.",
+          "phon": "desh.",
+          "start": 4.1964,
+          "end": 4.546
+        }
+      ]
+    },
+    {
+      "line": 12,
+      "text": "1980s tak Nirma Surf ko piche chhod deta hai.",
+      "offset": 42.918,
+      "dur": 3.117,
+      "speed": 1.18,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "1980s",
+          "phon": "nineteeneighties",
+          "start": 0.0,
+          "end": 0.8698
+        },
+        {
+          "w": "tak",
+          "phon": "tak",
+          "start": 0.8698,
+          "end": 1.0711
+        },
+        {
+          "w": "Nirma",
+          "phon": "Nirma",
+          "start": 1.0817,
+          "end": 1.4418
+        },
+        {
+          "w": "Surf",
+          "phon": "Surf",
+          "start": 1.4418,
+          "end": 1.7808
+        },
+        {
+          "w": "ko",
+          "phon": "ko",
+          "start": 1.8232,
+          "end": 1.9503
+        },
+        {
+          "w": "piche",
+          "phon": "piche",
+          "start": 1.9503,
+          "end": 2.2681
+        },
+        {
+          "w": "chhod",
+          "phon": "chhod",
+          "start": 2.2999,
+          "end": 2.5223
+        },
+        {
+          "w": "deta",
+          "phon": "deta",
+          "start": 2.5223,
+          "end": 2.8507
+        },
+        {
+          "w": "hai.",
+          "phon": "hai.",
+          "start": 2.8507,
+          "end": 3.117
+        }
+      ]
+    },
+    {
+      "line": 13,
+      "text": "Aur Karsanbhai ne kabhi sirf washing powder nahi becha.",
+      "offset": 46.375,
+      "dur": 3.382,
+      "speed": 1.06,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Aur",
+          "phon": "Aur",
+          "start": 0.0,
+          "end": 0.1175
+        },
+        {
+          "w": "Karsanbhai",
+          "phon": "Karsanbhai",
+          "start": 0.1646,
+          "end": 0.825
+        },
+        {
+          "w": "ne",
+          "phon": "ne",
+          "start": 0.825,
+          "end": 1.0137
+        },
+        {
+          "w": "kabhi",
+          "phon": "kabhi",
+          "start": 1.0255,
+          "end": 1.3675
+        },
+        {
+          "w": "sirf",
+          "phon": "sirf",
+          "start": 1.3675,
+          "end": 1.733
+        },
+        {
+          "w": "washing",
+          "phon": "washing",
+          "start": 1.7566,
+          "end": 2.1812
+        },
+        {
+          "w": "powder",
+          "phon": "powder",
+          "start": 2.2048,
+          "end": 2.6175
+        },
+        {
+          "w": "nahi",
+          "phon": "nahi",
+          "start": 2.6175,
+          "end": 2.8769
+        },
+        {
+          "w": "becha.",
+          "phon": "becha.",
+          "start": 2.9005,
+          "end": 3.2661
+        }
+      ]
+    },
+    {
+      "line": 14,
+      "text": "Unhone middle class ka bharosa teen rupaye mein pack kar diya.",
+      "offset": 49.957,
+      "dur": 3.667,
+      "speed": 1.02,
+      "rate": 0.9799861963573795,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Unhone",
+          "phon": "Unhone",
+          "start": 0.0,
+          "end": 0.3482
+        },
+        {
+          "w": "middle",
+          "phon": "middle",
+          "start": 0.3607,
+          "end": 0.7359
+        },
+        {
+          "w": "class",
+          "phon": "class",
+          "start": 0.7359,
+          "end": 1.1485
+        },
+        {
+          "w": "ka",
+          "phon": "ka",
+          "start": 1.1735,
+          "end": 1.3361
+        },
+        {
+          "w": "bharosa",
+          "phon": "bharosa",
+          "start": 1.3361,
+          "end": 1.8488
+        },
+        {
+          "w": "teen",
+          "phon": "teen",
+          "start": 1.8488,
+          "end": 2.1989
+        },
+        {
+          "w": "rupaye",
+          "phon": "rupaye",
+          "start": 2.199,
+          "end": 2.5741
+        },
+        {
+          "w": "mein",
+          "phon": "mein",
+          "start": 2.5741,
+          "end": 2.7367
+        },
+        {
+          "w": "pack",
+          "phon": "pack",
+          "start": 2.7492,
+          "end": 3.0493
+        },
+        {
+          "w": "kar",
+          "phon": "kar",
+          "start": 3.0493,
+          "end": 3.2619
+        },
+        {
+          "w": "diya.",
+          "phon": "diya.",
+          "start": 3.2619,
+          "end": 3.5871
+        }
+      ]
+    }
+  ],
+  "speech_end": 53.624
+}

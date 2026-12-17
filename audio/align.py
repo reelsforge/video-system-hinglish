@@ -145,11 +145,12 @@ def match_shots(film, words, fps=None):
     return out
 
 
-def make_events(film_dir, words, clauses, fps, frames):
+def make_events(film_dir, words, clauses, fps, frames, plan_path=None):
     """Sound events from the film's plan (audio/plans/<slug>.json "events"): each anchored to a word start or a
     clause's shot start frame, plus an offset in seconds. time = the effect's peak; frame = round(time * fps)."""
     slug = os.path.basename(os.path.normpath(film_dir))
-    plan = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans", f"{slug}.json")))
+    pf = plan_path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans", f"{slug}.json")
+    plan = json.load(open(pf, encoding="utf-8")) if os.path.exists(pf) else {}
     cl = {c["id"]: c for c in clauses}
     ev = []
     for e in plan.get("events", []):
@@ -181,15 +182,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("film_dir")
     ap.add_argument("--no-check", action="store_true")
+    ap.add_argument("--plan", default=None, help="JSON delivery plan; default: audio/plans/<slug>.json")
     a = ap.parse_args()
     if not a.no_check:
         why = whisper_unavailable()
         if why:
             print(f"whisper cross-check SKIPPED: {why}. Word timings come from the TTS alignment as always.")
             a.no_check = True
-    film = json.load(open(os.path.join(a.film_dir, "film.json")))
+    film = json.load(open(os.path.join(a.film_dir, "film.json"), encoding="utf-8"))
     work = os.path.join(a.film_dir, "audio", "work")
-    layout = json.load(open(os.path.join(work, "narration_layout.json")))
+    layout = json.load(open(os.path.join(work, "narration_layout.json"), encoding="utf-8"))
     script_mode = "script" in film and "lines" not in film
     multi = script_mode and isinstance(film["script"], list)
     if multi:  # script is a list of lines (kontiki-full): words from the lines, shots matched by their text
@@ -199,8 +201,9 @@ def main():
                 ref["words"].append(dict(i=len(ref["words"]), w=w, line=li))
         prompt = " ".join(film["script"])
         slug = os.path.basename(os.path.normpath(a.film_dir))
-        plan = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans", f"{slug}.json")))
-        fps, tail = film["fps"], film.get("tailSeconds", plan.get("tailSeconds"))
+        plan_file = a.plan or os.path.join(os.path.dirname(os.path.abspath(__file__)), "plans", f"{slug}.json")
+        plan = json.load(open(plan_file, encoding="utf-8")) if os.path.exists(plan_file) else {}
+        fps, tail = film["fps"], film.get("tailSeconds", plan.get("tailSeconds", 3.0))
     elif script_mode:  # one script line; words come from the script itself, clause ids from film["clauses"]
         sw = film["script"].split()
         clause_of = []
@@ -211,7 +214,7 @@ def main():
         prompt = film["script"]
         fps, tail = film["fps"], film["tailSeconds"]
     else:  # word list/order/line numbers are fixed by the existing timings.json
-        ref = json.load(open(os.path.join(a.film_dir, "timings.json")))
+        ref = json.load(open(os.path.join(a.film_dir, "timings.json"), encoding="utf-8"))
         prompt = " ".join(film["lines"])
         fps, tail = film.get("fps", FPS), film["timing"]["tailSeconds"]
     words, devs = [], []
@@ -273,7 +276,7 @@ def main():
                     k0 = j + len(toks)
         extra = ',\n  "shots": [\n' + ",\n".join("    " + json.dumps(x) for x in shots) + "\n  ]"
         if plan.get("events"):
-            events = make_events(a.film_dir, out, [], fps, frames)
+            events = make_events(a.film_dir, out, [], fps, frames, plan_path=a.plan)
             extra += ',\n  "events": [\n' + ",\n".join("    " + json.dumps(e) for e in events) + "\n  ]"
     elif script_mode:
         clauses, first = [], {}
@@ -283,13 +286,13 @@ def main():
             w = first[c["id"]]
             sf_ = 0 if k == 0 else round(w["start"] * fps) - SHOT_LEAD_FRAMES
             clauses.append(dict(id=c["id"], firstWord=w["i"], start=w["start"], shotStartFrame=sf_))
-        events = make_events(a.film_dir, out, clauses, fps, frames)
+        events = make_events(a.film_dir, out, clauses, fps, frames, plan_path=a.plan)
         extra = (',\n  "clauses": [\n' + ",\n".join("    " + json.dumps(c) for c in clauses) + "\n  ]"
                  + ',\n  "events": [\n' + ",\n".join("    " + json.dumps(e) for e in events) + "\n  ]")
-    with open(os.path.join(a.film_dir, "timings.json"), "w") as f:
+    with open(os.path.join(a.film_dir, "timings.json"), "w", encoding="utf-8") as f:
         f.write('{\n  "source": "narration-v1",\n')
         f.write(f'  "duration": {round(frames / fps, 4)},\n  "words": [\n')
-        f.write(",\n".join("    " + json.dumps(w) for w in out))
+        f.write(",\n".join("    " + json.dumps(w, ensure_ascii=False) for w in out))
         f.write("\n  ]" + extra + "\n}\n")
     FPS = fps
     if devs:

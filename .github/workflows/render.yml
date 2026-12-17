@@ -145,7 +145,8 @@ jobs:
             --workers "${{ inputs.workers }}"
           OUT="$HOME/work/video-system/films/${{ inputs.film_slug }}/out"
           mkdir -p "$OUT/review"
-          ffmpeg -y -i "$OUT/${MODULE}.mp4" -vf "fps=18/46,scale=360:640,tile=6x3" -frames:v 1 "$OUT/review/contact.png"
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUT/${MODULE}.mp4")
+          ffmpeg -y -i "$OUT/${MODULE}.mp4" -vf "fps=18/${DUR:-50},scale=360:640,tile=6x3" -frames:v 1 "$OUT/review/contact.png"
           ffmpeg -y -i "$OUT/${MODULE}.mp4" -c:v libx264 -crf 20 -preset slow -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$OUT/${MODULE}_instagram.mp4"
           gh release view "render-${{ inputs.film_slug }}" --repo "${{ github.repository }}" >/dev/null 2>&1 || \
             gh release create "render-${{ inputs.film_slug }}" --repo "${{ github.repository }}" --title "${{ inputs.film_slug }} render" --notes "Rendered outputs"

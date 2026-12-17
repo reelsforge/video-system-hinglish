@@ -64,11 +64,9 @@ def film_json(slug: str, title: str, lines: list[str]) -> dict:
 
 def plan_json(lines: list[str]) -> dict:
     return {
-        "voice": "am_michael",
+        "voice": "en-IN-PrabhatNeural",
         "tailSeconds": 3.0,
-        "sentence_pause": 0.08,
-        "clause_pause": 0.03,
-        "segments": [{"text": line, "speed": 1.24, "gap": 0.1 if n == 0 else 0.15} for n, line in enumerate(lines)],
+        "segments": [{"text": line, "speed": 1.15, "gap": 0.1 if n == 0 else 0.15} for n, line in enumerate(lines)],
         "shot_beats": {},
         "events": [],
         "_events_example": {"id": "rock_clunk", "kind": "rock lands", "shot": "S2", "line": 1, "w": "nothing.",
@@ -112,16 +110,16 @@ def main(argv=None) -> int:
 
     for d in (film_dir / "refs", film_dir / "notes", film_dir / "out", pkg, plan.parent):
         d.mkdir(parents=True, exist_ok=True)
-    (film_dir / "film.json").write_text(json.dumps(film_json(slug, title, lines), indent=2) + "\n")
-    plan.write_text(json.dumps(plan_json(lines), indent=2) + "\n")
+    (film_dir / "film.json").write_text(json.dumps(film_json(slug, title, lines), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    plan.write_text(json.dumps(plan_json(lines), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     def fill(text: str) -> str:
         return text.replace("__SLUG__", slug).replace("__MODULE__", module)
 
-    (pkg / "__init__.py").write_text(f'"""{title}: a film on the pet-rock library (made by tools/new_film.py)."""\n')
-    (pkg / "common.py").write_text(fill((TEMPLATE / "common.py").read_text()))
-    (pkg / "film.py").write_text(fill((TEMPLATE / "film.py").read_text()))
-    shots = fill((TEMPLATE / "shots.py").read_text())
+    (pkg / "__init__.py").write_text(f'"""{title}: a film on the pet-rock library (made by tools/new_film.py)."""\n', encoding="utf-8")
+    (pkg / "common.py").write_text(fill((TEMPLATE / "common.py").read_text(encoding="utf-8")), encoding="utf-8")
+    (pkg / "film.py").write_text(fill((TEMPLATE / "film.py").read_text(encoding="utf-8")), encoding="utf-8")
+    shots = fill((TEMPLATE / "shots.py").read_text(encoding="utf-8"))
     if len(lines) > 2:  # placeholder shots for the extra lines: the rock push-in until they are staged
         extra = "".join(f'    ShotDef("S{n + 1}", scene_s2, cam2, clamp=clamp2, name="S{n + 1} TODO: stage this shot"),\n'
                         for n in range(2, len(lines)))
@@ -137,7 +135,7 @@ def main(argv=None) -> int:
         print(f"  {rel(p)}")
     print(f"""
 next (from {ROOT}):
-  cd audio && ./build.sh ../films/{slug} --scratch     # narrate (Kokoro) -> films/{slug}/timings.json + scratch_mix.wav
+  cd audio && ./build.sh ../films/{slug} --scratch     # narrate (Edge TTS en-IN) -> films/{slug}/timings.json + scratch_mix.wav
   ./build.sh ../films/{slug}                           # final mix (no score_/sfx_ script: the lounge scratch bed)
   cd ../toon && PYTHONPATH=. uv run python -m toon.stage.render toon.films.{module}.film --still 0
   PYTHONPATH=. uv run python -m toon.stage.render toon.films.{module}.film --workers 4

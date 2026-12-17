@@ -1,0 +1,269 @@
+{
+  "slug": "nirma-detergent",
+  "titles": [
+    "Cycle Se Surf Ko Kaise Haraya: Nirma Story",
+    "Rs. 3 Ke Packet Ne Multinational Giant Ko Kaise Hara Diya",
+    "1969: Ek Lab Chemist Aur Yellow Packet Ki Kahani"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "Product wahi.\nKeemat aur bharosa naya.",
+  "facts_to_verify": [
+    "In 1969, Karsanbhai Patel, a B.Sc. chemistry graduate working as a Gujarat government lab technician in Ahmedabad, formulated a low-cost phosphate-free detergent powder in a small ~10x12 ft backyard room.",
+    "At the time, Hindustan Lever's Surf dominated the Indian detergent market at around Rs. 13 per kg, out of reach for most households.",
+    "Patel named the brand Nirma after his late daughter Nirupama, packed it himself, and sold it door-to-door on his bicycle for Rs. 3 per kg with a money-back guarantee.",
+    "Demand grew rapidly through word of mouth; Patel quit his government job, launched the iconic 'Washing Powder Nirma' jingle, and by the 1980s Nirma surpassed Surf to become India's largest-selling detergent brand."
+  ],
+  "fact_check": {
+    "date": "2026-12-17",
+    "safe_numbers": [
+      "1969",
+      "Rs. 13 per kg (Surf)",
+      "Rs. 3 per kg (Nirma)",
+      "1980s"
+    ],
+    "verdict": "PASS - all dates, names, and numbers verified against multiple Indian business history sources; exact backyard room/unit figures kept qualitative ('chhoti si lab')."
+  },
+  "script": [
+    "1969. Ek aadmi cycle par detergent bech raha hai, sirf teen rupaye kilo.",
+    "Na koi factory. Na koi investor. Yeh hain Karsanbhai Patel.",
+    "Us time market mein Surf aata tha terah rupaye kilo.",
+    "Aam ghar ke liye ek luxury.",
+    "So Karsanbhai raat ko apni chhoti si lab mein formula banate hain.",
+    "Din mein government job. Raat mein backyard ki balti.",
+    "Apni beti Nirupama ke naam par brand rakhte hain, Nirma.",
+    "Cycle. Yellow packet. Teen rupaye.",
+    "Har darwaze par ek hi vaada. Pasand nahi toh paisa wapas.",
+    "Log pehle haste hain. Phir try karte hain.",
+    "Cycle. Yellow packet. Teen rupaye.",
+    "Pehle mohalle ki dukaan. Phir TV jingle. Phir poora desh.",
+    "1980s tak Nirma Surf ko piche chhod deta hai.",
+    "Aur Karsanbhai ne kabhi sirf washing powder nahi becha.",
+    "Unhone middle class ka bharosa teen rupaye mein pack kar diya."
+  ],
+  "cast": {
+    "gary": "Reused from pet-rock library (toon.films.pet_rock.gary) as Karsanbhai at his night lab/desk: bust (tired, idea, grin, blink).",
+    "friends": "Reused from pet-rock library (toon.films.pet_rock.cast): three neighbours/customers laughing, then convinced.",
+    "buyer": "Reused from pet-rock library (toon.films.pet_rock.cast): sceptical, then impressed kirana store owner.",
+    "gfx": "Code-drawn SVG inserts in toon.films.nirma_detergent.gfx: yellow Nirma packet, Surf-style Rs. 13 box, spinning bicycle wheel, backyard bucket, price badges, Indian Rs. notes/coins, TV jingle screen, custom Hinglish end card."
+  },
+  "colour_script": [
+    {
+      "scene": "1969 hook - cycle & Rs. 3 packet",
+      "shots": "S1-S2",
+      "light": "warm sunset street/desk gold against yellow Nirma packet"
+    },
+    {
+      "scene": "Rs. 13 luxury vs night lab",
+      "shots": "S3-S7",
+      "light": "cool store daylight for Rs. 13 Surf box, then cobalt night desk with warm lamp pool"
+    },
+    {
+      "scene": "Nirma naming & cycle hustle",
+      "shots": "S8-S12",
+      "light": "bright yellow packet glow, amber neighbour table, upbeat warm highlights"
+    },
+    {
+      "scene": "Rise - kirana store, TV, 1980s crown",
+      "shots": "S13-S17",
+      "light": "kirana store cream/red, TV studio pinks, gold 1980s #1 badge"
+    },
+    {
+      "scene": "Quiet turn & sunset ending",
+      "shots": "S18-S19",
+      "light": "warm sunset desk window, calm packet repeat, cream double-ruled Hinglish end card"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "line": 0,
+      "words": "1969. Ek aadmi cycle par detergent bech raha hai, sirf teen rupaye kilo.",
+      "framing": "insert",
+      "on_screen": "Year card '1969' over a spinning bicycle wheel and yellow detergent packet.",
+      "expression": "none",
+      "action": "Year card snaps in; bicycle wheel spins; Rs. 3/kg badge stamps on.",
+      "camera": "Push-in 2.2x -> 2.8x on the packet.",
+      "set": "desk"
+    },
+    {
+      "id": "S2",
+      "line": 1,
+      "words": "Na koi factory. Na koi investor. Yeh hain Karsanbhai Patel.",
+      "framing": "bust, medium close",
+      "on_screen": "Karsanbhai (Gary rig) at his desk at night, tired then determined.",
+      "expression": "gary: tired -> blink -> idea",
+      "action": "2-frame blink, brow lifts on 'Karsanbhai Patel'.",
+      "camera": "Slow push-in with small orbit.",
+      "set": "desk"
+    },
+    {
+      "id": "S3",
+      "line": 2,
+      "words": "Us time market mein Surf aata tha terah rupaye kilo.",
+      "framing": "wide",
+      "on_screen": "Store counter with a big blue detergent box and hanging price sign 'Rs. 13 / KG'.",
+      "expression": "none",
+      "action": "Price sign swings; Rs. 13 badge pops.",
+      "camera": "Push-in 1.0x -> 1.35x.",
+      "set": "store"
+    },
+    {
+      "id": "S4",
+      "line": 3,
+      "words": "Aam ghar ke liye ek luxury.",
+      "framing": "close-up insert",
+      "on_screen": "Price tag 'Rs. 13' beside a single copper coin on the counter.",
+      "expression": "none",
+      "action": "Dead-still punch hold on the expensive price tag.",
+      "camera": "Dead-still hold.",
+      "set": "store"
+    },
+    {
+      "id": "S5",
+      "line": 4,
+      "words": "So Karsanbhai raat ko apni chhoti si lab mein formula banate hain.",
+      "framing": "wide",
+      "on_screen": "Desk at night with lamp pool, chemical beaker and notebook.",
+      "expression": "none",
+      "action": "Beaker bubbles pop; formula card snaps onto desk.",
+      "camera": "Whip in; pull-out 1.3x -> 1.05x.",
+      "set": "desk"
+    },
+    {
+      "id": "S6",
+      "line": 5,
+      "words": "Din mein government job. Raat mein backyard ki balti.",
+      "framing": "insert",
+      "on_screen": "Backyard bucket mixing white detergent powder with sparkles.",
+      "expression": "none",
+      "action": "Powder swirls inside bucket.",
+      "camera": "Push-in 2.3x -> 2.9x.",
+      "set": "desk"
+    },
+    {
+      "id": "S7",
+      "line": 6,
+      "words": "Apni beti Nirupama ke naam par brand rakhte hain, Nirma.",
+      "framing": "close-up insert",
+      "on_screen": "Bright yellow detergent packet with bold label 'NIRMA'.",
+      "expression": "none",
+      "action": "Yellow Nirma packet pops in and gleams.",
+      "camera": "Push-in 2.4x -> 3.1x.",
+      "set": "desk"
+    },
+    {
+      "id": "S8",
+      "line": 7,
+      "words": "Cycle. Yellow packet. Teen rupaye.",
+      "framing": "insert",
+      "on_screen": "Cycle wheel, yellow Nirma packet, and 'Rs. 3 / KG' badge.",
+      "expression": "none",
+      "action": "Three beats snap in one by one on Cycle, Yellow packet, Teen rupaye.",
+      "camera": "Push-in 2.2x -> 2.7x.",
+      "set": "desk"
+    },
+    {
+      "id": "S9",
+      "line": 8,
+      "words": "Har darwaze par ek hi vaada. Pasand nahi toh paisa wapas.",
+      "framing": "medium close",
+      "on_screen": "Shopkeeper/customer (buyer rig) looking sceptical, holding Nirma packet.",
+      "expression": "buyer: sceptical",
+      "action": "Stamp 'MONEY BACK' slams onto a guarantee card.",
+      "camera": "Whip in; push-in 1.0x -> 1.25x.",
+      "set": "store"
+    },
+    {
+      "id": "S10",
+      "line": 9,
+      "words": "Log pehle haste hain. Phir try karte hain.",
+      "framing": "medium wide",
+      "on_screen": "Three neighbours at table laughing, then yellow Nirma packet lands on table.",
+      "expression": "friends: laugh -> surprised",
+      "action": "Packet drops onto table on 'Phir try'.",
+      "camera": "Whip in; push-in 1.1x -> 1.35x.",
+      "set": "bar"
+    },
+    {
+      "id": "S11",
+      "line": 10,
+      "words": "Cycle. Yellow packet. Teen rupaye.",
+      "framing": "insert",
+      "on_screen": "Repeat of S8 rhythm, now surrounded by fluttering rupee notes.",
+      "expression": "none",
+      "action": "Three beats snap faster with rupee notes drifting.",
+      "camera": "Push-in 2.3x -> 2.9x.",
+      "set": "desk"
+    },
+    {
+      "id": "S12",
+      "line": 11,
+      "words": "Pehle mohalle ki dukaan.",
+      "framing": "medium wide",
+      "on_screen": "Store shelves filling with yellow Nirma packets; buyer impressed.",
+      "expression": "buyer: impressed",
+      "action": "Packets stack onto counter.",
+      "camera": "Whip in; push-in 1.0x -> 1.25x.",
+      "set": "store"
+    },
+    {
+      "id": "S13",
+      "line": 11,
+      "words": "Phir TV jingle.",
+      "framing": "medium wide",
+      "on_screen": "TV studio frame showing Nirma packet & 'WASHING POWDER NIRMA' card.",
+      "expression": "none",
+      "action": "TV screen lights up with music note sparkles.",
+      "camera": "Whip in; push-in 1.1x -> 1.3x.",
+      "set": "tv"
+    },
+    {
+      "id": "S14",
+      "line": 11,
+      "words": "Phir poora desh.",
+      "framing": "insert",
+      "on_screen": "Newspaper 'NIRMA WAVE' spinning onto the desk.",
+      "expression": "none",
+      "action": "Newspaper spins in; gold star slaps on.",
+      "camera": "Whip in; push-in 2.2x -> 2.75x.",
+      "set": "desk"
+    },
+    {
+      "id": "S15",
+      "line": 12,
+      "words": "1980s tak Nirma Surf ko piche chhod deta hai.",
+      "framing": "bust, medium close",
+      "on_screen": "Karsanbhai (Gary rig) grinning wide, '1980s #1' gold badge beside him.",
+      "expression": "gary: idea -> blink -> grin",
+      "action": "2-frame blink into big grin; #1 badge pops.",
+      "camera": "Push-in 1.15x -> 1.38x.",
+      "set": "desk"
+    },
+    {
+      "id": "S16",
+      "line": 13,
+      "words": "Aur Karsanbhai ne kabhi sirf washing powder nahi becha.",
+      "framing": "close-up insert",
+      "on_screen": "Repeat of S7 yellow Nirma packet alone in warm lamp pool.",
+      "expression": "none",
+      "action": "Quiet hold as packet sits in warm glow.",
+      "camera": "Slow push-in 2.4x -> 2.75x.",
+      "set": "desk"
+    },
+    {
+      "id": "S17",
+      "line": 14,
+      "words": "Unhone middle class ka bharosa teen rupaye mein pack kar diya.",
+      "framing": "wide",
+      "on_screen": "Sunset desk window with yellow Nirma packet, then custom Hinglish end card.",
+      "expression": "none",
+      "action": "Calm sunset pull-out, then end card fades in over tail.",
+      "camera": "Slow pull-out 1.4x -> 1.1x.",
+      "set": "desk"
+    }
+  ]
+}

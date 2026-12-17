@@ -1,0 +1,131 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "tailSeconds": 3.0,
+  "segments": [
+    {
+      "text": "1969. Ek aadmi cycle par detergent bech raha hai, sirf teen rupaye kilo.",
+      "say": "nineteen sixty nine. Ek aadmi cycle par detergent bech raha hai, sirf teen rupaye kilo.",
+      "say_groups": {"1969.": 3},
+      "speed": 1.18,
+      "gap": 0.10,
+      "holds": [{"before": 8, "gap": 0.10}]
+    },
+    {
+      "text": "Na koi factory. Na koi investor. Yeh hain Karsanbhai Patel.",
+      "speed": 1.18,
+      "gap": 0.14,
+      "parts": [
+        {"say": "Na koi factory.", "gap_after": 0.12},
+        {"say": "Na koi investor.", "gap_after": 0.12},
+        {"say": "Yeh hain Karsanbhai Patel."}
+      ]
+    },
+    {
+      "text": "Us time market mein Surf aata tha terah rupaye kilo.",
+      "speed": 1.18,
+      "gap": 0.14
+    },
+    {
+      "text": "Aam ghar ke liye ek luxury.",
+      "speed": 1.12,
+      "gap": 0.12
+    },
+    {
+      "text": "So Karsanbhai raat ko apni chhoti si lab mein formula banate hain.",
+      "speed": 1.18,
+      "gap": 0.22
+    },
+    {
+      "text": "Din mein government job. Raat mein backyard ki balti.",
+      "speed": 1.18,
+      "gap": 0.14
+    },
+    {
+      "text": "Apni beti Nirupama ke naam par brand rakhte hain, Nirma.",
+      "speed": 1.16,
+      "gap": 0.16
+    },
+    {
+      "text": "Cycle. Yellow packet. Teen rupaye.",
+      "speed": 1.12,
+      "gap": 0.18,
+      "parts": [
+        {"say": "Cycle.", "gap_after": 0.14},
+        {"say": "Yellow packet.", "gap_after": 0.14},
+        {"say": "Teen rupaye."}
+      ]
+    },
+    {
+      "text": "Har darwaze par ek hi vaada. Pasand nahi toh paisa wapas.",
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "Log pehle haste hain. Phir try karte hain.",
+      "speed": 1.16,
+      "gap": 0.16
+    },
+    {
+      "text": "Cycle. Yellow packet. Teen rupaye.",
+      "speed": 1.16,
+      "gap": 0.18,
+      "parts": [
+        {"say": "Cycle.", "gap_after": 0.12},
+        {"say": "Yellow packet.", "gap_after": 0.12},
+        {"say": "Teen rupaye."}
+      ]
+    },
+    {
+      "text": "Pehle mohalle ki dukaan. Phir TV jingle. Phir poora desh.",
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "1980s tak Nirma Surf ko piche chhod deta hai.",
+      "say": "nineteen eighties tak Nirma Surf ko piche chhod deta hai.",
+      "say_groups": {"1980s": 2},
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "Aur Karsanbhai ne kabhi sirf washing powder nahi becha.",
+      "speed": 1.06,
+      "gap": 0.34
+    },
+    {
+      "text": "Unhone middle class ka bharosa teen rupaye mein pack kar diya.",
+      "speed": 1.02,
+      "semitones": -0.35,
+      "gap": 0.20
+    }
+  ],
+  "shot_beats": {
+    "S1": ["1969.", "sirf teen"],
+    "S2": ["Na koi factory.", "Na koi investor.", "Yeh hain Karsanbhai"],
+    "S8": ["Cycle.", "Yellow packet.", "Teen rupaye."],
+    "S11": ["Cycle.", "Yellow packet.", "Teen rupaye."]
+  },
+  "events": [
+    {"id": "card_snap", "kind": "year card snap", "shot": "S1", "line": 0, "w": "1969.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "cycle_bell", "kind": "bicycle bell", "shot": "S1", "line": 0, "w": "cycle", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "price_stamp_3", "kind": "Rs 3 stamp", "shot": "S1", "line": 0, "w": "teen", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "surf_pop", "kind": "Rs 13 box pop", "shot": "S3", "line": 2, "w": "Surf", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beaker_pop", "kind": "lab bubble pop", "shot": "S5", "line": 4, "w": "formula", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "bucket_splash", "kind": "bucket swirl", "shot": "S6", "line": 5, "w": "balti.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "nirma_reveal", "kind": "packet sparkle", "shot": "S7", "line": 6, "w": "Nirma.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_cycle_1", "kind": "bell ding", "shot": "S8", "line": 7, "w": "Cycle.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_pack_1", "kind": "packet pop", "shot": "S8", "line": 7, "w": "Yellow", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_price_1", "kind": "coin clink", "shot": "S8", "line": 7, "w": "Teen", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "guarantee_stamp", "kind": "stamp slam", "shot": "S9", "line": 8, "w": "vaada.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "packet_drop", "kind": "packet thud", "shot": "S10", "line": 9, "w": "try", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_cycle_2", "kind": "bell ding", "shot": "S11", "line": 10, "w": "Cycle.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_pack_2", "kind": "packet pop", "shot": "S11", "line": 10, "w": "Yellow", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_price_2", "kind": "cash register", "shot": "S11", "line": 10, "w": "Teen", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "store_chime", "kind": "shop bell", "shot": "S12", "line": 11, "w": "dukaan.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tv_chime", "kind": "TV jingle chime", "shot": "S13", "line": 11, "w": "TV", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "paper_slap", "kind": "newspaper slap", "shot": "S14", "line": 11, "w": "desh.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "crown_pop", "kind": "#1 badge pop", "shot": "S15", "line": 12, "w": "Nirma", "edge": "start", "offset": 0.0, "nth": 0}
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": ["S4", "S16"]
+}

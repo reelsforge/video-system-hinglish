@@ -33,7 +33,16 @@ export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}"
 # versions that produced the delivered pet-rock soundtrack
 PY=(--python 3.12)
 NP=(--with numpy==2.5.5 --with scipy==1.18.1 --with soundfile==0.14.0)
-TTS=(--with kokoro-onnx==0.6.1 --with onnxruntime==1.32.0 --with onnx==1.23.2 --with soundfile==0.14.0 --with soxr==1.2.0)
+VOICE="en-IN-PrabhatNeural"
+if [[ -f "plans/${SLUG}.json" ]]; then
+  PLAN_VOICE="$(uv run -q --no-project "${PY[@]}" python -c "import json,sys; d=json.load(open(sys.argv[1],encoding='utf-8')); print(d.get('voice',''))" "plans/${SLUG}.json" 2>/dev/null || true)"
+  [[ -n "$PLAN_VOICE" ]] && VOICE="$PLAN_VOICE"
+fi
+if [[ "$VOICE" == *Neural* || "$VOICE" == edge:* ]]; then
+  TTS=(--with edge-tts --with numpy==2.5.5 --with soundfile==0.14.0 --with soxr==1.2.0)
+else
+  TTS=(--with kokoro-onnx==0.6.1 --with onnxruntime==1.32.0 --with onnx==1.23.2 --with soundfile==0.14.0 --with soxr==1.2.0)
+fi
 ALIGN=(--with numpy==2.5.5 --with soundfile==0.14.0 --with soxr==1.2.0)
 if [[ "$(uname -s)" == "Darwin" && "$(uname -m)" == "arm64" ]]; then
   ALIGN+=(--with mlx-whisper==0.4.3)
@@ -41,7 +50,7 @@ fi
 LOUD=(--with pyloudnorm==0.2.0)
 
 if [[ $RENARRATE == 1 ]]; then
-  uv run -q --no-project "${PY[@]}" "${TTS[@]}" narrate.py "$FILM" --voice am_michael
+  uv run -q --no-project "${PY[@]}" "${TTS[@]}" narrate.py "$FILM" --voice "$VOICE"
   uv run -q --no-project "${PY[@]}" "${ALIGN[@]}" align.py "$FILM"
 fi
 

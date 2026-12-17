@@ -15,6 +15,7 @@ from .timebase import fps
 
 SENTENCE_END = re.compile(r"[.!?]['\"”’)]*$")
 SOFT_BREAK = re.compile(r"[,;:—–-]['\"”’)]*$")
+ABBREV = {"rs.", "mr.", "mrs.", "ms.", "dr.", "st."}
 
 
 @dataclass
@@ -54,8 +55,14 @@ def total_frames(words: list[Word], tail_s: float = 0.8) -> int:
     return int(math.ceil((words[-1].end + tail_s) * fps()))
 
 
-WEAK_END = {"a", "an", "the", "of", "at", "to", "on", "in", "into", "and", "or", "but", "his", "her", "its", "my",
-            "your", "their", "as", "for", "with", "by", "from", "is", "was", "be", "it's", "that"}
+WEAK_END = {
+    "a", "an", "the", "of", "at", "to", "on", "in", "into", "and", "or", "but", "his", "her", "its", "my",
+    "your", "their", "as", "for", "with", "by", "from", "is", "was", "be", "it's", "that", "rs", "rs.",
+    # Hinglish postpositions, particles, and auxiliaries (never split right before the object they govern)
+    "ka", "ki", "ke", "ko", "ne", "mein", "aur", "toh", "bhi", "hai", "hain", "tha", "thi", "ek",
+    "sirf", "lekin", "phir", "jab", "yeh", "woh", "kya", "magar", "kyunki", "isliye",
+    "apna", "apni", "apne", "wale", "wali",
+}
 
 
 def _split_balanced(ws: list[Word], max_words: int) -> list[list[Word]]:
@@ -99,7 +106,7 @@ def chunk_words(words: list[Word], max_words: int = 3) -> list[list[Word]]:
     phrase: list[Word] = []
     for w in words:
         phrase.append(w)
-        if SENTENCE_END.search(w.w) or SOFT_BREAK.search(w.w):
+        if (SENTENCE_END.search(w.w) and w.w.lower() not in ABBREV) or SOFT_BREAK.search(w.w):
             chunks += _split_balanced(phrase, max_words)
             phrase = []
     if phrase:
