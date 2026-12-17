@@ -24,13 +24,13 @@ FR = BA["friends"]
 ST_B = SB.ANCHORS["store"]["buyer_bust"]
 
 
-def _log_push_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, ap: float = 2.0, set_fn=SA):
+def _log_push_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, ap: float = 2.0):
     a, b = R[sid]
 
     def f(i):
         u = min(1.0, max(0.0, (i - a) / max(1, b - 1 - a)))
         zm = z0 * (z1 / z0) ** u
-        x, y = set_fn.aim(cx, cy, z, zm)
+        x, y = SA.aim(cx, cy, z, zm)
         return Camera(x=x, y=y, zoom=zm, focus_z=z, aperture=ap)
 
     return f
@@ -93,7 +93,7 @@ def scene_s11(i, cam):
 
 # ---------------------------------------------------------------- S12: Mohalle ki dukaan - buyer impressed + Nirma packets
 S12 = R["S12"]
-cam12 = _log_push_cam("S12", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4, set_fn=SB)
+cam12 = _log_push_cam("S12", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4)
 
 
 def scene_s12(i, cam):

@@ -24,13 +24,13 @@ ST_R = SB.ANCHORS["store"]["counter_top_right"]
 ST_B = SB.ANCHORS["store"]["buyer_bust"]
 
 
-def _log_push_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, ap: float = 2.0, set_fn=SA):
+def _log_push_cam(sid: str, cx: float, cy: float, z: float, z0: float, z1: float, ap: float = 2.0):
     a, b = R[sid]
 
     def f(i):
         u = min(1.0, max(0.0, (i - a) / max(1, b - 1 - a)))
         zm = z0 * (z1 / z0) ** u
-        x, y = set_fn.aim(cx, cy, z, zm)
+        x, y = SA.aim(cx, cy, z, zm)
         return Camera(x=x, y=y, zoom=zm, focus_z=z, aperture=ap)
 
     return f
@@ -93,7 +93,7 @@ def scene_s2(i, cam):
 
 # ---------------------------------------------------------------- S3: Store counter with Surf Rs. 13/kg
 S3 = R["S3"]
-cam3 = _log_push_cam("S3", -160.0, ST_L["y"] - 140.0, ST_L["z"], 1.05, 1.35, ap=1.4, set_fn=SB)
+cam3 = _log_push_cam("S3", -160.0, ST_L["y"] - 140.0, ST_L["z"], 1.05, 1.35, ap=1.4)
 
 
 def scene_s3(i, cam):
@@ -106,7 +106,7 @@ def scene_s3(i, cam):
 
 # ---------------------------------------------------------------- S4: Dead-still punch hold on Rs. 13 luxury
 S4 = R["S4"]
-_x4, _y4 = SB.aim(-160.0, ST_L["y"] - 150.0, ST_L["z"] - 4.0, 1.65)
+_x4, _y4 = SA.aim(-160.0, ST_L["y"] - 150.0, ST_L["z"] - 4.0, 1.65)
 cam4 = Camera(x=_x4, y=_y4, zoom=1.65, focus_z=ST_L["z"] - 4.0, aperture=2.0)
 
 
@@ -176,7 +176,7 @@ def scene_s8(i, cam):
 
 # ---------------------------------------------------------------- S9: Money-back guarantee with buyer in store
 S9 = R["S9"]
-cam9 = _log_push_cam("S9", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4, set_fn=SB)
+cam9 = _log_push_cam("S9", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4)
 
 
 def scene_s9(i, cam):
