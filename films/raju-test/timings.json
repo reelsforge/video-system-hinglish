@@ -1,0 +1,21 @@
+{
+  "source": "narration-v1",
+  "duration": 6.875,
+  "words": [
+    {"i": 0, "w": "Namaste", "start": 0.11, "end": 0.415, "line": 0},
+    {"i": 1, "w": "dosto,", "start": 0.46, "end": 1.049, "line": 0},
+    {"i": 2, "w": "main", "start": 1.159, "end": 1.293, "line": 0},
+    {"i": 3, "w": "hoon", "start": 1.293, "end": 1.467, "line": 0},
+    {"i": 4, "w": "Raju.", "start": 1.467, "end": 1.92, "line": 0},
+    {"i": 5, "w": "Ab", "start": 2.122, "end": 2.232, "line": 1},
+    {"i": 6, "w": "asli", "start": 2.232, "end": 2.574, "line": 1},
+    {"i": 7, "w": "kahani", "start": 2.574, "end": 2.998, "line": 1},
+    {"i": 8, "w": "shuru", "start": 2.998, "end": 3.27, "line": 1},
+    {"i": 9, "w": "hoti", "start": 3.27, "end": 3.486, "line": 1},
+    {"i": 10, "w": "hai.", "start": 3.531, "end": 3.857, "line": 1}
+  ],
+  "shots": [
+    {"id": "S1", "line": 0, "firstWord": 0, "start": 0.0, "startFrame": 0},
+    {"id": "S2", "line": 1, "firstWord": 5, "start": 2.122, "startFrame": 51}
+  ]
+}

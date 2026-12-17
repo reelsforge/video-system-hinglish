@@ -1,0 +1,95 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "sr": 48000,
+  "lines": [
+    {
+      "line": 0,
+      "text": "Namaste dosto, main hoon Raju.",
+      "offset": 0.1,
+      "dur": 1.862,
+      "speed": 1.15,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Namaste",
+          "phon": "Namaste",
+          "start": 0.0,
+          "end": 0.4002
+        },
+        {
+          "w": "dosto,",
+          "phon": "dosto,",
+          "start": 0.4002,
+          "end": 0.8785
+        },
+        {
+          "w": "main",
+          "phon": "main",
+          "start": 0.9763,
+          "end": 1.1829
+        },
+        {
+          "w": "hoon",
+          "phon": "hoon",
+          "start": 1.1829,
+          "end": 1.3568
+        },
+        {
+          "w": "Raju.",
+          "phon": "Raju.",
+          "start": 1.3568,
+          "end": 1.7481
+        }
+      ]
+    },
+    {
+      "line": 1,
+      "text": "Ab asli kahani shuru hoti hai.",
+      "offset": 2.112,
+      "dur": 1.782,
+      "speed": 1.15,
+      "rate": 1.0,
+      "split_before": null,
+      "tts_words": [
+        {
+          "w": "Ab",
+          "phon": "Ab",
+          "start": 0.0,
+          "end": 0.0826
+        },
+        {
+          "w": "asli",
+          "phon": "asli",
+          "start": 0.137,
+          "end": 0.4522
+        },
+        {
+          "w": "kahani",
+          "phon": "kahani",
+          "start": 0.4522,
+          "end": 0.8761
+        },
+        {
+          "w": "shuru",
+          "phon": "shuru",
+          "start": 0.8761,
+          "end": 1.1479
+        },
+        {
+          "w": "hoti",
+          "phon": "hoti",
+          "start": 1.1479,
+          "end": 1.474
+        },
+        {
+          "w": "hai.",
+          "phon": "hai.",
+          "start": 1.474,
+          "end": 1.7348
+        }
+      ]
+    }
+  ],
+  "speech_end": 3.894
+}

@@ -1,0 +1,31 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "tailSeconds": 3.0,
+  "segments": [
+    {
+      "text": "Namaste dosto, main hoon Raju.",
+      "speed": 1.15,
+      "gap": 0.1
+    },
+    {
+      "text": "Ab asli kahani shuru hoti hai.",
+      "speed": 1.15,
+      "gap": 0.15
+    }
+  ],
+  "shot_beats": {},
+  "events": [],
+  "_events_example": {
+    "id": "rock_clunk",
+    "kind": "rock lands",
+    "shot": "S2",
+    "line": 1,
+    "w": "nothing.",
+    "edge": "start",
+    "offset": 0.0,
+    "nth": 0,
+    "note": "copy into events[] to get EV['rock_clunk']"
+  },
+  "scratch_bed": "lounge",
+  "bed_silent_shots": []
+}
