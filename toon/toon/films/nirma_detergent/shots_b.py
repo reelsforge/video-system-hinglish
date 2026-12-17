@@ -93,15 +93,15 @@ def scene_s11(i, cam):
 
 # ---------------------------------------------------------------- S12: Mohalle ki dukaan - buyer impressed + Nirma packets
 S12 = R["S12"]
-cam12 = _log_push_cam("S12", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4)
+cam12 = _log_push_cam("S12", ST_B["x"], ST_B["y"] - 220.0, ST_B["z"], 1.05, 1.30, ap=1.4)
 
 
 def scene_s12(i, cam):
     t = i / FPS
     pl = SB.store(t, cam, shelf_boxes=True)
-    pl += C.buyer("impressed", x=ST_B["x"], y=ST_B["y"], z=ST_B["z"], scale=0.55, t=t, k=1.0)
-    pl += GX.nirma_packet(ST_B["x"] - 160.0, ST_B["y"] - 40.0, ST_B["z"] - 6.0, scale=0.72,
-                          t=max(0.0, (i - EV["store_chime"]) / FPS))
+    pl += C.buyer("impressed", x=ST_B["x"], y=ST_B["y"] - 240.0, z=ST_B["z"], scale=0.44, t=t, k=1.0)
+    pl += GX.nirma_packet(ST_B["x"] - 170.0, ST_B["y"] - 140.0, ST_B["z"] - 6.0, scale=0.68,
+                          t=max(0.0, (i - S12[0]) / FPS))
     return pl, SB.STAGE_BG["store"]
 
 
@@ -137,15 +137,15 @@ def scene_s14(i, cam):
 # ---------------------------------------------------------------- S15: 1980s #1 - Karsanbhai grinning + badge
 S15 = R["S15"]
 GZ15 = 40.0
-GX15, GY15 = 35.0, 120.0
-_eye15 = G.bust_point("eye_l", x=GX15, y=GY15, scale=0.95)[1]
-rig15 = CameraRig(Camera(x=GX15 + 20.0, y=_eye15 + 120.0, zoom=1.18, focus_z=GZ15, aperture=2.0), seed=215)
-rig15.push_in(S15[0], S15[1], by=1.22, y=_eye15 + 90.0)
+GX15, GY15 = 35.0, -170.0
+_eye15 = G.bust_point("eye_l", x=GX15, y=GY15, scale=0.88)[1]
+rig15 = CameraRig(Camera(x=GX15 + 20.0, y=_eye15 + 80.0, zoom=1.18, focus_z=GZ15, aperture=2.0), seed=215)
+rig15.push_in(S15[0], S15[1], by=1.22, y=_eye15 + 50.0)
 
 
 def clamp15(cam):
     cam = SA.clamp("desk", cam, 8.0)
-    x0, y0, x1, y1 = G.bust_bounds(x=GX15, y=GY15, scale=0.95)
+    x0, y0, x1, y1 = G.bust_bounds(x=GX15, y=GY15, scale=0.88)
     x, y, zm = clamp_camera(cam.x, cam.y, cam.zoom, cam.roll, (x0, y0 - 4000.0, x1, y1), GZ15, 8.0)
     return replace(cam, x=x, y=y, zoom=zm)
 
@@ -160,10 +160,10 @@ def scene_s15(i, cam):
     else:
         expr = "grin"
     pl = SA.desk(t, cam, typing=0.0, chair=False)
-    pl += G.bust(expr, x=GX15, y=GY15, z=GZ15, scale=0.95, t=t)
+    pl += G.bust(expr, x=GX15, y=GY15, z=GZ15, scale=0.88, t=t)
     if i >= EV["crown_pop"]:
-        pl += GX.badge("1980s #1", "BEAT SURF", GX15 + 145.0, _eye15 - 110.0, GZ15 - 8.0,
-                       scale=0.82, rot=4.0, t=(i - EV["crown_pop"]) / FPS)
+        pl += GX.badge("1980s #1", "BEAT SURF", GX15 + 215.0, _eye15 - 30.0, GZ15 - 8.0,
+                       scale=0.68, rot=4.0, t=(i - EV["crown_pop"]) / FPS)
     return pl, SA.STAGE_BG["desk"]
 
 

@@ -64,15 +64,15 @@ def scene_s1(i, cam):
 # ---------------------------------------------------------------- S2: Karsanbhai (Gary rig) at night desk
 S2 = R["S2"]
 GZ2 = 40.0
-GX2, GY2 = 35.0, 120.0
-_eye2 = G.bust_point("eye_l", x=GX2, y=GY2, scale=0.95)[1]
-rig2 = CameraRig(Camera(x=GX2 + 20.0, y=_eye2 + 120.0, zoom=1.22, focus_z=GZ2, aperture=2.0), seed=202)
-rig2.push_in(S2[0], S2[1], by=1.24, y=_eye2 + 90.0)
+GX2, GY2 = 35.0, -170.0
+_eye2 = G.bust_point("eye_l", x=GX2, y=GY2, scale=0.88)[1]
+rig2 = CameraRig(Camera(x=GX2 + 20.0, y=_eye2 + 80.0, zoom=1.22, focus_z=GZ2, aperture=2.0), seed=202)
+rig2.push_in(S2[0], S2[1], by=1.24, y=_eye2 + 50.0)
 
 
 def clamp2(cam):
     cam = SA.clamp("desk", cam, 8.0)
-    x0, y0, x1, y1 = G.bust_bounds(x=GX2, y=GY2, scale=0.95)
+    x0, y0, x1, y1 = G.bust_bounds(x=GX2, y=GY2, scale=0.88)
     x, y, zm = clamp_camera(cam.x, cam.y, cam.zoom, cam.roll, (x0, y0 - 4000.0, x1, y1), GZ2, 8.0)
     return replace(cam, x=x, y=y, zoom=zm)
 
@@ -87,7 +87,7 @@ def scene_s2(i, cam):
     else:
         expr = "idea"
     pl = SA.desk(t, cam, typing=0.0, chair=False)
-    pl += G.bust(expr, x=GX2, y=GY2, z=GZ2, scale=0.95, t=t)
+    pl += G.bust(expr, x=GX2, y=GY2, z=GZ2, scale=0.88, t=t)
     return pl, SA.STAGE_BG["desk"]
 
 
@@ -99,7 +99,7 @@ cam3 = _log_push_cam("S3", -160.0, ST_L["y"] - 140.0, ST_L["z"], 1.05, 1.35, ap=
 def scene_s3(i, cam):
     t = i / FPS
     pl = SB.store(t, cam, shelf_boxes=True)
-    pl += GX.surf_box(-160.0, ST_L["y"] - 160.0, ST_L["z"] - 4.0, scale=0.95, t=max(0.0, (i - EV["surf_pop"]) / FPS))
+    pl += GX.surf_box(-160.0, ST_L["y"] - 160.0, ST_L["z"] - 4.0, scale=0.95, t=max(0.0, (i - S3[0]) / FPS))
     pl += P.price_sign("Rs. 13", 120.0, ST_L["y"] - 420.0, ST_L["z"] - 6.0, scale=0.95, t=t)
     return pl, SB.STAGE_BG["store"]
 
@@ -152,7 +152,10 @@ cam7 = _log_push_cam("S7", DX, DY - 20.0, DZ, 2.4, 3.05, ap=2.2)
 def scene_s7(i, cam):
     t = i / FPS
     pl = SA.desk(t, cam, typing=0.0)
-    pl += GX.nirma_packet(DX, DY - 20.0, DZ, scale=0.68, t=max(0.0, (i - EV["nirma_reveal"]) / FPS))
+    pl += GX.nirma_packet(DX, DY - 20.0, DZ, scale=0.68, t=max(0.0, (i - S7[0]) / FPS))
+    if i >= EV["nirma_reveal"]:
+        pl += GX.badge("NIRMA", "Rs. 3 / KG", DX, DY + 115.0, DZ - 6.0,
+                       scale=0.58, rot=-2.0, t=(i - EV["nirma_reveal"]) / FPS)
     return pl, SA.STAGE_BG["desk"]
 
 
@@ -176,16 +179,16 @@ def scene_s8(i, cam):
 
 # ---------------------------------------------------------------- S9: Money-back guarantee with buyer in store
 S9 = R["S9"]
-cam9 = _log_push_cam("S9", ST_B["x"], ST_B["y"] - 80.0, ST_B["z"], 1.0, 1.25, ap=1.4)
+cam9 = _log_push_cam("S9", ST_B["x"], ST_B["y"] - 220.0, ST_B["z"], 1.05, 1.30, ap=1.4)
 
 
 def scene_s9(i, cam):
     t = i / FPS
     pl = SB.store(t, cam, shelf_boxes=True)
-    pl += C.buyer("sceptical", x=ST_B["x"], y=ST_B["y"], z=ST_B["z"], scale=0.55, t=t)
+    pl += C.buyer("sceptical", x=ST_B["x"], y=ST_B["y"] - 240.0, z=ST_B["z"], scale=0.44, t=t)
     if i >= EV["guarantee_stamp"]:
-        pl += GX.badge("MONEY BACK", "GUARANTEE", ST_B["x"] + 90.0, ST_B["y"] - 220.0, ST_B["z"] - 8.0,
-                       scale=0.95, rot=-6.0, t=(i - EV["guarantee_stamp"]) / FPS, bg="#4f8f3a", fg="#ffffff")
+        pl += GX.badge("MONEY BACK", "GUARANTEE", ST_B["x"] + 160.0, ST_B["y"] - 320.0, ST_B["z"] - 8.0,
+                       scale=0.82, rot=-5.0, t=(i - EV["guarantee_stamp"]) / FPS, bg="#4f8f3a", fg="#ffffff")
     return pl, SB.STAGE_BG["store"]
 
 
