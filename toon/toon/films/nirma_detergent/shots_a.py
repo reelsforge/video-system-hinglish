@@ -212,5 +212,3 @@ def prewarm():
     GX.badge_sprite("Rs. 13 / KG", "LUXURY PRICE", "#cd2f27", "#ffffff")
     GX.badge_sprite("Rs. 3 / KG", "TEEN RUPAYE", GX.YELLOW, GX.INK)
     GX.badge_sprite("MONEY BACK", "GUARANTEE", "#4f8f3a", "#ffffff")
-    P.year_card_sprite("1969", 250.0)
-    P.price_sign_sprite("Rs. 13")

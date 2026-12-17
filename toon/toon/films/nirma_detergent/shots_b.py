@@ -211,7 +211,6 @@ def prewarm():
     GX.rupee_note_sprite()
     GX.badge_sprite("WASHING POWDER", "NIRMA JINGLE", GX.YELLOW, GX.INK)
     GX.badge_sprite("1980s #1", "BEAT SURF", GX.YELLOW, GX.INK)
-    P.newspaper_sprite("NIRMA #1 IN INDIA")
     GX.end_card_bg()
     sz = min(GX.fit_size(p, "rockwell_bold", 840.0, 96.0)
              for L in ("Product wahi.", "Keemat aur bharosa naya.")
