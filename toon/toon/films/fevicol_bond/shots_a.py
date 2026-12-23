@@ -194,8 +194,8 @@ def scene_s9(i, cam):
     pl = SA.desk(t, cam, typing=0.0, chair=False)
     pl += RJ.bust(expr, view, x=GX2, y=GY2, z=GZ2, scale=0.85, t=t)
     if i >= EV["pivot_card"]:
-        pl += GX.badge("CARPENTERS", "DIRECT PITCH", GX2 + 215.0, _eye9 - 20.0, GZ2 - 8.0,
-                       scale=0.68, rot=4.0, t=(i - EV["pivot_card"]) / FPS)
+        pl += GX.badge("CARPENTERS", "DIRECT PITCH", GX2 + 145.0, _eye9 - 175.0, GZ2 - 8.0,
+                       scale=0.56, rot=4.0, t=(i - EV["pivot_card"]) / FPS)
     return pl, SA.STAGE_BG["desk"]
 
 

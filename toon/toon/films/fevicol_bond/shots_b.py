@@ -68,9 +68,8 @@ def scene_s10(i, cam):
     t = i / FPS
     pl = SA.bar(t, cam, table=False)
     pl += C.friends("laugh", x=FR_X, y=FR_Y, z=FR["z"], scale=FR_S, t=(i - S10[0]) / FPS)
-    if i >= EV["bond_hit"]:
-        pl += GX.wood_joint(False, FR["x"], FR["y"] - 45.0, FR["z"] - 8.0, scale=0.72,
-                            t=(i - EV["bond_hit"]) / FPS)
+    pl += GX.wood_joint(False, FR["x"], FR["y"] - 45.0, FR["z"] - 8.0, scale=0.72,
+                        t=max(0.0, (i - S10[0]) / FPS))
     return pl, SA.STAGE_BG["bar"]
 
 
@@ -207,7 +206,7 @@ def scene_s18(i, cam):
     t = i / FPS
     pl = SA.desk(t, cam, mode="sunset", typing=0.0, lamp=0.0, chair=False)
     pl += RJ.bust("grin", "34", x=GX18, y=GY18, z=GZ18, scale=0.85, t=t, rim=True)
-    pl += GX.fevicol_dabba(DX + 20.0, DY - 15.0, DZ, scale=0.62, t=1.0)
+    pl += GX.fevicol_dabba(GX18 + 185.0, GY18 + 140.0, GZ18 - 10.0, scale=0.56, t=1.0)
     tail_start = S18[1] - int(3.0 * FPS)
     if i >= tail_start:
         pl += GX.end_card("Dukaandaar nahi.", "Ustaad ko apna brand banao.", (i - tail_start) / FPS)
