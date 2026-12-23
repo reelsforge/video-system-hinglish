@@ -30,12 +30,21 @@ thick Indian moustache, and side-parted dark hair `#24140e`).
 
 ## Units, Pivots & Placement Notes
 - `bust()` head origin `(0, 0)` is the head center (`crown` at `y=-240`, `chin` at `y=+230`); torso extends down to `y=+630`.
-- When placing Raju behind `SA.desk(...)`, use `y=-245, scale=0.88` (or higher up) so the mustard kurta collar and indigo Nehru vest sit cleanly above the desk surface.
+- When placing Raju behind `SA.desk(...)`, use `y=-270, scale=0.85` (or higher up) so the mustard kurta collar and indigo Nehru vest sit cleanly above the desk surface (`y=-245, scale=0.88` puts the chin just touching the desk edge).
 - `pose()` anchors `hips` at `(x, y)` with `torso` extending up to `y=-400` and `head` to `y≈-875`. In `desk` stage framing, `y=240.0, scale=0.85` frames the full rigged figure cleanly above the desk.
 - Set `rim=True` on warm/sunset backgrounds (`SA.desk(..., mode="sunset")`) to add a warm rim-light edge (`#f5b592`).
 
-## Proof Files (`films/raju-test/out/raju/`)
-- `turnaround_sheet.png` — `neutral` across `front`, `34`, `profile` on cobalt `#1f4fb8`.
+## Measured Sprite Metrics (`films/raju-test/out/raju/metrics.json`)
+- Torso sprite: `692 x 942 px` (`502,688` opaque px).
+- Head sprites (`572 x 612 px` each):
+  - `neutral:front` — `37` strokes, `141,857` opaque px, `ink_share=0.2679`, `solid_black_share=0.0478`.
+  - `grin:front` — `46` strokes, `141,859` opaque px, `ink_share=0.2825`, `solid_black_share=0.0486`.
+  - `shock:front` — `41` strokes, `151,275` opaque px, `ink_share=0.2695`, `solid_black_share=0.0421`.
+  - `neutral:34` — `34` strokes, `132,647` opaque px, `ink_share=0.2355`, `solid_black_share=0.0440`.
+  - `neutral:profile` — `27` strokes, `114,974` opaque px, `ink_share=0.0907`, `solid_black_share=0.0320`.
+
+## Proof Files & Known Weak Points
+- `turnaround_sheet.png` — `neutral` across `front`, `34`, `profile` on cobalt `#1f4fb8`. (`front` and `34` are clean; in `profile` `-78°` view, the `z=0` hair blob projects as a narrow crown strip rather than wrapping the back of the skull — avoid `profile` for close-ups until hair depth is added.)
 - `expressions_sheet.png` — all 5 expressions across `front` and `34` plus `rim=True` variants (`idea:34`, `grin:front`).
-- `poses_sheet.png` — all 5 bone-rigged presets (`stand`, `point`, `think`, `look_down`, `celebrate`).
+- `poses_sheet.png` — all 5 bone-rigged presets (`stand`, `point`, `think`, `look_down`, `celebrate`). (In `point`, outstretched fingertips lightly touch the right tile border; in `stand`/`look_down`, `arm_l` at `z=1` tucks behind `torso` at `z=2`.)
 - `metrics.json` — per-head `n_strokes`, sprite dimensions, opaque pixel count, ink share, and solid-black share.

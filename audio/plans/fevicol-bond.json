@@ -1,0 +1,138 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "tailSeconds": 3.0,
+  "segments": [
+    {
+      "text": "1959. Ek timber office ka peon ubalte hue glue ko dekh raha hai.",
+      "say": "nineteen fifty nine. Ek timber office ka peon ubalte hue glue ko dekh raha hai.",
+      "say_groups": {"1959.": 3},
+      "speed": 1.18,
+      "gap": 0.10,
+      "holds": [{"before": 1, "gap": 0.10}]
+    },
+    {
+      "text": "Na koi badi degree. Na koi ameer family. Yeh hain Balvant Parekh.",
+      "speed": 1.18,
+      "gap": 0.14,
+      "parts": [
+        {"say": "Na koi badi degree.", "gap_after": 0.12},
+        {"say": "Na koi ameer family.", "gap_after": 0.12},
+        {"say": "Yeh hain Balvant Parekh."}
+      ]
+    },
+    {
+      "text": "Us time carpenters use karte the saresh. Janwaron ki charbi wala glue.",
+      "speed": 1.18,
+      "gap": 0.14
+    },
+    {
+      "text": "Aag par ubaalo. Badboo jhelo. Phir bhi lakdi toot jaati thi.",
+      "speed": 1.12,
+      "gap": 0.14
+    },
+    {
+      "text": "So Balvant aur unke bhai ne chhoti si lab mein ek formula banaya.",
+      "speed": 1.18,
+      "gap": 0.22
+    },
+    {
+      "text": "Safed, ready-to-use resin. Na aag. Na badboo.",
+      "speed": 1.16,
+      "gap": 0.14
+    },
+    {
+      "text": "Naam rakha Fevicol.",
+      "speed": 1.10,
+      "gap": 0.14
+    },
+    {
+      "text": "Lekin dukaan wale bole, naya glue kaun lega?",
+      "speed": 1.16,
+      "gap": 0.18
+    },
+    {
+      "text": "Tab Balvant ne marketing palat di. Woh seedha carpenters ke paas gaye.",
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "Kaha, ek baar jodo, phir todkar dikhao.",
+      "speed": 1.15,
+      "gap": 0.14
+    },
+    {
+      "text": "Mazboot. Aasaan. Ready.",
+      "speed": 1.12,
+      "gap": 0.16,
+      "parts": [
+        {"say": "Mazboot.", "gap_after": 0.14},
+        {"say": "Aasaan.", "gap_after": 0.14},
+        {"say": "Ready."}
+      ]
+    },
+    {
+      "text": "1970 mein aaya ek chhota sa tees gram ka tube.",
+      "say": "nineteen seventy mein aaya ek chhota sa tees gram ka tube.",
+      "say_groups": {"1970": 2},
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "Mazboot. Aasaan. Ready.",
+      "speed": 1.16,
+      "gap": 0.16,
+      "parts": [
+        {"say": "Mazboot.", "gap_after": 0.12},
+        {"say": "Aasaan.", "gap_after": 0.12},
+        {"say": "Ready."}
+      ]
+    },
+    {
+      "text": "Pehle workshop. Phir school bag. Phir har ghar.",
+      "speed": 1.18,
+      "gap": 0.16
+    },
+    {
+      "text": "Aur Balvant ne kabhi sirf glue nahi becha.",
+      "speed": 1.06,
+      "gap": 0.34
+    },
+    {
+      "text": "Unhone ustaad ka bharosa jeeta, aur bharosa kabhi toot-ta nahi.",
+      "speed": 1.02,
+      "semitones": -0.35,
+      "gap": 0.20
+    }
+  ],
+  "shot_beats": {
+    "S1": ["1959.", "ubalte hue"],
+    "S2": ["Na koi badi", "Na koi ameer", "Yeh hain Balvant"],
+    "S11": ["Mazboot.", "Aasaan.", "Ready."],
+    "S13": ["Mazboot.", "Aasaan.", "Ready."]
+  },
+  "events": [
+    {"id": "card_snap", "kind": "year card snap", "shot": "S1", "line": 0, "w": "1959.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "pot_bubble", "kind": "saresh bubble", "shot": "S1", "line": 0, "w": "ubalte", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "saresh_warn", "kind": "warning stamp", "shot": "S3", "line": 2, "w": "saresh.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "wood_snap", "kind": "wood crack", "shot": "S4", "line": 3, "w": "toot", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "lab_pop", "kind": "lab flask pop", "shot": "S5", "line": 4, "w": "formula", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "resin_clean", "kind": "clean chime", "shot": "S6", "line": 5, "w": "Safed,", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "fevicol_pop", "kind": "dabba reveal", "shot": "S7", "line": 6, "w": "Fevicol.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "shop_sceptic", "kind": "stamp thud", "shot": "S8", "line": 7, "w": "kaun", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "pivot_card", "kind": "card snap", "shot": "S9", "line": 8, "w": "carpenters", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "bond_hit", "kind": "wood bond thump", "shot": "S10", "line": 9, "w": "jodo,", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_mazboot_1", "kind": "wood thump", "shot": "S11", "line": 10, "w": "Mazboot.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_aasaan_1", "kind": "pop click", "shot": "S11", "line": 10, "w": "Aasaan.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_ready_1", "kind": "bright bell", "shot": "S11", "line": 10, "w": "Ready.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tube_1970", "kind": "year card snap", "shot": "S12", "line": 11, "w": "1970", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tube_pop", "kind": "tube pop", "shot": "S12", "line": 11, "w": "tube.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_mazboot_2", "kind": "wood thump", "shot": "S13", "line": 12, "w": "Mazboot.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_aasaan_2", "kind": "pop click", "shot": "S13", "line": 12, "w": "Aasaan.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "beat_ready_2", "kind": "cash chime", "shot": "S13", "line": 12, "w": "Ready.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "store_pop", "kind": "shop bell", "shot": "S14", "line": 13, "w": "workshop.", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "school_pop", "kind": "bag zip pop", "shot": "S15", "line": 13, "w": "school", "edge": "start", "offset": 0.0, "nth": 0},
+    {"id": "tv_chime", "kind": "TV jingle chime", "shot": "S16", "line": 13, "w": "ghar.", "edge": "start", "offset": 0.0, "nth": 0}
+  ],
+  "scratch_bed": "lounge",
+  "bed_silent_shots": ["S4", "S17"]
+}

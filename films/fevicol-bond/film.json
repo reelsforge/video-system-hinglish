@@ -1,0 +1,286 @@
+{
+  "slug": "fevicol-bond",
+  "titles": [
+    "Peon Se Fevicol: Ustaad Ko Brand Kaise Banaya",
+    "1959: Ek Timber Peon Ne Glue Ka Market Kaise Jeeta",
+    "Fevicol Ki Asli Kahani: Dukaandaar Nahi, Carpenter Jeeta"
+  ],
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "pace_words_per_second": 3.0,
+  "tailSeconds": 3.0,
+  "end_card": "Dukaandaar nahi.\nUstaad ko apna brand banao.",
+  "facts_to_verify": [
+    "Balvantray Kalyanji (Balvant) Parekh moved to Mumbai, completed law at Government Law College, did not practice law, and worked odd jobs including as a peon at a wood/timber trader's office while living in a godown.",
+    "At the time, Indian carpenters used 'saresh', a smelly animal-fat and bone glue that had to be heated/boiled before every use.",
+    "In 1959, Balvant Parekh and his brother Sushil Parekh (Parekh Dyechem Industries, later Pidilite Industries) launched Fevicol, a ready-to-use white synthetic resin adhesive that needed no heating.",
+    "Instead of pushing only through retail shopkeepers, Balvant Parekh marketed directly to carpenters (the end craftsmen and decision-makers).",
+    "In 1970, Pidilite launched the 30-gram collapsible Fevicol tube, bringing the brand into school bags, offices, and households across India."
+  ],
+  "fact_check": {
+    "date": "2026-12-23",
+    "safe_numbers": [
+      "1959",
+      "1970",
+      "30 gram"
+    ],
+    "verdict": "PASS - dates (1959 Fevicol launch, 1970 30-gram collapsible tube), Balvant Parekh's peon/timber-godown background, saresh animal-fat glue context, and direct-to-carpenter strategy verified."
+  },
+  "script": [
+    "1959. Ek timber office ka peon ubalte hue glue ko dekh raha hai.",
+    "Na koi badi degree. Na koi ameer family. Yeh hain Balvant Parekh.",
+    "Us time carpenters use karte the saresh. Janwaron ki charbi wala glue.",
+    "Aag par ubaalo. Badboo jhelo. Phir bhi lakdi toot jaati thi.",
+    "So Balvant aur unke bhai ne chhoti si lab mein ek formula banaya.",
+    "Safed, ready-to-use resin. Na aag. Na badboo.",
+    "Naam rakha Fevicol.",
+    "Lekin dukaan wale bole, naya glue kaun lega?",
+    "Tab Balvant ne marketing palat di. Woh seedha carpenters ke paas gaye.",
+    "Kaha, ek baar jodo, phir todkar dikhao.",
+    "Mazboot. Aasaan. Ready.",
+    "1970 mein aaya ek chhota sa tees gram ka tube.",
+    "Mazboot. Aasaan. Ready.",
+    "Pehle workshop. Phir school bag. Phir har ghar.",
+    "Aur Balvant ne kabhi sirf glue nahi becha.",
+    "Unhone ustaad ka bharosa jeeta, aur bharosa kabhi toot-ta nahi."
+  ],
+  "cast": {
+    "raju": "Original code-drawn Indian protagonist (toon.films.indian_cast.raju) as Balvant Parekh: bust (neutral, blink, idea, grin, shock; front & 34) and full bone-rigged figure (stand, point, think, celebrate, rim=True on sunset).",
+    "friends": "Reused from pet-rock library (toon.films.pet_rock.cast): three carpenters at workshop table testing the bond.",
+    "buyer": "Reused from pet-rock library (toon.films.pet_rock.cast): sceptical, then impressed hardware/kirana shopkeeper.",
+    "gfx": "Code-drawn SVG inserts in toon.films.fevicol_bond.gfx: boiling saresh pot, broken & bonded wood joints, chemical resin beaker, white resin drop, blue-yellow Fevicol dabba, 30-gram Fevicol tube, drifting 30g tubes/stars, badges, and custom Hinglish end card."
+  },
+  "colour_script": [
+    {
+      "scene": "1959 hook & Balvant Parekh intro",
+      "shots": "S1-S2",
+      "light": "warm amber fire/lamp pool against dark timber godown, Raju bust at night desk"
+    },
+    {
+      "scene": "Smelly saresh vs broken wood hold",
+      "shots": "S3-S4",
+      "light": "murky workshop browns, green stink fumes, dead-still broken wood joint"
+    },
+    {
+      "scene": "1959 chemical lab & Fevicol reveal",
+      "shots": "S5-S7",
+      "light": "cool cobalt night lab desk brightening to crisp white resin and Fevicol blue-yellow"
+    },
+    {
+      "scene": "Shopkeeper rejection -> carpenter hustle",
+      "shots": "S8-S11",
+      "light": "shopkeeper store cool, Raju 34 pivot, warm workshop bar table with carpenters & 3-beat badge"
+    },
+    {
+      "scene": "1970 30g tube & nationwide rise",
+      "shots": "S12-S16",
+      "light": "crisp red-blue 30g tube pop, fluttering tubes, store stacks, school desk, TV studio"
+    },
+    {
+      "scene": "Quiet turn & sunset ending",
+      "shots": "S17-S18",
+      "light": "calm Fevicol dabba in warm lamp pool, sunset rim-lit Raju + double-ruled Hinglish end card"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S1",
+      "line": 0,
+      "words": "1959. Ek timber office ka peon ubalte hue glue ko dekh raha hai.",
+      "framing": "insert",
+      "on_screen": "Year card '1959' over a steaming dark cauldron of saresh glue over embers.",
+      "expression": "none",
+      "action": "Year card snaps in; saresh pot bubbles and fumes rise.",
+      "camera": "Push-in 2.2x -> 2.75x on the pot.",
+      "set": "desk"
+    },
+    {
+      "id": "S2",
+      "line": 1,
+      "words": "Na koi badi degree. Na koi ameer family. Yeh hain Balvant Parekh.",
+      "framing": "bust, medium close",
+      "on_screen": "Balvant Parekh (Raju bust) at night desk, collar above desk.",
+      "expression": "raju: neutral -> blink -> idea",
+      "action": "2-frame blink, brow rises into idea on 'Balvant Parekh'.",
+      "camera": "Slow push-in.",
+      "set": "desk"
+    },
+    {
+      "id": "S3",
+      "line": 2,
+      "words": "Us time carpenters use karte the saresh. Janwaron ki charbi wala glue.",
+      "framing": "wide",
+      "on_screen": "Workshop counter with boiling saresh pot and 'SARESH GLUE / ANIMAL FAT' sign.",
+      "expression": "none",
+      "action": "Warning badge stamps on over simmering pot.",
+      "camera": "Whip in; push-in 1.05x -> 1.32x.",
+      "set": "store"
+    },
+    {
+      "id": "S4",
+      "line": 3,
+      "words": "Aag par ubaalo. Badboo jhelo. Phir bhi lakdi toot jaati thi.",
+      "framing": "close-up insert",
+      "on_screen": "Cracked broken wooden joint on workshop counter with 'WEAK BOND' tag.",
+      "expression": "none",
+      "action": "Dead-still punch hold on the snapped wood joint.",
+      "camera": "Dead-still hold.",
+      "set": "store"
+    },
+    {
+      "id": "S5",
+      "line": 4,
+      "words": "So Balvant aur unke bhai ne chhoti si lab mein ek formula banaya.",
+      "framing": "wide",
+      "on_screen": "Night desk with warm lamp pool and chemical mixing flask.",
+      "expression": "none",
+      "action": "Chemical resin beaker pops in and glows.",
+      "camera": "Whip in; pull-out 1.32x -> 1.08x.",
+      "set": "desk"
+    },
+    {
+      "id": "S6",
+      "line": 5,
+      "words": "Safed, ready-to-use resin. Na aag. Na badboo.",
+      "framing": "insert",
+      "on_screen": "Clean glossy white resin drop + 'NO HEAT / READY' badge.",
+      "expression": "none",
+      "action": "White drop gleams; clean badge snaps.",
+      "camera": "Push-in 2.3x -> 2.85x.",
+      "set": "desk"
+    },
+    {
+      "id": "S7",
+      "line": 6,
+      "words": "Naam rakha Fevicol.",
+      "framing": "close-up insert",
+      "on_screen": "Iconic blue-and-yellow Fevicol dabba with bold red 'FEVICOL' band.",
+      "expression": "none",
+      "action": "Fevicol dabba pops in cleanly in lamp pool.",
+      "camera": "Push-in 2.4x -> 3.05x.",
+      "set": "desk"
+    },
+    {
+      "id": "S8",
+      "line": 7,
+      "words": "Lekin dukaan wale bole, naya glue kaun lega?",
+      "framing": "medium close",
+      "on_screen": "Shopkeeper (buyer rig) looking sceptical beside 'NO DEMAND' badge.",
+      "expression": "buyer: sceptical",
+      "action": "Shopkeeper sceptical; red badge pops.",
+      "camera": "Whip in; push-in 1.05x -> 1.28x.",
+      "set": "store"
+    },
+    {
+      "id": "S9",
+      "line": 8,
+      "words": "Tab Balvant ne marketing palat di. Woh seedha carpenters ke paas gaye.",
+      "framing": "bust, 34 view",
+      "on_screen": "Balvant (Raju bust, 34 view, idea) pointing toward 'CARPENTERS FIRST' card.",
+      "expression": "raju: idea (34 view)",
+      "action": "Raju turns 34; command card 'CARPENTERS FIRST' pops.",
+      "camera": "Whip in; push-in.",
+      "set": "desk"
+    },
+    {
+      "id": "S10",
+      "line": 9,
+      "words": "Kaha, ek baar jodo, phir todkar dikhao.",
+      "framing": "medium wide",
+      "on_screen": "Three carpenters (friends rig) testing solid glued wood joint on table.",
+      "expression": "friends: laugh",
+      "action": "Solid wood joint lands on table; 'UNBREAKABLE' badge stamps.",
+      "camera": "Whip in; push-in 1.12x -> 1.35x.",
+      "set": "bar"
+    },
+    {
+      "id": "S11",
+      "line": 10,
+      "words": "Mazboot. Aasaan. Ready.",
+      "framing": "insert",
+      "on_screen": "Solid wood joint + Fevicol dabba + '100% MAZBOOT' badge.",
+      "expression": "none",
+      "action": "Three rhythmic beats snap in on Mazboot, Aasaan, Ready.",
+      "camera": "Push-in 2.2x -> 2.75x.",
+      "set": "desk"
+    },
+    {
+      "id": "S12",
+      "line": 11,
+      "words": "1970 mein aaya ek chhota sa tees gram ka tube.",
+      "framing": "close-up insert",
+      "on_screen": "Year card '1970' + classic 30-gram Fevicol squeeze tube + '30 GRAM TUBE' badge.",
+      "expression": "none",
+      "action": "Year card snaps; 30g tube pops in.",
+      "camera": "Push-in 2.3x -> 2.9x.",
+      "set": "desk"
+    },
+    {
+      "id": "S13",
+      "line": 12,
+      "words": "Mazboot. Aasaan. Ready.",
+      "framing": "insert",
+      "on_screen": "Repeat S11 rhythm with 30g tube and fluttering tubes + gold stars.",
+      "expression": "none",
+      "action": "Three beats snap faster surrounded by drifting tubes.",
+      "camera": "Push-in 2.3x -> 2.9x.",
+      "set": "desk"
+    },
+    {
+      "id": "S14",
+      "line": 13,
+      "words": "Pehle workshop.",
+      "framing": "medium wide",
+      "on_screen": "Store counter stacked with Fevicol dabbas; shopkeeper impressed.",
+      "expression": "buyer: impressed",
+      "action": "Dabba pops onto counter beside impressed buyer.",
+      "camera": "Whip in; push-in 1.05x -> 1.28x.",
+      "set": "store"
+    },
+    {
+      "id": "S15",
+      "line": 13,
+      "words": "Phir school bag.",
+      "framing": "insert",
+      "on_screen": "30-gram Fevicol tube beside 'HAR SCHOOL BAG' badge at desk.",
+      "expression": "none",
+      "action": "Tube & school badge snap in.",
+      "camera": "Whip in; push-in 2.2x -> 2.75x.",
+      "set": "desk"
+    },
+    {
+      "id": "S16",
+      "line": 13,
+      "words": "Phir har ghar.",
+      "framing": "medium wide",
+      "on_screen": "TV studio frame displaying Fevicol dabba and 'HAR GHAR KA JOD' card.",
+      "expression": "none",
+      "action": "TV screen lights up with Fevicol icon.",
+      "camera": "Whip in; push-in 1.1x -> 1.3x.",
+      "set": "tv"
+    },
+    {
+      "id": "S17",
+      "line": 14,
+      "words": "Aur Balvant ne kabhi sirf glue nahi becha.",
+      "framing": "close-up insert",
+      "on_screen": "Repeat of S7 Fevicol dabba alone in warm lamp pool.",
+      "expression": "none",
+      "action": "Quiet hold in warm glow.",
+      "camera": "Slow push-in 2.4x -> 2.75x.",
+      "set": "desk"
+    },
+    {
+      "id": "S18",
+      "line": 15,
+      "words": "Unhone ustaad ka bharosa jeeta, aur bharosa kabhi toot-ta nahi.",
+      "framing": "wide",
+      "on_screen": "Sunset desk with rim-lit Raju (grin/celebrate) and Fevicol dabba, then custom Hinglish end card.",
+      "expression": "raju: grin (rim=True)",
+      "action": "Calm sunset pull-out, then double-ruled Hinglish end card fades in over tail.",
+      "camera": "Slow pull-out.",
+      "set": "desk"
+    }
+  ]
+}
