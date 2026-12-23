@@ -266,48 +266,93 @@ DESIGN = {
 
 RAJU = ch.Character(DESIGN)
 DESIGN["presets"] = {
-    "stand": lambda t=0.0, root=(0.0, 0.0): RAJU.pose(
-        "neutral", "front", angles={"arm_r": 12 + 3 * math.sin(t * 2.2), "arm_l": -12 - 3 * math.sin(t * 2.2)}, root=root),
-    "point": lambda t=0.0, root=(0.0, 0.0): RAJU.pose(
-        "idea", "34", angles={"arm_r": -125 + 6 * math.sin(t * 4.0), "arm_l": -14}, root=root),
-    "celebrate": lambda t=0.0, root=(0.0, 0.0): RAJU.pose(
-        "grin", "front", angles={"arm_r": -145 + 12 * math.sin(t * 6.0), "arm_l": 145 - 12 * math.sin(t * 6.0)}, root=root),
+    "stand": lambda t=0.0, root=(0.0, 0.0), rim=False: RAJU.pose(
+        "neutral", "front", angles={"arm_r": 12 + 3 * math.sin(t * 2.2), "arm_l": -12 - 3 * math.sin(t * 2.2)},
+        root=root, rim=rim),
+    "point": lambda t=0.0, root=(0.0, 0.0), rim=False: RAJU.pose(
+        "idea", "34", angles={"arm_r": -125 + 6 * math.sin(t * 4.0), "arm_l": -14}, root=root, rim=rim),
+    "think": lambda t=0.0, root=(0.0, 0.0), rim=False: RAJU.pose(
+        "idea", "34", angles={"arm_r": -145 + 2 * math.sin(t * 2.0), "arm_l": -18}, root=root, rim=rim),
+    "look_down": lambda t=0.0, root=(0.0, 0.0), rim=False: RAJU.pose(
+        "neutral", "34", angles={"head": 10, "arm_r": 16, "arm_l": -16}, root=root, rim=rim),
+    "celebrate": lambda t=0.0, root=(0.0, 0.0), rim=False: RAJU.pose(
+        "grin", "front", angles={"arm_r": -145 + 12 * math.sin(t * 6.0), "arm_l": 145 - 12 * math.sin(t * 6.0)},
+        root=root, rim=rim),
+}
+
+BUST_POINTS = {
+    "crown": (0.0, -240.0),
+    "eye_l": (-60.0, -30.0),
+    "eye_r": (60.0, -30.0),
+    "nose": (0.0, 58.0),
+    "mouth": (0.0, 140.0),
+    "chin": (0.0, 230.0),
 }
 
 
 @lru_cache(maxsize=None)
-def _head_sprite(expr: str, view: str) -> Sprite:
-    rgba = RAJU.draw_head(expr, view, scale=1.0).render()
+def _head_sprite(expr: str, view: str, rim: bool = False) -> Sprite:
+    cv = RAJU.draw_head(expr, view, scale=1.0)
+    rgba = cv.render()
     h, w = rgba.shape[:2]
-    return Sprite(f"raju_head_{expr}_{view}", rgba, (w * 0.5, h * 0.5), px_per_unit=1.0)
+    sp = Sprite(f"raju_head_{expr}_{view}", rgba, (w * 0.5, h * 0.5), px_per_unit=1.0)
+    if rim:
+        sp = ch.rim_variant(sp, DESIGN["rim_pairs"], PALETTE["RIM"])
+    return sp
 
 
-@lru_cache(maxsize=1)
-def _torso_sprite() -> Sprite:
+@lru_cache(maxsize=2)
+def _torso_sprite(rim: bool = False) -> Sprite:
     cv = torso()
     rgba = cv.render()
     px, py = cv.to_px(0.0, -400.0)
-    return Sprite("raju_torso", rgba, (px, py), px_per_unit=cv.scale)
+    sp = Sprite("raju_torso", rgba, (px, py), px_per_unit=cv.scale)
+    if rim:
+        sp = ch.rim_variant(sp, DESIGN["rim_pairs"], PALETTE["RIM"])
+    return sp
+
+
+def bust_point(name: str, *, x: float = 0.0, y: float = 0.0, scale: float = 1.0, rot: float = 0.0) -> tuple[float, float]:
+    """World (x, y) of a named feature ('crown', 'eye_l', 'eye_r', 'nose', 'mouth', 'chin') on the bust."""
+    lx, ly = BUST_POINTS[name]
+    r = math.radians(rot)
+    c, s = math.cos(r), math.sin(r)
+    return (x + scale * (c * lx - s * ly), y + scale * (s * lx + c * ly))
+
+
+def bust_bounds(x: float = 0.0, y: float = 0.0, scale: float = 1.0) -> tuple[float, float, float, float]:
+    """Approximate world bounding box (x0, y0, x1, y1) of Raju's bust."""
+    return (x - 280.0 * scale, y - 300.0 * scale, x + 280.0 * scale, y + 630.0 * scale)
+
+
+def blink_state(t: float, times: list[float], fps: int = 24) -> str | None:
+    """Return 'blink' for 2 frames starting at each time in `times`, else None."""
+    f = int(round(t * fps))
+    for tm in times:
+        f0 = int(round(tm * fps))
+        if f0 <= f < f0 + 2:
+            return "blink"
+    return None
 
 
 def bust(expr: str = "neutral", view: str = "front", *, x: float = 0.0, y: float = 0.0, z: float = 0.0,
-         scale: float = 1.0, rot: float = 0.0, t: float = 0.0, tag: str = "raju") -> list[Placed]:
+         scale: float = 1.0, rot: float = 0.0, t: float = 0.0, rim: bool = False, tag: str = "raju") -> list[Placed]:
     """Place Raju's bust (head + Nehru-vest torso) with subtle breathing sway."""
     breath = 1.0 + 0.004 * math.sin(2 * math.pi * t / 3.4)
     sway = rot + 0.5 * math.sin(2 * math.pi * t / 4.2)
     return [
-        Placed(_torso_sprite(), x, y + 205.0 * scale, z + 1.0, rotation=sway * 0.4,
+        Placed(_torso_sprite(rim), x, y + 205.0 * scale, z + 1.0, rotation=sway * 0.4,
                scale_x=scale * breath, scale_y=scale * breath, tag=tag),
-        Placed(_head_sprite(expr, view), x, y, z, rotation=sway,
+        Placed(_head_sprite(expr, view, rim), x, y, z, rotation=sway,
                scale_x=scale, scale_y=scale, tag=tag),
     ]
 
 
 def pose(mode: str = "stand", *, x: float = 0.0, y: float = 0.0, z: float = 0.0,
-         scale: float = 1.0, t: float = 0.0, tag: str = "raju_fig") -> list[Placed]:
+         scale: float = 1.0, t: float = 0.0, rim: bool = False, tag: str = "raju_fig") -> list[Placed]:
     """Place Raju's full bone-rigged figure (hips at x, y)."""
     fn = DESIGN["presets"][mode]
-    placed = fn(t=t, root=(0.0, 0.0))
+    placed = fn(t=t, root=(0.0, 0.0), rim=rim)
     return [
         Placed(p.sprite, x + p.x * scale, y + p.y * scale, z + p.z * 0.01,
                rotation=p.rotation, scale_x=p.scale_x * scale, scale_y=p.scale_y * scale,
@@ -317,7 +362,8 @@ def pose(mode: str = "stand", *, x: float = 0.0, y: float = 0.0, z: float = 0.0,
 
 
 def prewarm() -> None:
-    _torso_sprite()
-    for e in EXPRESSIONS:
-        for v in VIEWS_LIST:
-            _head_sprite(e, v)
+    for rim in (False, True):
+        _torso_sprite(rim)
+        for e in EXPRESSIONS:
+            for v in VIEWS_LIST:
+                _head_sprite(e, v, rim)
